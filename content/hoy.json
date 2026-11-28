@@ -1,51 +1,51 @@
 {
-  "fecha": "Viernes 27 de noviembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Sábado 28 de noviembre de 2026",
+  "actualizado": "06:35 h",
   "clima": {
     "ahora": "",
-    "max": 19,
-    "min": 3,
-    "texto": "Viernes frío en la capital, con mínimas de 3 a 7 °C y máxima de 17 a 19 °C hacia las 15:00–16:00 h; lapsos nublados y posibles lluvias ligeras entre el mediodía y las 14:00 h (SMN, vía El Siglo de Durango). La primera tormenta invernal dejó nieve en al menos siete localidades de Guanaceví; en La Rosilla se registraron -13.5 °C el martes 24, y en la sierra se prevén de -10 a -5 °C. Protección Civil pide evitar caminos con nieve o hielo. Sábado 28: de 4 a 20 °C en la capital, mayormente despejado y 1 % de lluvia; Gómez Palacio de 10 a 23 °C; Santiago Papasquiaro de 3 a 22 °C; El Salto de 2 a 17 °C; Tamazula de 13 a 29 °C.",
+    "max": 20,
+    "min": 4,
+    "texto": "Sábado mayormente despejado en la capital, con mínima cercana a 4 °C (de 4 a 7 °C entre la madrugada y el amanecer) y máxima de unos 20 °C entre las 15:00 y las 16:00 h; 1 % de probabilidad de lluvia (Conagua, vía El Siglo de Durango). Tras la primera tormenta invernal, que dejó nieve en cinco comunidades de Guanaceví y aguanieve en La Peña (Pueblo Nuevo), el SMN prevé heladas de -10 a -5 °C en las zonas serranas de Durango y Chihuahua. Gómez Palacio de 10 a 23 °C y sin lluvia; Santiago Papasquiaro de 3 a 22 °C; El Salto de 2 a 17 °C; Tamazula de 13 a 29 °C. Protección Civil pide no usar anafres ni braseros dentro de casa.",
     "laguna_max": 23,
     "laguna_min": 10,
     "filas": [
-      {
-        "nombre": "Capital, viernes",
-        "valor": "3 a 19 °C, lluvia ligera al mediodía",
-        "nivel": "warn"
-      },
       {
         "nombre": "Capital, sábado",
         "valor": "4 a 20 °C, despejado, lluvia 1 %",
         "nivel": "ok"
       },
       {
-        "nombre": "Nevadas",
-        "valor": "Siete localidades de Guanaceví",
-        "nivel": "bad"
+        "nombre": "Madrugada en la capital",
+        "valor": "4 a 7 °C",
+        "nivel": "warn"
       },
       {
         "nombre": "Sierra",
-        "valor": "Heladas de -10 a -5 °C",
+        "valor": "Heladas de -10 a -5 °C (SMN)",
         "nivel": "bad"
       },
       {
-        "nombre": "Mínima de la temporada",
-        "valor": "-13.5 °C en La Rosilla (24 nov)",
+        "nombre": "Nevadas recientes",
+        "valor": "Cinco comunidades de Guanaceví",
         "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, sábado",
+        "nombre": "Gómez Palacio",
         "valor": "10 a 23 °C, sin lluvia",
         "nivel": "ok"
       },
       {
-        "nombre": "El Salto, sábado",
-        "valor": "2 a 17 °C",
+        "nombre": "Santiago Papasquiaro",
+        "valor": "3 a 22 °C",
         "nivel": "warn"
       },
       {
-        "nombre": "Tamazula, sábado",
+        "nombre": "El Salto",
+        "valor": "2 a 17 °C, soleado",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Tamazula",
         "valor": "13 a 29 °C",
         "nivel": "ok"
       }
@@ -77,7 +77,39 @@
   "agenda": [
     {
       "hora": "28 nov",
-      "texto": "Final de la Copa Libertadores: Palmeiras vs Estudiantes de La Plata, en el Estadio Centenario de Montevideo"
+      "texto": "Final de la Copa Libertadores: Palmeiras vs Estudiantes de La Plata, en el Estadio Centenario de Montevideo; audiencia de «El Chapo Isidro»"
+    },
+    {
+      "hora": "28 nov, 19:00 h",
+      "texto": "Liguilla, vuelta de cuartos: Atlas vs Toluca en el Estadio Jalisco (ida 0-2); más tarde, América vs Monterrey (ida 0-0)"
+    },
+    {
+      "hora": "28 nov, 19:30 h",
+      "texto": "Lucha libre con causa en el Palenque Vicente Fernández de la Expo Feria de Gómez Palacio; boletos de 80 a 500 pesos"
+    },
+    {
+      "hora": "28 nov, 19:00 h",
+      "texto": "Tercer Festival de Blues de Durango: concierto en el Teatro Victoria (100 pesos)"
+    },
+    {
+      "hora": "28 nov–6 dic",
+      "texto": "FIL Guadalajara, edición 40, con Italia como país invitado"
+    },
+    {
+      "hora": "Hasta 30 nov",
+      "texto": "Último día de «Borrón y Cuenta Nueva» en el corralón de Lerdo el lunes 30: 100 % de subsidio en pensiones de 2025 y anteriores y 70 % en las de 2026; trámites de 8:00 a 16:00 h"
+    },
+    {
+      "hora": "Hasta 15 dic",
+      "texto": "El Congreso del Estado revisa el Presupuesto de Egresos 2027, de 55 mil 494 millones de pesos"
+    },
+    {
+      "hora": "30 nov",
+      "texto": "Reabre el cruce de ganado en Nogales, Sonora, con cuota inicial de 300 cabezas; Durango aún sin fecha"
+    },
+    {
+      "hora": "29 nov",
+      "texto": "Sale de Chiapas la delegación de 1,509 zapatistas rumbo a la Ciudad de México para reunirse con madres buscadoras"
     },
     {
       "hora": "24 nov–9 dic",
@@ -92,40 +124,12 @@
       "texto": "Abren las áreas públicas de la Bodega Nacional de Arte en la Cuarta Sección de Chapultepec (CDMX)"
     },
     {
-      "hora": "27 nov, 17:00 h",
-      "texto": "Festival del Jardín (ICED) en la Casa de la Cultura Ernestina Gamboa de Gómez Palacio: folklor, música, cine al aire libre y observación astronómica; entrada libre"
-    },
-    {
       "hora": "29 nov, 19:07 y 21:00 h",
       "texto": "Liguilla, vuelta de cuartos: Chivas vs Pachuca (Estadio Akron; ida 1-2) y Cruz Azul vs León (Estadio Banorte; ida 4-0)"
     },
     {
-      "hora": "28 nov–6 dic",
-      "texto": "FIL Guadalajara, edición 40, con Italia como país invitado"
-    },
-    {
-      "hora": "27 nov",
-      "texto": "Continúan en el Congreso del Estado las comparecencias de los alcaldes de Gómez Palacio, Lerdo y la capital"
-    },
-    {
-      "hora": "28 nov",
-      "texto": "Audiencia inicial de «El Chapo Isidro»; Liguilla: Atlas vs Toluca (19:00) y América vs Monterrey (21:10)"
-    },
-    {
-      "hora": "27 nov",
-      "texto": "Sin clases en preescolar, primaria y secundaria por Consejo Técnico Escolar; se regresa el lunes 30 de noviembre"
-    },
-    {
-      "hora": "27 nov, 18:00 h",
-      "texto": "Presentación de cuatro libros de la colección «Nueva Narrativa» (ICED) en el Museo de Arte Moderno Guillermo Ceniceros"
-    },
-    {
       "hora": "1–11 dic",
       "texto": "Peregrinaciones guadalupanas en Lerdo hacia el templo de Guadalupe de la colonia San Isidro, con más de 50 contingentes registrados"
-    },
-    {
-      "hora": "27 y 28 nov",
-      "texto": "Tercer Festival de Blues de Durango en homenaje a Roberto Jacobo: velada acústica en CORE el 27 (21:30 h, 80 pesos) y concierto en el Teatro Victoria el 28 (19:00 h, 100 pesos)"
     },
     {
       "hora": "7–12 dic",
@@ -168,16 +172,8 @@
       "texto": "Donatón de juguetes nuevos (no bélicos ni de pilas) y dulces en la oficina del Templo Expiatorio del Sagrado Corazón de Jesús"
     },
     {
-      "hora": "Hasta 15 dic",
-      "texto": "El Congreso del Estado dictamina las leyes de ingresos 2027 de los municipios; el paquete económico estatal debe entregarse a más tardar el 30 de noviembre"
-    },
-    {
       "hora": "Fines de semana",
       "texto": "Puntos de revisión antialcohol en avenidas de la capital viernes, sábado y domingo; multas de 16,422 a 18,768 pesos"
-    },
-    {
-      "hora": "Hasta 30 nov",
-      "texto": "«Borrón y Cuenta Nueva» en el corralón de Lerdo: 100 % de subsidio en cargos de 2025 y anteriores y 70 % en los generados hasta el 8 de octubre; solo se paga el arrastre"
     },
     {
       "hora": "Desde 13 nov",
@@ -226,10 +222,6 @@
     {
       "hora": "Desde 15 nov",
       "texto": "Pasaporte del café de Canirac: 30 cafeterías con promociones hasta febrero; venta general a 100 pesos"
-    },
-    {
-      "hora": "27 nov, 9:00–15:00 h",
-      "texto": "Jornada visual del Club de Leones de Gómez Palacio (ficha de 100 pesos en Av. Mina); niños menores de 12 años el viernes 27"
     },
     {
       "hora": "19 dic, 14:00 h",
