@@ -1,23 +1,28 @@
 {
   "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "06:35 h",
+  "actualizado": "18:35 h",
   "clima": {
     "ahora": "",
     "max": 20,
-    "min": 4,
-    "texto": "Sábado mayormente despejado en la capital, con mínima cercana a 4 °C (de 4 a 7 °C entre la madrugada y el amanecer) y máxima de unos 20 °C entre las 15:00 y las 16:00 h; 1 % de probabilidad de lluvia (Conagua, vía El Siglo de Durango). Tras la primera tormenta invernal, que dejó nieve en cinco comunidades de Guanaceví y aguanieve en La Peña (Pueblo Nuevo), el SMN prevé heladas de -10 a -5 °C en las zonas serranas de Durango y Chihuahua. Gómez Palacio de 10 a 23 °C y sin lluvia; Santiago Papasquiaro de 3 a 22 °C; El Salto de 2 a 17 °C; Tamazula de 13 a 29 °C. Protección Civil pide no usar anafres ni braseros dentro de casa.",
+    "min": 5,
+    "texto": "Sábado despejado en la capital, con mínima de unos 5 °C en la mañana y máxima de hasta 20 °C cerca de las 16:00 h, sin probabilidad de lluvia y viento de 5 a 10 km/h con rachas de más de 20 km/h (SMN, vía El Siglo de Durango). El domingo seguirá soleado: mínima cercana a 3 °C al amanecer y máxima de unos 21 °C. En la sierra, el SMN mantiene heladas con mínimas de -10 a -5 °C antes del amanecer. Para el domingo: Gómez Palacio de 7 a 25 °C; Santiago Papasquiaro de 3 a 21 °C; El Salto de 2 a 18 °C; Tamazula de 15 a 29 °C. Protección Civil pide no usar anafres ni braseros dentro de casa.",
     "laguna_max": 23,
     "laguna_min": 10,
     "filas": [
       {
         "nombre": "Capital, sábado",
-        "valor": "4 a 20 °C, despejado, lluvia 1 %",
+        "valor": "5 a 20 °C, despejado, sin lluvia",
         "nivel": "ok"
       },
       {
-        "nombre": "Madrugada en la capital",
-        "valor": "4 a 7 °C",
+        "nombre": "Capital, domingo",
+        "valor": "3 a 21 °C, soleado",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Viento",
+        "valor": "5–10 km/h, rachas de más de 20 km/h",
+        "nivel": "ok"
       },
       {
         "nombre": "Sierra",
@@ -25,28 +30,23 @@
         "nivel": "bad"
       },
       {
-        "nombre": "Nevadas recientes",
-        "valor": "Cinco comunidades de Guanaceví",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Gómez Palacio",
-        "valor": "10 a 23 °C, sin lluvia",
+        "nombre": "Gómez Palacio, domingo",
+        "valor": "7 a 25 °C",
         "nivel": "ok"
       },
       {
-        "nombre": "Santiago Papasquiaro",
-        "valor": "3 a 22 °C",
+        "nombre": "Santiago Papasquiaro, domingo",
+        "valor": "3 a 21 °C",
         "nivel": "warn"
       },
       {
-        "nombre": "El Salto",
-        "valor": "2 a 17 °C, soleado",
+        "nombre": "El Salto, domingo",
+        "valor": "2 a 18 °C",
         "nivel": "warn"
       },
       {
-        "nombre": "Tamazula",
-        "valor": "13 a 29 °C",
+        "nombre": "Tamazula, domingo",
+        "valor": "15 a 29 °C",
         "nivel": "ok"
       }
     ]
@@ -77,23 +77,19 @@
   "agenda": [
     {
       "hora": "28 nov",
-      "texto": "Final de la Copa Libertadores: Palmeiras vs Estudiantes de La Plata, en el Estadio Centenario de Montevideo; audiencia de «El Chapo Isidro»"
+      "texto": "Kermés de la Familia 2026 del DIF Estatal en la avenida Gómez Morín (Estación Central), con lucha libre, autos clásicos y concierto de cierre; lo recaudado será para juguetes y aguinaldos"
     },
     {
       "hora": "28 nov, 19:00 h",
       "texto": "Liguilla, vuelta de cuartos: Atlas vs Toluca en el Estadio Jalisco (ida 0-2); más tarde, América vs Monterrey (ida 0-0)"
     },
     {
-      "hora": "28 nov, 19:30 h",
-      "texto": "Lucha libre con causa en el Palenque Vicente Fernández de la Expo Feria de Gómez Palacio; boletos de 80 a 500 pesos"
+      "hora": "29 nov",
+      "texto": "Colecta Pro-Seminario en las misas de las parroquias de la Arquidiócesis de Durango"
     },
     {
-      "hora": "28 nov, 19:00 h",
-      "texto": "Tercer Festival de Blues de Durango: concierto en el Teatro Victoria (100 pesos)"
-    },
-    {
-      "hora": "28 nov–6 dic",
-      "texto": "FIL Guadalajara, edición 40, con Italia como país invitado"
+      "hora": "29 nov",
+      "texto": "Elecciones seccionales en Ecuador y elecciones generales en España"
     },
     {
       "hora": "Hasta 30 nov",
@@ -146,10 +142,6 @@
     {
       "hora": "30 nov, 18:00–24:00 h",
       "texto": "Posada Restaurantera de Canirac Durango en el Salón Casa México, con rifa de más de 50 mil pesos en premios"
-    },
-    {
-      "hora": "26–28 nov, 8:00–18:00 h",
-      "texto": "Jornada de vasectomías gratuitas sin bisturí en Cirugía Extramuros (Av. Sahuatoba 1816); cita al 618 134 15 77 o 618 497 0110"
     },
     {
       "hora": "Lun a vie, 8:00–15:00 h",
