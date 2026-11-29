@@ -1,51 +1,51 @@
 {
-  "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "18:35 h",
+  "fecha": "Domingo 29 de noviembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
     "ahora": "",
-    "max": 20,
-    "min": 5,
-    "texto": "Sábado despejado en la capital, con mínima de unos 5 °C en la mañana y máxima de hasta 20 °C cerca de las 16:00 h, sin probabilidad de lluvia y viento de 5 a 10 km/h con rachas de más de 20 km/h (SMN, vía El Siglo de Durango). El domingo seguirá soleado: mínima cercana a 3 °C al amanecer y máxima de unos 21 °C. En la sierra, el SMN mantiene heladas con mínimas de -10 a -5 °C antes del amanecer. Para el domingo: Gómez Palacio de 7 a 25 °C; Santiago Papasquiaro de 3 a 21 °C; El Salto de 2 a 18 °C; Tamazula de 15 a 29 °C. Protección Civil pide no usar anafres ni braseros dentro de casa.",
-    "laguna_max": 23,
-    "laguna_min": 10,
+    "max": 21,
+    "min": 3,
+    "texto": "Domingo mayormente soleado en la capital: mínima cercana a 3 °C en la madrugada y al amanecer, con intervalos nublados y de 4 a 8 °C en las primeras horas, y máxima de unos 21 °C entre las 14:00 y las 16:00 h. Probabilidad de lluvia de casi 0 %, aunque el frío seguirá por la noche (SMN, vía El Siglo de Durango). En la sierra, el SMN mantiene temperaturas bajo cero y posibles heladas al amanecer. Gómez Palacio de 7 a 25 °C; Santiago Papasquiaro de 3 a 21 °C; El Salto de 2 a 18 °C; Tamazula de 15 a 29 °C. Protección Civil pide no usar anafres ni braseros dentro de casa.",
+    "laguna_max": 25,
+    "laguna_min": 7,
     "filas": [
       {
-        "nombre": "Capital, sábado",
-        "valor": "5 a 20 °C, despejado, sin lluvia",
-        "nivel": "ok"
-      },
-      {
         "nombre": "Capital, domingo",
-        "valor": "3 a 21 °C, soleado",
+        "valor": "3 a 21 °C, mayormente soleado",
         "nivel": "warn"
       },
       {
-        "nombre": "Viento",
-        "valor": "5–10 km/h, rachas de más de 20 km/h",
+        "nombre": "Lluvia",
+        "valor": "Casi 0 % de probabilidad",
         "nivel": "ok"
+      },
+      {
+        "nombre": "Madrugada",
+        "valor": "4 a 8 °C con intervalos nublados",
+        "nivel": "warn"
       },
       {
         "nombre": "Sierra",
-        "valor": "Heladas de -10 a -5 °C (SMN)",
+        "valor": "Bajo cero y posibles heladas (SMN)",
         "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, domingo",
-        "valor": "7 a 25 °C",
+        "nombre": "Gómez Palacio",
+        "valor": "7 a 25 °C, soleado",
         "nivel": "ok"
       },
       {
-        "nombre": "Santiago Papasquiaro, domingo",
+        "nombre": "Santiago Papasquiaro",
         "valor": "3 a 21 °C",
         "nivel": "warn"
       },
       {
-        "nombre": "El Salto, domingo",
+        "nombre": "El Salto",
         "valor": "2 a 18 °C",
         "nivel": "warn"
       },
       {
-        "nombre": "Tamazula, domingo",
+        "nombre": "Tamazula",
         "valor": "15 a 29 °C",
         "nivel": "ok"
       }
@@ -76,20 +76,24 @@
   ],
   "agenda": [
     {
-      "hora": "28 nov",
-      "texto": "Kermés de la Familia 2026 del DIF Estatal en la avenida Gómez Morín (Estación Central), con lucha libre, autos clásicos y concierto de cierre; lo recaudado será para juguetes y aguinaldos"
+      "hora": "29 nov",
+      "texto": "Elecciones generales en España (urnas de 9:00 a 20:00 h) y elecciones seccionales en Ecuador (7:00 a 17:00 h)"
     },
     {
-      "hora": "28 nov, 19:00 h",
-      "texto": "Liguilla, vuelta de cuartos: Atlas vs Toluca en el Estadio Jalisco (ida 0-2); más tarde, América vs Monterrey (ida 0-0)"
+      "hora": "30 nov",
+      "texto": "Inicia en La Haya el juicio de la CPI contra el expresidente filipino Rodrigo Duterte"
+    },
+    {
+      "hora": "Desde diciembre",
+      "texto": "Acopio de frijol primavera-verano 2026 de Alimentación para el Bienestar: 24 pesos por kilo, hasta 10 toneladas por productor, con cita y pago por Banco del Bienestar"
+    },
+    {
+      "hora": "2–6 dic",
+      "texto": "Semifinales del Apertura 2026: Toluca y Monterrey ya están clasificados; ida el 2 y 3 de diciembre, vuelta el 5 y 6"
     },
     {
       "hora": "29 nov",
       "texto": "Colecta Pro-Seminario en las misas de las parroquias de la Arquidiócesis de Durango"
-    },
-    {
-      "hora": "29 nov",
-      "texto": "Elecciones seccionales en Ecuador y elecciones generales en España"
     },
     {
       "hora": "Hasta 30 nov",
