@@ -1,33 +1,28 @@
 {
-  "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "18:30 h",
+  "fecha": "Lunes 30 de noviembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": "",
-    "max": 23,
-    "min": 5,
-    "texto": "Domingo sin lluvia en la capital, con mínima de 5 a 6 °C al amanecer y máxima de 22 a 23 °C, rachas de 10 a 20 km/h (El Siglo de Durango). Llega el frente frío 9: el SMN prevé de -10 a -5 °C con heladas en la sierra. Para el lunes se esperan de 6 a 7 °C y máxima de 26 a 27 °C; el martes, de 7 a 8 °C y hasta 28 °C; el miércoles vuelve a enfriar, de 4 a 5 °C y 24 a 25 °C. Protección Civil pide no usar anafres ni braseros dentro de casa.",
-    "laguna_max": 25,
-    "laguna_min": 7,
+    "max": 27,
+    "min": 6,
+    "texto": "Lunes soleado en la capital con el frente frío 9: Conagua prevé mínima de 6 a 7 °C y máxima de 26 a 27 °C, baja probabilidad de lluvia y viento de 10 a 20 km/h (El Siglo de Durango). Heladas de moderadas a fuertes en la Sierra Occidental, donde el SMN prevé de -10 a -5 °C. El martes, de 7 a 8 °C y hasta 28 °C con viento de 30 a 40 km/h; el miércoles vuelve a enfriar, de 4 a 5 °C y máxima de 24 a 25 °C, con posibles lluvias aisladas en el noroeste del estado.",
+    "laguna_max": 26,
+    "laguna_min": 8,
     "filas": [
       {
-        "nombre": "Capital, domingo",
-        "valor": "5 a 23 °C, sin lluvia",
+        "nombre": "Capital, lunes",
+        "valor": "6 a 27 °C, sin lluvia",
         "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "Rachas de 10 a 20 km/h",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Lunes 30",
-        "valor": "6 a 27 °C, baja probabilidad de lluvia",
+        "valor": "10 a 20 km/h",
         "nivel": "ok"
       },
       {
         "nombre": "Martes 1",
-        "valor": "7 a 28 °C",
-        "nivel": "ok"
+        "valor": "7 a 28 °C, viento de 30 a 40 km/h",
+        "nivel": "warn"
       },
       {
         "nombre": "Miércoles 2",
@@ -41,7 +36,7 @@
       },
       {
         "nombre": "Gómez Palacio",
-        "valor": "7 a 25 °C, soleado",
+        "valor": "8 a 26 °C, soleado (Meteored)",
         "nivel": "ok"
       }
     ]
@@ -50,45 +45,53 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.67",
-      "nota": "Cierre del viernes 27 nov (Banxico, vía Heraldo Binario): 19.6726, −0.25 %; FIX 19.6598"
+      "valor": "$19.72",
+      "nota": "Apertura del lunes 30 nov (Infobae), +0.33 % frente al cierre previo de 19.65; FIX del viernes 19.6598"
     },
     {
       "nombre": "Gasolina Magna",
-      "valor": "$23.90",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 26 nov por la tarde"
+      "valor": "$23.92",
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 30 nov"
     },
     {
       "nombre": "Gasolina Premium",
       "valor": "$29.16",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 26 nov por la tarde"
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 30 nov"
     },
     {
       "nombre": "Diésel",
-      "valor": "$26.96",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 26 nov por la tarde"
+      "valor": "$26.98",
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 30 nov"
     }
   ],
   "agenda": [
     {
-      "hora": "29 nov, 19:07 y 21:00 h",
-      "texto": "Liguilla, vuelta de cuartos: Chivas vs Pachuca (Estadio Akron; ida 1-2, Chivas avanza con cualquier victoria) y Cruz Azul vs León (Estadio Banorte; ida 4-0)"
+      "hora": "Esta semana",
+      "texto": "Semifinales del Apertura 2026: Chivas vs Monterrey y Cruz Azul vs Toluca; la Liga MX anunciará fechas y horarios"
     },
     {
-      "hora": "30 nov",
-      "texto": "Inicia en La Haya el juicio de la CPI contra el expresidente filipino Rodrigo Duterte"
+      "hora": "Hasta 18 dic, 16:00 h",
+      "texto": "Postulaciones a la Presea Ancla «Santiago Lavín Cuadra» 2026 en la Presidencia de Gómez Palacio (Av. Madero 400); premiación el 21 de diciembre"
+    },
+    {
+      "hora": "8 dic, 19:00 h",
+      "texto": "Concierto navideño «El sonido de la Navidad» de Aureum Brass en el Teatro Victoria; boleto de 50 pesos en taquilla"
+    },
+    {
+      "hora": "Hasta 20 dic",
+      "texto": "Sorteo de Usuarios Cumplidos de SAPAL Lerdo: un boleto por periodo pagado, hasta tres por usuario; premios incluyen pantallas, motos y un auto"
+    },
+    {
+      "hora": "Diciembre",
+      "texto": "Mercadito Navideño de Lerdo sobre la calle Madero, en la Plaza Principal"
+    },
+    {
+      "hora": "12 dic, 19:00 y 21:00 h",
+      "texto": "Conciertos Candlelight en el Teatro Victoria: tributo a Juan Gabriel y clásicos navideños; boletos de 250 a 695 pesos"
     },
     {
       "hora": "Desde diciembre",
       "texto": "Acopio de frijol primavera-verano 2026 de Alimentación para el Bienestar: 24 pesos por kilo, hasta 10 toneladas por productor, con cita y pago por Banco del Bienestar"
-    },
-    {
-      "hora": "2–6 dic",
-      "texto": "Semifinales del Apertura 2026: Toluca y Monterrey ya están clasificados; ida el 2 y 3 de diciembre, vuelta el 5 y 6"
-    },
-    {
-      "hora": "29 nov",
-      "texto": "Colecta Pro-Seminario en las misas de las parroquias de la Arquidiócesis de Durango"
     },
     {
       "hora": "Hasta 30 nov",
@@ -101,10 +104,6 @@
     {
       "hora": "30 nov",
       "texto": "Reabre el cruce de ganado en Nogales, Sonora, con cuota inicial de 300 cabezas; Durango aún sin fecha"
-    },
-    {
-      "hora": "29 nov",
-      "texto": "Sale de Chiapas la delegación de 1,509 zapatistas rumbo a la Ciudad de México para reunirse con madres buscadoras"
     },
     {
       "hora": "24 nov–9 dic",
@@ -149,10 +148,6 @@
     {
       "hora": "10–13 dic",
       "texto": "Romería guadalupana alrededor del Santuario de Guadalupe y la explanada de Insurgentes, con más de mil puestos"
-    },
-    {
-      "hora": "29 nov, 17:00 y 19:30 h",
-      "texto": "«Las que merecían más», de Ponzoña Musical, en el Teatro Victoria; boletos de 300 a 500 pesos en newticket.com y taquilla"
     },
     {
       "hora": "15 nov–20 dic",
