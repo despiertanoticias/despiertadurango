@@ -1,52 +1,47 @@
 {
   "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:30 h",
   "clima": {
     "ahora": "",
-    "max": 21,
-    "min": 3,
-    "texto": "Domingo mayormente soleado en la capital: mínima cercana a 3 °C en la madrugada y al amanecer, con intervalos nublados y de 4 a 8 °C en las primeras horas, y máxima de unos 21 °C entre las 14:00 y las 16:00 h. Probabilidad de lluvia de casi 0 %, aunque el frío seguirá por la noche (SMN, vía El Siglo de Durango). En la sierra, el SMN mantiene temperaturas bajo cero y posibles heladas al amanecer. Gómez Palacio de 7 a 25 °C; Santiago Papasquiaro de 3 a 21 °C; El Salto de 2 a 18 °C; Tamazula de 15 a 29 °C. Protección Civil pide no usar anafres ni braseros dentro de casa.",
+    "max": 23,
+    "min": 5,
+    "texto": "Domingo sin lluvia en la capital, con mínima de 5 a 6 °C al amanecer y máxima de 22 a 23 °C, rachas de 10 a 20 km/h (El Siglo de Durango). Llega el frente frío 9: el SMN prevé de -10 a -5 °C con heladas en la sierra. Para el lunes se esperan de 6 a 7 °C y máxima de 26 a 27 °C; el martes, de 7 a 8 °C y hasta 28 °C; el miércoles vuelve a enfriar, de 4 a 5 °C y 24 a 25 °C. Protección Civil pide no usar anafres ni braseros dentro de casa.",
     "laguna_max": 25,
     "laguna_min": 7,
     "filas": [
       {
         "nombre": "Capital, domingo",
-        "valor": "3 a 21 °C, mayormente soleado",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Lluvia",
-        "valor": "Casi 0 % de probabilidad",
+        "valor": "5 a 23 °C, sin lluvia",
         "nivel": "ok"
       },
       {
-        "nombre": "Madrugada",
-        "valor": "4 a 8 °C con intervalos nublados",
+        "nombre": "Viento",
+        "valor": "Rachas de 10 a 20 km/h",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Lunes 30",
+        "valor": "6 a 27 °C, baja probabilidad de lluvia",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Martes 1",
+        "valor": "7 a 28 °C",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Miércoles 2",
+        "valor": "4 a 25 °C, vuelve el frío",
         "nivel": "warn"
       },
       {
         "nombre": "Sierra",
-        "valor": "Bajo cero y posibles heladas (SMN)",
+        "valor": "-10 a -5 °C, heladas (SMN, frente frío 9)",
         "nivel": "bad"
       },
       {
         "nombre": "Gómez Palacio",
         "valor": "7 a 25 °C, soleado",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Santiago Papasquiaro",
-        "valor": "3 a 21 °C",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "El Salto",
-        "valor": "2 a 18 °C",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Tamazula",
-        "valor": "15 a 29 °C",
         "nivel": "ok"
       }
     ]
@@ -76,8 +71,8 @@
   ],
   "agenda": [
     {
-      "hora": "29 nov",
-      "texto": "Elecciones generales en España (urnas de 9:00 a 20:00 h) y elecciones seccionales en Ecuador (7:00 a 17:00 h)"
+      "hora": "29 nov, 19:07 y 21:00 h",
+      "texto": "Liguilla, vuelta de cuartos: Chivas vs Pachuca (Estadio Akron; ida 1-2, Chivas avanza con cualquier victoria) y Cruz Azul vs León (Estadio Banorte; ida 4-0)"
     },
     {
       "hora": "30 nov",
@@ -122,10 +117,6 @@
     {
       "hora": "2 dic, 10:00 h",
       "texto": "Abren las áreas públicas de la Bodega Nacional de Arte en la Cuarta Sección de Chapultepec (CDMX)"
-    },
-    {
-      "hora": "29 nov, 19:07 y 21:00 h",
-      "texto": "Liguilla, vuelta de cuartos: Chivas vs Pachuca (Estadio Akron; ida 1-2) y Cruz Azul vs León (Estadio Banorte; ida 4-0)"
     },
     {
       "hora": "1–11 dic",
