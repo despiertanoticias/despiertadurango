@@ -1,42 +1,42 @@
 {
-  "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Martes 1 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
     "ahora": "",
-    "max": 24,
-    "min": 4,
-    "texto": "Cierre de mes frío pero despejado en la capital: el SMN prevé una mínima de 4 a 6 °C y una máxima de hasta 24 °C hacia las 16:00 h, sin lluvia y con viento de 5 a 10 km/h y rachas de más de 15 km/h (El Siglo de Durango). En la sierra, mínimas de -10 a -5 °C; La Rosilla, en Guanaceví, llegó a -8 °C. Para el martes 1 se espera una mínima de 5 a 6 °C; el miércoles vuelve a enfriar.",
+    "max": 29,
+    "min": 5,
+    "texto": "Mañana fresca y tarde cálida en la capital: Conagua prevé una máxima de hasta 29 °C este martes, sin lluvia, con rachas de 30 a 40 km/h (Contacto Hoy). El SMN mantiene heladas en la sierra, con mínimas de -10 a -5 °C, y vientos de 30 a 50 km/h en el estado (Uno TV). Desde el miércoles se esperan amaneceres de 5 a 6 °C y rachas de hasta 50 km/h.",
     "laguna_max": 26,
     "laguna_min": 8,
     "filas": [
       {
-        "nombre": "Capital, lunes",
-        "valor": "4 a 24 °C, sin lluvia",
+        "nombre": "Capital, martes",
+        "valor": "Máxima de hasta 29 °C, sin lluvia",
         "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "5 a 10 km/h, rachas de más de 15",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Martes 1",
-        "valor": "Mínima de 5 a 6 °C",
+        "valor": "Rachas de 30 a 40 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Miércoles 2",
-        "valor": "4 a 25 °C, vuelve el frío (Conagua)",
+        "valor": "Mínima de 5 a 6 °C, rachas de 40 a 50 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Sierra",
-        "valor": "-10 a -5 °C; Guanaceví registró -8 °C",
+        "valor": "-10 a -5 °C con heladas (SMN)",
         "nivel": "bad"
       },
       {
+        "nombre": "Guanaceví, Santiago P. y Tepehuanes",
+        "valor": "Mínimas de 2.5 a 5 °C (Conagua)",
+        "nivel": "warn"
+      },
+      {
         "nombre": "Gómez Palacio",
-        "valor": "8 a 26 °C, soleado (Meteored)",
+        "valor": "8 a 26 °C, último dato disponible (Meteored)",
         "nivel": "ok"
       }
     ]
@@ -66,7 +66,7 @@
   ],
   "agenda": [
     {
-      "hora": "1 dic, 19:00 h",
+      "hora": "Hoy, 19:00 h",
       "texto": "Encendido Navideño de Lerdo frente a la Presidencia Municipal: pino monumental, Paseo Sarabia y Plaza de Armas, con chocolate caliente y música en vivo gratis"
     },
     {
@@ -76,6 +76,22 @@
     {
       "hora": "4 dic, 7:50–11:00 h",
       "texto": "Cuarta Carrera por la Inclusión en el bulevar Estación Central, con más de 1,200 participantes y los 30 Centros de Atención Múltiple"
+    },
+    {
+      "hora": "4 dic, 06:30 h",
+      "texto": "La Luna, Venus y la estrella Espiga se verán juntas al este-sureste antes del amanecer"
+    },
+    {
+      "hora": "13–14 dic",
+      "texto": "Lluvia de estrellas Gemínidas: máximo hacia las 08:00 del lunes 14; mejor observación la noche del 13 o después de la medianoche"
+    },
+    {
+      "hora": "21 dic, 14:50 h",
+      "texto": "Solsticio de invierno: el día más corto del año, con unas 10 horas y 39 minutos de luz en la capital"
+    },
+    {
+      "hora": "23 dic, 19:28 h",
+      "texto": "Luna llena de diciembre, la «Luna Fría»; en la capital saldrá hacia las 18:01"
     },
     {
       "hora": "5 dic, 9:00 h",
@@ -110,16 +126,8 @@
       "texto": "Acopio de frijol primavera-verano 2026 de Alimentación para el Bienestar: 24 pesos por kilo, hasta 10 toneladas por productor, con cita y pago por Banco del Bienestar"
     },
     {
-      "hora": "Hasta 30 nov",
-      "texto": "Último día de «Borrón y Cuenta Nueva» en el corralón de Lerdo el lunes 30: 100 % de subsidio en pensiones de 2025 y anteriores y 70 % en las de 2026; trámites de 8:00 a 16:00 h"
-    },
-    {
       "hora": "Hasta 15 dic",
       "texto": "El Congreso del Estado revisa el Presupuesto de Egresos 2027, de 55 mil 494 millones de pesos"
-    },
-    {
-      "hora": "30 nov",
-      "texto": "Reabre el cruce de ganado en Nogales, Sonora, con cuota inicial de 300 cabezas; Durango aún sin fecha"
     },
     {
       "hora": "24 nov–9 dic",
@@ -142,16 +150,8 @@
       "texto": "Conferencias empresariales gratuitas de Canacintra Gómez Palacio a cambio de un juguete nuevo, sin baterías y no bélico"
     },
     {
-      "hora": "Hasta 30 nov",
-      "texto": "Encuesta digital Radar Joven del Instituto Duranguense de la Juventud para personas de 12 a 29 años; servirá para definir los apoyos de 2027"
-    },
-    {
       "hora": "6 dic",
       "texto": "Votación de la quinta edición del Presupuesto Participativo de la capital, con 150 millones de pesos"
-    },
-    {
-      "hora": "30 nov, 18:00–24:00 h",
-      "texto": "Posada Restaurantera de Canirac Durango en el Salón Casa México, con rifa de más de 50 mil pesos en premios"
     },
     {
       "hora": "Lun a vie, 8:00–15:00 h",
@@ -194,28 +194,12 @@
       "texto": "Pruebas rápidas gratuitas de antígeno prostático para hombres mayores de 40 años, en la capital y la zona rural"
     },
     {
-      "hora": "Hasta 30 nov",
-      "texto": "Plazo para que aspirantes a diputación independiente presenten su manifestación de intención ante el IEPC (iepcdurango.mx, 618 825 2533)"
-    },
-    {
-      "hora": "30 nov",
-      "texto": "Instalación de los consejos distritales del INE en Durango"
-    },
-    {
       "hora": "Hasta fin de dic",
       "texto": "Vacunación contra influenza y Covid en centros de salud, plazuela Baca Ortiz y Hospital General 450 (también desde el auto); no requiere derechohabiencia"
     },
     {
-      "hora": "Hasta 30 nov",
-      "texto": "Festival de la Revolución en Gómez Palacio, con música, teatro, danza y cine"
-    },
-    {
       "hora": "3–7 dic",
       "texto": "Dr. Vagón en Gómez Palacio, detrás de la Presidencia Municipal: 2,500 consultas gratuitas"
-    },
-    {
-      "hora": "Hasta 30 nov",
-      "texto": "Consulta pública del Programa de Ordenamiento Ecológico del Estado (SRNMA), en línea o en oficinas"
     },
     {
       "hora": "Desde 15 nov",
