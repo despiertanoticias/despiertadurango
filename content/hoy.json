@@ -1,37 +1,37 @@
 {
   "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
-    "max": 27,
-    "min": 6,
-    "texto": "Lunes soleado en la capital con el frente frío 9: Conagua prevé mínima de 6 a 7 °C y máxima de 26 a 27 °C, baja probabilidad de lluvia y viento de 10 a 20 km/h (El Siglo de Durango). Heladas de moderadas a fuertes en la Sierra Occidental, donde el SMN prevé de -10 a -5 °C. El martes, de 7 a 8 °C y hasta 28 °C con viento de 30 a 40 km/h; el miércoles vuelve a enfriar, de 4 a 5 °C y máxima de 24 a 25 °C, con posibles lluvias aisladas en el noroeste del estado.",
+    "max": 24,
+    "min": 4,
+    "texto": "Cierre de mes frío pero despejado en la capital: el SMN prevé una mínima de 4 a 6 °C y una máxima de hasta 24 °C hacia las 16:00 h, sin lluvia y con viento de 5 a 10 km/h y rachas de más de 15 km/h (El Siglo de Durango). En la sierra, mínimas de -10 a -5 °C; La Rosilla, en Guanaceví, llegó a -8 °C. Para el martes 1 se espera una mínima de 5 a 6 °C; el miércoles vuelve a enfriar.",
     "laguna_max": 26,
     "laguna_min": 8,
     "filas": [
       {
         "nombre": "Capital, lunes",
-        "valor": "6 a 27 °C, sin lluvia",
+        "valor": "4 a 24 °C, sin lluvia",
         "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "10 a 20 km/h",
+        "valor": "5 a 10 km/h, rachas de más de 15",
         "nivel": "ok"
       },
       {
         "nombre": "Martes 1",
-        "valor": "7 a 28 °C, viento de 30 a 40 km/h",
+        "valor": "Mínima de 5 a 6 °C",
         "nivel": "warn"
       },
       {
         "nombre": "Miércoles 2",
-        "valor": "4 a 25 °C, vuelve el frío",
+        "valor": "4 a 25 °C, vuelve el frío (Conagua)",
         "nivel": "warn"
       },
       {
         "nombre": "Sierra",
-        "valor": "-10 a -5 °C, heladas (SMN, frente frío 9)",
+        "valor": "-10 a -5 °C; Guanaceví registró -8 °C",
         "nivel": "bad"
       },
       {
@@ -45,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.72",
-      "nota": "Apertura del lunes 30 nov (Infobae), +0.33 % frente al cierre previo de 19.65; FIX del viernes 19.6598"
+      "valor": "$19.68",
+      "nota": "Cierre del lunes 30 nov (Bloomberg vía El Financiero), depreciación de 0.19 %; llegó a 19.79 en la sesión"
     },
     {
       "nombre": "Gasolina Magna",
@@ -66,8 +66,24 @@
   ],
   "agenda": [
     {
-      "hora": "Esta semana",
-      "texto": "Semifinales del Apertura 2026: Chivas vs Monterrey y Cruz Azul vs Toluca; la Liga MX anunciará fechas y horarios"
+      "hora": "1 dic, 19:00 h",
+      "texto": "Encendido Navideño de Lerdo frente a la Presidencia Municipal: pino monumental, Paseo Sarabia y Plaza de Armas, con chocolate caliente y música en vivo gratis"
+    },
+    {
+      "hora": "2–6 dic",
+      "texto": "Semifinales del Apertura 2026: Toluca-Cruz Azul (mié 2, 20:00 h) y Monterrey-Chivas (jue 3, 21:00 h); vueltas el sáb 5 (21:00 h) y dom 6 (20:07 h)"
+    },
+    {
+      "hora": "4 dic, 7:50–11:00 h",
+      "texto": "Cuarta Carrera por la Inclusión en el bulevar Estación Central, con más de 1,200 participantes y los 30 Centros de Atención Múltiple"
+    },
+    {
+      "hora": "5 dic, 9:00 h",
+      "texto": "Radiomaratón 2026 del DIF Estatal en la plaza IV Centenario; meta de más de 260 mil juguetes, con «Auto Sonrisas» para donar sin bajar del auto"
+    },
+    {
+      "hora": "13 dic–13 ene, 13:00–22:00 h",
+      "texto": "Villa La Esperanza en el Parque La Esperanza de Gómez Palacio: pista de hielo en turnos de media hora para 50 personas, villancicos y emprendedores"
     },
     {
       "hora": "Hasta 18 dic, 16:00 h",
