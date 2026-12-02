@@ -1,38 +1,28 @@
 {
-  "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Miércoles 2 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "clima": {
     "ahora": "",
-    "max": 29,
+    "max": 25,
     "min": 5,
-    "texto": "Tarde templada en la capital tras una mañana fresca, con máxima de hasta 28-29 °C y rachas de hasta 38 km/h (El Siglo de Durango, Contacto Hoy). Para el miércoles 2, Conagua prevé una mínima de 4 a 5 °C y máxima de 24 a 25 °C, con cielo mayormente despejado y 1 % de probabilidad de lluvia. En la sierra siguen las heladas de -10 a -5 °C (SMN).",
+    "texto": "Amanecer frío en la capital: Conagua prevé para este miércoles una mínima de 4 a 5 °C y una máxima de 24 a 25 °C, con cielo mayormente despejado y 1 % de probabilidad de lluvia (El Siglo de Durango). En la sierra siguen las heladas.",
     "laguna_max": 26,
     "laguna_min": 8,
     "filas": [
       {
-        "nombre": "Capital, martes",
-        "valor": "Máxima de hasta 29 °C, sin lluvia",
+        "nombre": "Capital, miércoles",
+        "valor": "Mínima de 4 a 5 °C, máxima de 24 a 25 °C (Conagua)",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Lluvia",
+        "valor": "1 % de probabilidad, cielo mayormente despejado",
         "nivel": "ok"
       },
       {
-        "nombre": "Viento",
-        "valor": "Rachas de hasta 38 km/h",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Miércoles 2",
-        "valor": "Mínima de 4 a 5 °C, máxima de 24 a 25 °C, 1 % de lluvia (Conagua)",
-        "nivel": "warn"
-      },
-      {
         "nombre": "Sierra",
-        "valor": "-10 a -5 °C con heladas (SMN)",
+        "valor": "Heladas de -10 a -5 °C (SMN, último reporte)",
         "nivel": "bad"
-      },
-      {
-        "nombre": "Guanaceví, Santiago P. y Tepehuanes",
-        "valor": "Mínimas de 2.5 a 5 °C (Conagua)",
-        "nivel": "warn"
       },
       {
         "nombre": "Gómez Palacio",
@@ -45,8 +35,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.65",
-      "nota": "Cierre del martes 1 dic (Dow Jones vía Infobae), el peso se apreció 0.23 %"
+      "valor": "$19.60",
+      "nota": "Apertura del miércoles 2 dic (Dow Jones vía Infobae); baja de 0.33 % frente al cierre de 19.66"
     },
     {
       "nombre": "Gasolina Magna",
@@ -66,12 +56,16 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 19:00 h",
-      "texto": "Encendido Navideño de Lerdo frente a la Presidencia Municipal: pino monumental, Paseo Sarabia y Plaza de Armas, con chocolate caliente y música en vivo gratis"
+      "hora": "Hoy",
+      "texto": "Oficina Móvil del SAT en el auditorio Benito Juárez de la Presidencia de Gómez Palacio: RFC, e.firma y constancia de situación fiscal, con registro previo"
+    },
+    {
+      "hora": "4–6 dic",
+      "texto": "Sexta Feria de la Miel en el Museo Interactivo Acertijo de Gómez Palacio: venta de miel y propóleo, visitas a apiario y cine; vie 4 desde 10:00 h, sáb 8:00–20:00 h, dom 8:00–16:00 h"
     },
     {
       "hora": "2–6 dic",
-      "texto": "Semifinales del Apertura 2026: Toluca-Cruz Azul (mié 2, 20:00 h) y Monterrey-Chivas (jue 3, 21:00 h); vueltas el sáb 5 (21:00 h) y dom 6 (20:07 h)"
+      "texto": "Semifinales del Apertura 2026: Toluca-Cruz Azul hoy miércoles 2 (20:00 h) y Monterrey-Chivas el jueves 3 (21:00 h); vueltas el sáb 5 (21:00 h) y dom 6 (20:07 h)"
     },
     {
       "hora": "Hasta 7 dic, 18:00 h",
@@ -146,7 +140,7 @@
       "texto": "Descuentos vehiculares en Centros Multipago de Gómez Palacio y Lerdo: 50 % en licencias y 5 mil pesos para regularizar autos con más de cinco años de adeudo"
     },
     {
-      "hora": "2 dic, 10:00 h",
+      "hora": "Hoy, 10:00 h",
       "texto": "Abren las áreas públicas de la Bodega Nacional de Arte en la Cuarta Sección de Chapultepec (CDMX)"
     },
     {
@@ -158,8 +152,8 @@
       "texto": "Conferencias empresariales gratuitas de Canacintra Gómez Palacio a cambio de un juguete nuevo, sin baterías y no bélico"
     },
     {
-      "hora": "6 dic",
-      "texto": "Votación de la quinta edición del Presupuesto Participativo de la capital, con 150 millones de pesos"
+      "hora": "6 dic, desde 8:00 h",
+      "texto": "Votación del Presupuesto Participativo de la capital en 64 centros (Plaza de Armas, Parque Guadiana, Paseo Durango, Parque Lineal y zona rural); con credencial de elector, hasta cinco proyectos del distrito; bolsa de 150 millones"
     },
     {
       "hora": "Lun a vie, 8:00–15:00 h",
