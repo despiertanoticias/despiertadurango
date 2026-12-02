@@ -1,0 +1,18 @@
+{
+  "titulo": "Amazon lanza Ergo, un modelo de IA abierto para competir con los modelos chinos",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-01T18:22",
+  "resumen": "Amazon presentó en AWS re:Invent, en Las Vegas, Ergo, un modelo de razonamiento orientado a programación y tareas empresariales con agentes. Es de pesos abiertos: las empresas pueden descargarlo de Hugging Face, modificarlo y usarlo comercialmente sin pagar licencia.",
+  "cuerpo": "Tiene 1.1 billones de parámetros, aunque solo activa unos 55 mil millones por token. En Amazon Bedrock cuesta 1 dólar por millón de tokens de entrada y 3 por millón de salida. Según pruebas internas de Amazon, no evaluadas de forma independiente, es más rápido y barato que Kimi K3.1 Pro, de Moonshot AI. Peter DeSantis, vicepresidente de AWS, dijo que es «el primer paso de una nueva etapa».",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Expansión",
+      "enlace": "https://expansion.mx/tecnologia/2026/12/01/amazon-ergo-inteligencia-artificial-modelos-chinos"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

@@ -1,11 +1,11 @@
 {
   "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": "",
     "max": 29,
     "min": 5,
-    "texto": "Mañana fresca y tarde cálida en la capital: Conagua prevé una máxima de hasta 29 °C este martes, sin lluvia, con rachas de 30 a 40 km/h (Contacto Hoy). El SMN mantiene heladas en la sierra, con mínimas de -10 a -5 °C, y vientos de 30 a 50 km/h en el estado (Uno TV). Desde el miércoles se esperan amaneceres de 5 a 6 °C y rachas de hasta 50 km/h.",
+    "texto": "Tarde templada en la capital tras una mañana fresca, con máxima de hasta 28-29 °C y rachas de hasta 38 km/h (El Siglo de Durango, Contacto Hoy). Para el miércoles 2, Conagua prevé una mínima de 4 a 5 °C y máxima de 24 a 25 °C, con cielo mayormente despejado y 1 % de probabilidad de lluvia. En la sierra siguen las heladas de -10 a -5 °C (SMN).",
     "laguna_max": 26,
     "laguna_min": 8,
     "filas": [
@@ -16,12 +16,12 @@
       },
       {
         "nombre": "Viento",
-        "valor": "Rachas de 30 a 40 km/h",
+        "valor": "Rachas de hasta 38 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Miércoles 2",
-        "valor": "Mínima de 5 a 6 °C, rachas de 40 a 50 km/h",
+        "valor": "Mínima de 4 a 5 °C, máxima de 24 a 25 °C, 1 % de lluvia (Conagua)",
         "nivel": "warn"
       },
       {
@@ -45,23 +45,23 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.68",
-      "nota": "Cierre del lunes 30 nov (Bloomberg vía El Financiero), depreciación de 0.19 %; llegó a 19.79 en la sesión"
+      "valor": "$19.65",
+      "nota": "Cierre del martes 1 dic (Dow Jones vía Infobae), el peso se apreció 0.23 %"
     },
     {
       "nombre": "Gasolina Magna",
       "valor": "$23.92",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 30 nov"
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 1 dic"
     },
     {
       "nombre": "Gasolina Premium",
       "valor": "$29.16",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 30 nov"
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 1 dic"
     },
     {
       "nombre": "Diésel",
-      "valor": "$26.98",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 30 nov"
+      "valor": "$26.97",
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), consulta del 1 dic"
     }
   ],
   "agenda": [
@@ -72,6 +72,14 @@
     {
       "hora": "2–6 dic",
       "texto": "Semifinales del Apertura 2026: Toluca-Cruz Azul (mié 2, 20:00 h) y Monterrey-Chivas (jue 3, 21:00 h); vueltas el sáb 5 (21:00 h) y dom 6 (20:07 h)"
+    },
+    {
+      "hora": "Hasta 7 dic, 18:00 h",
+      "texto": "Procesión, rosario y misa diarios en la Catedral rumbo a la fiesta patronal de la Inmaculada Concepción (8 dic); habrá concierto de música novohispana y kermés"
+    },
+    {
+      "hora": "Hasta 28 dic",
+      "texto": "Renovación de abonos de Alacranes de Durango para el Clausura 2027: 1,800 pesos (2,100 para nuevos abonados) en taquillas del Estadio Francisco Zarco o Boletomóvil"
     },
     {
       "hora": "4 dic, 7:50–11:00 h",
@@ -163,7 +171,7 @@
     },
     {
       "hora": "10–13 dic",
-      "texto": "Romería guadalupana alrededor del Santuario de Guadalupe y la explanada de Insurgentes, con más de mil puestos"
+      "texto": "Romería guadalupana alrededor del Santuario de Guadalupe y la explanada de Insurgentes, con unos mil puestos y una franja libre para peregrinos y danzantes; retiro de puestos el 14"
     },
     {
       "hora": "15 nov–20 dic",
