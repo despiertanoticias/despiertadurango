@@ -1,33 +1,28 @@
 {
-  "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Jueves 3 de diciembre de 2026",
+  "actualizado": "06:35 h",
   "clima": {
     "ahora": "",
-    "max": 25,
-    "min": 5,
-    "texto": "Miércoles con mínima de 4 a 5 °C y máxima de 24 a 25 °C en la capital (Conagua). Por el frente frío 10 hay rachas de viento de 40 a 50 km/h, sobre todo de 11:00 a 17:00 h, y posible aguanieve o nieve ligera en Guanaceví. El jueves 3 la capital tendría una mínima cercana a 3 °C y máxima de 24 °C con 1 % de probabilidad de lluvia; para la madrugada del viernes el SMN prevé de -10 a -5 °C en la sierra (El Siglo de Durango).",
+    "max": 24,
+    "min": 3,
+    "texto": "Jueves con mínima cercana a 3 °C y máxima de 24 °C en la capital, entre las 14:00 y las 16:00 h, cielo despejado y 1 % de probabilidad de lluvia (El Siglo de Durango con datos de Conagua). Por el frente frío 10, el SMN prevé en el estado vientos de 20 a 30 km/h con rachas de hasta 60 km/h, y para la madrugada del viernes 4 temperaturas de -10 a -5 °C con heladas en las partes altas de la sierra. En Tamazula hay 60 % de probabilidad de lluvia.",
     "laguna_max": 27,
     "laguna_min": 14,
     "filas": [
       {
-        "nombre": "Capital, miércoles",
-        "valor": "4 a 25 °C, cielo despejado (Conagua)",
+        "nombre": "Capital, jueves",
+        "valor": "3 a 24 °C, despejado, 1 % de lluvia",
         "nivel": "warn"
       },
       {
-        "nombre": "Viento",
-        "valor": "Rachas de 40 a 50 km/h, de 11:00 a 17:00 h",
+        "nombre": "Viento (estado)",
+        "valor": "20 a 30 km/h, rachas de hasta 60 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Jueves 3",
-        "valor": "3 a 24 °C, 1 % de lluvia; rachas estatales de hasta 60 km/h",
+        "nombre": "El Salto",
+        "valor": "1 a 18 °C, mayormente soleado",
         "nivel": "warn"
-      },
-      {
-        "nombre": "Guanaceví",
-        "valor": "Posible aguanieve o nieve ligera",
-        "nivel": "bad"
       },
       {
         "nombre": "Sierra, viernes 4",
@@ -35,26 +30,23 @@
         "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, jueves",
+        "nombre": "Tamazula",
+        "valor": "13 a 27 °C, 60 % de lluvia por la mañana",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Gómez Palacio",
         "valor": "14 a 27 °C, sin lluvia",
         "nivel": "ok"
       }
     ]
   },
-  "carreteras": [
-    {
-      "nombre": "Durango-Mazatlán, km 156",
-      "icono": "40D",
-      "color": "#10275d",
-      "estado": "Paso intermitente por tractocamión incendiado (Capufe, reporte de la mañana)",
-      "nivel": "warn"
-    }
-  ],
+  "carreteras": [],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.52",
-      "nota": "Cierre del miércoles 2 dic (Dow Jones vía Infobae); el peso gana 0.72 % frente al cierre de 19.66"
+      "valor": "$19.64",
+      "nota": "Apertura del jueves 3 dic (Dow Jones vía Infobae); cierre previo de 19.53"
     },
     {
       "nombre": "Gasolina Magna",
@@ -90,8 +82,8 @@
       "texto": "Sexta Feria de la Miel en el Museo Interactivo Acertijo de Gómez Palacio: venta de miel y propóleo, visitas a apiario y cine; vie 4 desde 10:00 h, sáb 8:00–20:00 h, dom 8:00–16:00 h"
     },
     {
-      "hora": "2–6 dic",
-      "texto": "Semifinales del Apertura 2026: Toluca-Cruz Azul hoy miércoles 2 (20:00 h) y Monterrey-Chivas el jueves 3 (21:00 h); vueltas el sáb 5 (21:00 h) y dom 6 (20:07 h)"
+      "hora": "3–6 dic",
+      "texto": "Semifinales del Apertura 2026: Monterrey-Chivas hoy jueves 3 (21:00 h); vueltas Cruz Azul-Toluca el sáb 5 (21:00 h; ida 2-1 para Toluca) y Chivas-Monterrey el dom 6 (20:07 h)"
     },
     {
       "hora": "Hasta 7 dic, 18:00 h",
@@ -164,10 +156,6 @@
     {
       "hora": "Todo diciembre, 8:00–15:00 h",
       "texto": "Descuentos vehiculares en Centros Multipago de Gómez Palacio y Lerdo: 50 % en licencias y 5 mil pesos para regularizar autos con más de cinco años de adeudo"
-    },
-    {
-      "hora": "Hoy, 10:00 h",
-      "texto": "Abren las áreas públicas de la Bodega Nacional de Arte en la Cuarta Sección de Chapultepec (CDMX)"
     },
     {
       "hora": "1–11 dic",
