@@ -1,42 +1,60 @@
 {
   "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": "",
     "max": 25,
     "min": 5,
-    "texto": "Amanecer frío en la capital: Conagua prevé para este miércoles una mínima de 4 a 5 °C y una máxima de 24 a 25 °C, con cielo mayormente despejado y 1 % de probabilidad de lluvia (El Siglo de Durango). En la sierra siguen las heladas.",
-    "laguna_max": 26,
-    "laguna_min": 8,
+    "texto": "Miércoles con mínima de 4 a 5 °C y máxima de 24 a 25 °C en la capital (Conagua). Por el frente frío 10 hay rachas de viento de 40 a 50 km/h, sobre todo de 11:00 a 17:00 h, y posible aguanieve o nieve ligera en Guanaceví. El jueves 3 la capital tendría una mínima cercana a 3 °C y máxima de 24 °C con 1 % de probabilidad de lluvia; para la madrugada del viernes el SMN prevé de -10 a -5 °C en la sierra (El Siglo de Durango).",
+    "laguna_max": 27,
+    "laguna_min": 14,
     "filas": [
       {
         "nombre": "Capital, miércoles",
-        "valor": "Mínima de 4 a 5 °C, máxima de 24 a 25 °C (Conagua)",
+        "valor": "4 a 25 °C, cielo despejado (Conagua)",
         "nivel": "warn"
       },
       {
-        "nombre": "Lluvia",
-        "valor": "1 % de probabilidad, cielo mayormente despejado",
-        "nivel": "ok"
+        "nombre": "Viento",
+        "valor": "Rachas de 40 a 50 km/h, de 11:00 a 17:00 h",
+        "nivel": "warn"
       },
       {
-        "nombre": "Sierra",
-        "valor": "Heladas de -10 a -5 °C (SMN, último reporte)",
+        "nombre": "Jueves 3",
+        "valor": "3 a 24 °C, 1 % de lluvia; rachas estatales de hasta 60 km/h",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Guanaceví",
+        "valor": "Posible aguanieve o nieve ligera",
         "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio",
-        "valor": "8 a 26 °C, último dato disponible (Meteored)",
+        "nombre": "Sierra, viernes 4",
+        "valor": "-10 a -5 °C, heladas (SMN)",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Gómez Palacio, jueves",
+        "valor": "14 a 27 °C, sin lluvia",
         "nivel": "ok"
       }
     ]
   },
-  "carreteras": [],
+  "carreteras": [
+    {
+      "nombre": "Durango-Mazatlán, km 156",
+      "icono": "40D",
+      "color": "#10275d",
+      "estado": "Paso intermitente por tractocamión incendiado (Capufe, reporte de la mañana)",
+      "nivel": "warn"
+    }
+  ],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.60",
-      "nota": "Apertura del miércoles 2 dic (Dow Jones vía Infobae); baja de 0.33 % frente al cierre de 19.66"
+      "valor": "$19.52",
+      "nota": "Cierre del miércoles 2 dic (Dow Jones vía Infobae); el peso gana 0.72 % frente al cierre de 19.66"
     },
     {
       "nombre": "Gasolina Magna",
@@ -56,8 +74,16 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy",
-      "texto": "Oficina Móvil del SAT en el auditorio Benito Juárez de la Presidencia de Gómez Palacio: RFC, e.firma y constancia de situación fiscal, con registro previo"
+      "hora": "6 dic, 6:30 h",
+      "texto": "Tour al Puente de Ojuela desde la Plazuela Juárez de Lerdo: 350 pesos con transporte, desayuno y recorrido por Mapimí; apartar en la Plazuela Juárez"
+    },
+    {
+      "hora": "8–9 dic",
+      "texto": "Pago de aguinaldo a unos 30 mil trabajadores de la educación federalizados (secciones 12 y 35 del SNTE)"
+    },
+    {
+      "hora": "Hasta 4 dic",
+      "texto": "Reparación de la línea norte de Agua Saludable en Lerdo; el norte y la zona rural de Gómez Palacio sin envío del acueducto mientras tanto"
     },
     {
       "hora": "4–6 dic",
