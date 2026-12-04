@@ -1,42 +1,37 @@
 {
-  "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Viernes 4 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
     "ahora": "",
-    "max": 24,
-    "min": 3,
-    "texto": "Jueves con mínima cercana a 3 °C y máxima de 24 °C en la capital, cielo despejado y 1 % de probabilidad de lluvia (El Siglo de Durango con datos de Conagua). Para el viernes 4 se esperan de nuevo mañanas frías: mínima de 4 °C, máxima de 28 °C y 11 °C por la noche en la capital, con rachas de hasta 40 km/h; en el norte del estado, de 50 a 60 km/h. El frente frío 10 sigue sobre el estado y se acerca el sistema 11. El jueves amaneció con -3.5 °C en San Bernardo y La Rosilla (Guanaceví).",
+    "max": 28,
+    "min": 4,
+    "texto": "Viernes con mañana fría y cielo despejado en la capital: mínima de 4 °C, máxima de 28 °C y 11 °C por la noche, con rachas de hasta 40 km/h; en el norte del estado, de 50 a 60 km/h (El Siglo de Durango con datos de Conagua). El frente frío 10 sigue sobre el estado y se acerca el sistema 11; el SMN prevé mínimas de -10 a -5 °C en la sierra en la madrugada del sábado.",
     "laguna_max": 27,
     "laguna_min": 14,
     "filas": [
       {
-        "nombre": "Capital, jueves",
-        "valor": "3 a 24 °C, despejado, 1 % de lluvia",
+        "nombre": "Capital, viernes 4",
+        "valor": "4 a 28 °C, despejado",
         "nivel": "warn"
       },
       {
-        "nombre": "Capital, viernes 4",
-        "valor": "4 a 28 °C, despejado, rachas de 40 km/h",
+        "nombre": "Viento, capital",
+        "valor": "Rachas de hasta 40 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Viento, norte del estado",
-        "valor": "Rachas de 50 a 60 km/h el viernes",
+        "valor": "Rachas de 50 a 60 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Mínimas del jueves",
-        "valor": "-3.5 °C en San Bernardo y La Rosilla; -2 °C en Ocampo",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Sierra, viernes 4",
+        "nombre": "Sierra, madrugada del sábado 5",
         "valor": "-10 a -5 °C, heladas (SMN)",
         "nivel": "bad"
       },
       {
         "nombre": "Gómez Palacio",
-        "valor": "14 a 27 °C, sin lluvia",
+        "valor": "14 a 27 °C, sin lluvia (dato del jueves)",
         "nivel": "ok"
       }
     ]
@@ -45,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.70",
-      "nota": "Cierre del jueves 3 dic (Dow Jones vía Infobae), alza de 0.88 % frente al 19.53 previo"
+      "valor": "$19.85",
+      "nota": "Apertura del viernes 4 dic (Dow Jones vía Infobae), alza de 0.87 % frente al cierre de 19.68"
     },
     {
       "nombre": "Gasolina Magna",
@@ -65,6 +60,22 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "4 dic, 13:00 h",
+      "texto": "Juguetón 17 en la Plaza Principal de Cuencamé, por primera vez en ese municipio; acopio desde las 9:00 h en el Museo Acertijo (Gómez Palacio) y la Plaza Principal de Lerdo; meta de 67 mil 1 juguetes"
+    },
+    {
+      "hora": "4–15 dic, 8:00–15:00 h",
+      "texto": "Módulos móviles del INE para trámites de credencial en Cuencamé, Santa Clara, San Juan de Guadalupe, Simón Bolívar, Lerdo, Peñón Blanco, Canatlán, Nuevo Ideal, Pánuco de Coronado, Nazas, Rodeo y Súchil"
+    },
+    {
+      "hora": "6 dic, 10:00–18:00 h",
+      "texto": "Feria de Productos del Campo de Sembrando Vida (Durango-Zacatecas) en la Plaza IV Centenario: productos agroecológicos, alimentos, artesanías y plantas"
+    },
+    {
+      "hora": "5–6 dic",
+      "texto": "Vueltas de semifinales del Apertura 2026: Cruz Azul-Toluca el sáb 5 (21:00 h; ida 2-1 para Toluca) y Chivas-Monterrey el dom 6 (20:07 h, Estadio Akron; ida 0-0)"
+    },
     {
       "hora": "4–5 dic, 10:00–19:00 h",
       "texto": "Mercadito Solidario «Emprendedor Navideño» en la Plaza de Armas de Gómez Palacio: artesanías, alimentos y presentaciones navideñas"
@@ -90,10 +101,6 @@
       "texto": "Sexta Feria de la Miel en el Museo Interactivo Acertijo de Gómez Palacio: venta de miel y propóleo, visitas a apiario y cine; vie 4 desde 10:00 h, sáb 8:00–20:00 h, dom 8:00–16:00 h"
     },
     {
-      "hora": "3–6 dic",
-      "texto": "Semifinales del Apertura 2026: Monterrey-Chivas hoy jueves 3 (21:00 h); vueltas Cruz Azul-Toluca el sáb 5 (21:00 h; ida 2-1 para Toluca) y Chivas-Monterrey el dom 6 (20:07 h)"
-    },
-    {
       "hora": "Hasta 7 dic, 18:00 h",
       "texto": "Procesión, rosario y misa diarios en la Catedral rumbo a la fiesta patronal de la Inmaculada Concepción (8 dic); habrá concierto de música novohispana y kermés"
     },
@@ -104,10 +111,6 @@
     {
       "hora": "4 dic, 7:50–11:00 h",
       "texto": "Cuarta Carrera por la Inclusión en el bulevar Estación Central, con más de 1,200 participantes y los 30 Centros de Atención Múltiple"
-    },
-    {
-      "hora": "4 dic, 06:30 h",
-      "texto": "La Luna, Venus y la estrella Espiga se verán juntas al este-sureste antes del amanecer"
     },
     {
       "hora": "13–14 dic",
