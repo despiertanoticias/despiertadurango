@@ -1,11 +1,11 @@
 {
   "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "06:35 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": "",
     "max": 24,
     "min": 3,
-    "texto": "Jueves con mínima cercana a 3 °C y máxima de 24 °C en la capital, entre las 14:00 y las 16:00 h, cielo despejado y 1 % de probabilidad de lluvia (El Siglo de Durango con datos de Conagua). Por el frente frío 10, el SMN prevé en el estado vientos de 20 a 30 km/h con rachas de hasta 60 km/h, y para la madrugada del viernes 4 temperaturas de -10 a -5 °C con heladas en las partes altas de la sierra. En Tamazula hay 60 % de probabilidad de lluvia.",
+    "texto": "Jueves con mínima cercana a 3 °C y máxima de 24 °C en la capital, cielo despejado y 1 % de probabilidad de lluvia (El Siglo de Durango con datos de Conagua). Para el viernes 4 se esperan de nuevo mañanas frías: mínima de 4 °C, máxima de 28 °C y 11 °C por la noche en la capital, con rachas de hasta 40 km/h; en el norte del estado, de 50 a 60 km/h. El frente frío 10 sigue sobre el estado y se acerca el sistema 11. El jueves amaneció con -3.5 °C en San Bernardo y La Rosilla (Guanaceví).",
     "laguna_max": 27,
     "laguna_min": 14,
     "filas": [
@@ -15,24 +15,24 @@
         "nivel": "warn"
       },
       {
-        "nombre": "Viento (estado)",
-        "valor": "20 a 30 km/h, rachas de hasta 60 km/h",
+        "nombre": "Capital, viernes 4",
+        "valor": "4 a 28 °C, despejado, rachas de 40 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "El Salto",
-        "valor": "1 a 18 °C, mayormente soleado",
+        "nombre": "Viento, norte del estado",
+        "valor": "Rachas de 50 a 60 km/h el viernes",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Mínimas del jueves",
+        "valor": "-3.5 °C en San Bernardo y La Rosilla; -2 °C en Ocampo",
+        "nivel": "bad"
       },
       {
         "nombre": "Sierra, viernes 4",
         "valor": "-10 a -5 °C, heladas (SMN)",
         "nivel": "bad"
-      },
-      {
-        "nombre": "Tamazula",
-        "valor": "13 a 27 °C, 60 % de lluvia por la mañana",
-        "nivel": "warn"
       },
       {
         "nombre": "Gómez Palacio",
@@ -45,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.64",
-      "nota": "Apertura del jueves 3 dic (Dow Jones vía Infobae); cierre previo de 19.53"
+      "valor": "$19.70",
+      "nota": "Cierre del jueves 3 dic (Dow Jones vía Infobae), alza de 0.88 % frente al 19.53 previo"
     },
     {
       "nombre": "Gasolina Magna",
@@ -65,6 +65,14 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "4–5 dic, 10:00–19:00 h",
+      "texto": "Mercadito Solidario «Emprendedor Navideño» en la Plaza de Armas de Gómez Palacio: artesanías, alimentos y presentaciones navideñas"
+    },
+    {
+      "hora": "4–6 dic",
+      "texto": "Mercado del Bienestar en el medio rural de Gómez Palacio: vie 4 ejido Competencia (13:00 h), sáb 5 Villa Gregorio A. García y dom 6 ejido Esmeralda (9:00 h); blocks y tinacos desde 900 pesos"
+    },
     {
       "hora": "6 dic, 6:30 h",
       "texto": "Tour al Puente de Ojuela desde la Plazuela Juárez de Lerdo: 350 pesos con transporte, desayuno y recorrido por Mapimí; apartar en la Plazuela Juárez"
