@@ -1,32 +1,32 @@
 {
-  "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "19:20 h",
+  "fecha": "Sábado 5 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "clima": {
     "ahora": "",
-    "max": 28,
+    "max": 27,
     "min": 4,
-    "texto": "Viernes con mañana fría y cielo despejado en la capital: mínima de 4 °C, máxima de 28 °C y 11 °C por la noche, con rachas de hasta 40 km/h; en el norte del estado, de 50 a 60 km/h (El Siglo de Durango con datos de Conagua). El frente frío 10 sigue sobre el estado y se acerca el sistema 11; el SMN prevé mínimas de -10 a -5 °C en la sierra en la madrugada del sábado.",
+    "texto": "Sábado frío al amanecer en la capital: mínima de 4 a 5 °C y máxima de 26 a 27 °C, con rachas de viento de 40 a 50 km/h y posibles lluvias aisladas (SMN, vía El Siglo de Durango). El frente frío 10 se retira y el 11 trae descenso de temperatura al norte; en la sierra, de -10 a -5 °C con heladas y posible nieve o aguanieve en partes altas.",
     "laguna_max": 27,
     "laguna_min": 14,
     "filas": [
       {
-        "nombre": "Capital, viernes 4",
-        "valor": "4 a 28 °C, despejado",
+        "nombre": "Capital, sábado 5",
+        "valor": "4 a 27 °C",
         "nivel": "warn"
       },
       {
         "nombre": "Viento, capital",
-        "valor": "Rachas de hasta 40 km/h",
+        "valor": "Rachas de 40 a 50 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Viento, norte del estado",
-        "valor": "Rachas de 50 a 60 km/h",
-        "nivel": "warn"
+        "nombre": "Lluvia",
+        "valor": "Aislada, de 0.1 a 5 mm",
+        "nivel": "ok"
       },
       {
-        "nombre": "Sierra, madrugada del sábado 5",
-        "valor": "-10 a -5 °C, heladas (SMN)",
+        "nombre": "Sierra",
+        "valor": "-10 a -5 °C, heladas; posible nieve o aguanieve (SMN)",
         "nivel": "bad"
       },
       {
@@ -41,7 +41,7 @@
     {
       "nombre": "Dólar",
       "valor": "$19.81",
-      "nota": "Cierre del viernes 4 dic (Dow Jones vía Infobae), alza de 0.66 % frente al cierre previo de 19.68"
+      "nota": "Cierre del viernes 4 dic (19.8098 según Banxico, vía El Mañana); el sábado no hay nueva referencia bancaria"
     },
     {
       "nombre": "Gasolina Magna",
@@ -60,6 +60,14 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "5–6 dic, 8:00–18:00 h",
+      "texto": "Cierre del puente del bulevar Francisco Villa en sentido a la Central Camionera por mantenimiento; alternativas: laterales del Francisco Villa, bulevar Patoni y avenida del Ferrocarril"
+    },
+    {
+      "hora": "Fines de semana de dic, desde el 5",
+      "texto": "Entrega de cartillas militares liberadas (clase 2007 y remisos): Gómez Palacio en el Auditorio Benito Juárez de la Presidencia, 9:00–12:00 h (sin servicio el 12); Lerdo en la Plaza de Armas, 8:00–13:00 h. Llevar comprobante original e INE"
+    },
     {
       "hora": "Hasta 7 dic, desde 6:00 h",
       "texto": "Doctor Vagón en Gómez Palacio (antiguas instalaciones ferroviarias, detrás de la Presidencia): consultas, estudios y medicinas gratis; 500 fichas diarias. Cine Vagón gratuito hasta el 6 dic, 18:00 h"
@@ -207,10 +215,6 @@
     {
       "hora": "19 dic",
       "texto": "Montéz de Durango abre la Feria Navideña de la capital en el recinto ferial"
-    },
-    {
-      "hora": "Noviembre",
-      "texto": "Pruebas rápidas gratuitas de antígeno prostático para hombres mayores de 40 años, en la capital y la zona rural"
     },
     {
       "hora": "Hasta fin de dic",
