@@ -1,6 +1,6 @@
 {
   "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "19:20 h",
   "clima": {
     "ahora": "",
     "max": 28,
@@ -40,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.85",
-      "nota": "Apertura del viernes 4 dic (Dow Jones vía Infobae), alza de 0.87 % frente al cierre de 19.68"
+      "valor": "$19.81",
+      "nota": "Cierre del viernes 4 dic (Dow Jones vía Infobae), alza de 0.66 % frente al cierre previo de 19.68"
     },
     {
       "nombre": "Gasolina Magna",
@@ -61,8 +61,8 @@
   ],
   "agenda": [
     {
-      "hora": "4 dic, 13:00 h",
-      "texto": "Juguetón 17 en la Plaza Principal de Cuencamé, por primera vez en ese municipio; acopio desde las 9:00 h en el Museo Acertijo (Gómez Palacio) y la Plaza Principal de Lerdo; meta de 67 mil 1 juguetes"
+      "hora": "Hasta 7 dic, desde 6:00 h",
+      "texto": "Doctor Vagón en Gómez Palacio (antiguas instalaciones ferroviarias, detrás de la Presidencia): consultas, estudios y medicinas gratis; 500 fichas diarias. Cine Vagón gratuito hasta el 6 dic, 18:00 h"
     },
     {
       "hora": "4–15 dic, 8:00–15:00 h",
@@ -93,10 +93,6 @@
       "texto": "Pago de aguinaldo a unos 30 mil trabajadores de la educación federalizados (secciones 12 y 35 del SNTE)"
     },
     {
-      "hora": "Hasta 4 dic",
-      "texto": "Reparación de la línea norte de Agua Saludable en Lerdo; el norte y la zona rural de Gómez Palacio sin envío del acueducto mientras tanto"
-    },
-    {
       "hora": "4–6 dic",
       "texto": "Sexta Feria de la Miel en el Museo Interactivo Acertijo de Gómez Palacio: venta de miel y propóleo, visitas a apiario y cine; vie 4 desde 10:00 h, sáb 8:00–20:00 h, dom 8:00–16:00 h"
     },
@@ -107,10 +103,6 @@
     {
       "hora": "Hasta 28 dic",
       "texto": "Renovación de abonos de Alacranes de Durango para el Clausura 2027: 1,800 pesos (2,100 para nuevos abonados) en taquillas del Estadio Francisco Zarco o Boletomóvil"
-    },
-    {
-      "hora": "4 dic, 7:50–11:00 h",
-      "texto": "Cuarta Carrera por la Inclusión en el bulevar Estación Central, con más de 1,200 participantes y los 30 Centros de Atención Múltiple"
     },
     {
       "hora": "13–14 dic",
@@ -223,10 +215,6 @@
     {
       "hora": "Hasta fin de dic",
       "texto": "Vacunación contra influenza y Covid en centros de salud, plazuela Baca Ortiz y Hospital General 450 (también desde el auto); no requiere derechohabiencia"
-    },
-    {
-      "hora": "3–7 dic",
-      "texto": "Dr. Vagón en Gómez Palacio, detrás de la Presidencia Municipal: 2,500 consultas gratuitas"
     },
     {
       "hora": "Desde 15 nov",
