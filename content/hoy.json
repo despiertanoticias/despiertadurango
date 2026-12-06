@@ -1,33 +1,38 @@
 {
   "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
-    "max": 27,
-    "min": 4,
-    "texto": "Sábado frío al amanecer en la capital: mínima de 4 a 5 °C y máxima de 26 a 27 °C, con rachas de viento de 40 a 50 km/h y posibles lluvias aisladas (SMN, vía El Siglo de Durango). El frente frío 10 se retira y el 11 trae descenso de temperatura al norte; en la sierra, de -10 a -5 °C con heladas y posible nieve o aguanieve en partes altas.",
+    "max": 24,
+    "min": 5,
+    "texto": "Sábado frío al amanecer y templado por la tarde en la capital: mínima cercana a 5 °C y máxima de 23 a 24 °C entre las 13:00 y las 16:00 h, cielo mayormente despejado y sin lluvia; viento de 15 a 20 km/h con ráfagas de más de 45 km/h (SMN, vía El Siglo de Durango). Por el frente frío 11, en el estado hay rachas de 50 a 70 km/h y, en la sierra, de -10 a -5 °C con heladas. La madrugada del domingo, entre 5 y 8 °C.",
     "laguna_max": 27,
     "laguna_min": 14,
     "filas": [
       {
         "nombre": "Capital, sábado 5",
-        "valor": "4 a 27 °C",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Viento, capital",
-        "valor": "Rachas de 40 a 50 km/h",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Lluvia",
-        "valor": "Aislada, de 0.1 a 5 mm",
+        "valor": "5 a 24 °C, sin lluvia",
         "nivel": "ok"
       },
       {
+        "nombre": "Viento, capital",
+        "valor": "15–20 km/h, ráfagas de más de 45 km/h",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Viento, estado",
+        "valor": "Rachas de 50 a 70 km/h",
+        "nivel": "warn"
+      },
+      {
         "nombre": "Sierra",
-        "valor": "-10 a -5 °C, heladas; posible nieve o aguanieve (SMN)",
+        "valor": "-10 a -5 °C, heladas",
         "nivel": "bad"
+      },
+      {
+        "nombre": "Madrugada del domingo",
+        "valor": "5 a 8 °C en la capital",
+        "nivel": "warn"
       },
       {
         "nombre": "Gómez Palacio",
@@ -61,6 +66,10 @@
   ],
   "agenda": [
     {
+      "hora": "5 dic, 20:00 h",
+      "texto": "Cierre del taller audiovisual Mai Vidio en el Centro de las Artes Casa Faya de Gómez Palacio: entrega de certificados y proyección del videoclip «Niños Groseros»"
+    },
+    {
       "hora": "5–6 dic, 8:00–18:00 h",
       "texto": "Cierre del puente del bulevar Francisco Villa en sentido a la Central Camionera por mantenimiento; alternativas: laterales del Francisco Villa, bulevar Patoni y avenida del Ferrocarril"
     },
@@ -83,10 +92,6 @@
     {
       "hora": "5–6 dic",
       "texto": "Vueltas de semifinales del Apertura 2026: Cruz Azul-Toluca el sáb 5 (21:00 h; ida 2-1 para Toluca) y Chivas-Monterrey el dom 6 (20:07 h, Estadio Akron; ida 0-0)"
-    },
-    {
-      "hora": "4–5 dic, 10:00–19:00 h",
-      "texto": "Mercadito Solidario «Emprendedor Navideño» en la Plaza de Armas de Gómez Palacio: artesanías, alimentos y presentaciones navideñas"
     },
     {
       "hora": "4–6 dic",
@@ -123,10 +128,6 @@
     {
       "hora": "23 dic, 19:28 h",
       "texto": "Luna llena de diciembre, la «Luna Fría»; en la capital saldrá hacia las 18:01"
-    },
-    {
-      "hora": "5 dic, 9:00 h",
-      "texto": "Radiomaratón 2026 del DIF Estatal en la plaza IV Centenario; meta de más de 260 mil juguetes, con «Auto Sonrisas» para donar sin bajar del auto"
     },
     {
       "hora": "13 dic–13 ene, 13:00–22:00 h",
@@ -177,7 +178,7 @@
       "texto": "Conferencias empresariales gratuitas de Canacintra Gómez Palacio a cambio de un juguete nuevo, sin baterías y no bélico"
     },
     {
-      "hora": "6 dic, desde 8:00 h",
+      "hora": "6 dic, 8:00–17:00 h",
       "texto": "Votación del Presupuesto Participativo de la capital en 64 centros (Plaza de Armas, Parque Guadiana, Paseo Durango, Parque Lineal y zona rural); con credencial de elector, hasta cinco proyectos del distrito; bolsa de 150 millones"
     },
     {
