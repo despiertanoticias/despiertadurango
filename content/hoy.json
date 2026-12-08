@@ -1,11 +1,11 @@
 {
-  "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Martes 8 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "clima": {
     "ahora": "",
     "max": 26,
     "min": 7,
-    "texto": "El frente frío 11 se aleja. Para el martes 8 se espera un día mayormente soleado en la capital: mínima de 7 °C, máxima de 26 °C y cerca de 10 °C por la noche, con rachas de viento de hasta 50 km/h. No se prevén heladas; hay mínima probabilidad de lluvia en Tamazula, Guanaceví y Topia. Esta madrugada La Rosilla (Guanaceví) llegó a -12 °C (El Siglo de Durango).",
+    "texto": "Martes mayormente soleado en la capital: mínima de 7 °C, máxima de 26 °C y cerca de 10 °C por la noche, con rachas de viento de hasta 50 km/h (El Siglo de Durango). Por el frente frío 11 se prevén madrugadas de -10 a -5 °C en la sierra del 8 al 11 de diciembre; no se descartan heladas en otros municipios.",
     "laguna_max": 21,
     "laguna_min": 10,
     "filas": [
@@ -25,12 +25,12 @@
         "nivel": "ok"
       },
       {
-        "nombre": "Sierra, lunes 7",
-        "valor": "La Rosilla -12 °C; San Bernardo -5.5 °C; Navíos -2 °C",
+        "nombre": "Sierra, 8 al 11 dic",
+        "valor": "Madrugadas de -10 a -5 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Heladas martes 8",
+        "nombre": "Heladas en la capital, martes 8",
         "valor": "No se pronostican",
         "nivel": "ok"
       },
@@ -43,11 +43,6 @@
         "nombre": "Domingo 13",
         "valor": "Madrugada más fría: cerca de 4 °C",
         "nivel": "warn"
-      },
-      {
-        "nombre": "Lerdo, lunes 7",
-        "valor": "Mínima de 8 °C",
-        "nivel": "ok"
       }
     ]
   },
@@ -55,8 +50,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.82",
-      "nota": "Cierre promedio del lunes 7 dic (Dow Jones, vía Infobae), +0.24 %"
+      "valor": "$19.86",
+      "nota": "Apertura del martes 8 dic (Dow Jones, vía Infobae); cierre previo 19.83"
     },
     {
       "nombre": "Gasolina Magna",
@@ -75,6 +70,10 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "7–18 dic",
+      "texto": "El IEPC recibe propuestas de instituciones académicas para auditar el PREP de la elección local de 2027; designará al auditor a más tardar el 22 de enero"
+    },
     {
       "hora": "Desde 1 ene 2027",
       "texto": "Salario mínimo general de 348.12 pesos diarios (aumento de 10.5 %); en Durango aplica la zona general"
