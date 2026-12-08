@@ -1,47 +1,52 @@
 {
   "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "07:25 h",
+  "actualizado": "18:55 h",
   "clima": {
     "ahora": "",
-    "max": 25,
-    "min": 6,
-    "texto": "Lunes frío al amanecer y templado por la tarde en la capital: mínima de 6 a 7 °C (Conagua) y máxima cercana a 25 °C entre las 14:00 y las 16:00 h. Nublado en la madrugada, más sol desde media mañana y nubes de nuevo al anochecer. Lluvia: 7 % de día y 2 % por la noche. En la sierra alta, el SMN prevé de -10 a -5 °C con heladas este lunes y el martes 8 (El Siglo de Durango).",
+    "max": 26,
+    "min": 7,
+    "texto": "El frente frío 11 se aleja. Para el martes 8 se espera un día mayormente soleado en la capital: mínima de 7 °C, máxima de 26 °C y cerca de 10 °C por la noche, con rachas de viento de hasta 50 km/h. No se prevén heladas; hay mínima probabilidad de lluvia en Tamazula, Guanaceví y Topia. Esta madrugada La Rosilla (Guanaceví) llegó a -12 °C (El Siglo de Durango).",
     "laguna_max": 21,
     "laguna_min": 10,
     "filas": [
       {
-        "nombre": "Capital, lunes 7",
-        "valor": "6–7 a 25 °C",
+        "nombre": "Capital, martes 8",
+        "valor": "7 a 26 °C, mayormente soleado",
         "nivel": "ok"
       },
       {
-        "nombre": "Lluvia",
-        "valor": "7 % de día, 2 % de noche",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Sierra",
-        "valor": "-10 a -5 °C, heladas lunes 7 y martes 8",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "El Salto",
-        "valor": "5 a 19 °C",
+        "nombre": "Viento",
+        "valor": "Rachas de hasta 50 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Santiago Papasquiaro",
-        "valor": "7 a 25 °C, mayormente soleado",
+        "nombre": "Lluvia en la capital",
+        "valor": "10 % o menos toda la semana",
         "nivel": "ok"
       },
       {
-        "nombre": "Tamazula",
-        "valor": "14–17 a 30 °C",
+        "nombre": "Sierra, lunes 7",
+        "valor": "La Rosilla -12 °C; San Bernardo -5.5 °C; Navíos -2 °C",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Heladas martes 8",
+        "valor": "No se pronostican",
         "nivel": "ok"
       },
       {
-        "nombre": "Gómez Palacio y Lerdo",
-        "valor": "10 a 21 °C, soleado",
+        "nombre": "Jueves 10",
+        "valor": "Día más fresco de la semana: 6 a 17 °C",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Domingo 13",
+        "valor": "Madrugada más fría: cerca de 4 °C",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Lerdo, lunes 7",
+        "valor": "Mínima de 8 °C",
         "nivel": "ok"
       }
     ]
@@ -50,8 +55,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.81",
-      "nota": "Cierre del viernes 4 dic (19.8098 según Banxico, vía El Mañana); el sábado no hay nueva referencia bancaria"
+      "valor": "$19.82",
+      "nota": "Cierre promedio del lunes 7 dic (Dow Jones, vía Infobae), +0.24 %"
     },
     {
       "nombre": "Gasolina Magna",
@@ -71,8 +76,24 @@
   ],
   "agenda": [
     {
-      "hora": "7 dic",
-      "texto": "El Gobierno federal anuncia hoy el aumento al salario mínimo para 2027"
+      "hora": "Desde 1 ene 2027",
+      "texto": "Salario mínimo general de 348.12 pesos diarios (aumento de 10.5 %); en Durango aplica la zona general"
+    },
+    {
+      "hora": "Dic",
+      "texto": "Ruta de las Sonrisas: 15 camiones reparten juguetes y aguinaldos en escuelas de los 39 municipios, con meta de 300 mil juguetes"
+    },
+    {
+      "hora": "18 dic",
+      "texto": "Desfile Navideño del Municipio de Durango por la avenida 20 de Noviembre (se movió del jueves 17 al viernes 18)"
+    },
+    {
+      "hora": "13 dic–3 ene",
+      "texto": "Operativo Paisano en Gómez Palacio, con orientación y teléfonos de denuncia; vigilancia en bancos y comercios de tarde y noche hasta el 6 de enero"
+    },
+    {
+      "hora": "8 dic, 10:30 h",
+      "texto": "La presidenta Sheinbaum entrega equipo policial en Mazatlán; no habrá conferencia matutina ese día"
     },
     {
       "hora": "Dic–ene",
@@ -83,8 +104,8 @@
       "texto": "Refugios temporales en Gómez Palacio para 440 personas: Gimnasio Luis L. Vargas, Gimnasio Jesús Ibarra Rayas (Chapala), Centro Deportivo San Antonio y Auditorio Centenario; reportes al 911"
     },
     {
-      "hora": "10 y 13 dic",
-      "texto": "Final del Apertura 2026: Cruz Azul contra Chivas; ida el jueves 10 y vuelta el domingo 13"
+      "hora": "10 y 13 dic, 20:00 h",
+      "texto": "Final del Apertura 2026: Cruz Azul contra Chivas; ida el jueves 10 a las 20:00 h en el Estadio Banorte y vuelta el domingo 13 a las 20:06 h en el Estadio Akron"
     },
     {
       "hora": "8 dic, 18:40 h",
@@ -99,20 +120,12 @@
       "texto": "Entrega de cartillas militares liberadas (clase 2007 y remisos): Gómez Palacio en el Auditorio Benito Juárez de la Presidencia, 9:00–12:00 h (sin servicio el 12); Lerdo en la Plaza de Armas, 8:00–13:00 h. Llevar comprobante original e INE"
     },
     {
-      "hora": "Hasta 7 dic, desde 6:00 h",
-      "texto": "Doctor Vagón en Gómez Palacio (antiguas instalaciones ferroviarias, detrás de la Presidencia): consultas, estudios y medicinas gratis; 500 fichas diarias. Cine Vagón gratuito hasta el 6 dic, 18:00 h"
-    },
-    {
       "hora": "4–15 dic, 8:00–15:00 h",
       "texto": "Módulos móviles del INE para trámites de credencial en Cuencamé, Santa Clara, San Juan de Guadalupe, Simón Bolívar, Lerdo, Peñón Blanco, Canatlán, Nuevo Ideal, Pánuco de Coronado, Nazas, Rodeo y Súchil"
     },
     {
       "hora": "8–9 dic",
       "texto": "Pago de aguinaldo a unos 30 mil trabajadores de la educación federalizados (secciones 12 y 35 del SNTE)"
-    },
-    {
-      "hora": "Hasta 7 dic, 18:00 h",
-      "texto": "Procesión, rosario y misa diarios en la Catedral rumbo a la fiesta patronal de la Inmaculada Concepción (8 dic); habrá concierto de música novohispana y kermés"
     },
     {
       "hora": "Hasta 28 dic",
