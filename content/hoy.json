@@ -1,17 +1,22 @@
 {
   "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
     "max": 26,
     "min": 7,
-    "texto": "Martes mayormente soleado en la capital: mínima de 7 °C, máxima de 26 °C y cerca de 10 °C por la noche, con rachas de viento de hasta 50 km/h (El Siglo de Durango). Por el frente frío 11 se prevén madrugadas de -10 a -5 °C en la sierra del 8 al 11 de diciembre; no se descartan heladas en otros municipios.",
+    "texto": "Martes mayormente soleado en la capital, de 7 a 26 °C, con rachas de viento de hasta 50 km/h. Para el miércoles 9 el SMN prevé de 6 a 23 °C, mañana despejada y tarde nublada, con 3 % de probabilidad de lluvia de día y 11 % de noche. En las partes altas de la sierra siguen las heladas, con mínimas de -10 a -5 °C (El Siglo de Durango).",
     "laguna_max": 21,
     "laguna_min": 10,
     "filas": [
       {
         "nombre": "Capital, martes 8",
         "valor": "7 a 26 °C, mayormente soleado",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Miércoles 9, capital",
+        "valor": "6 a 23 °C, tarde nublada; lluvia 3–11 %",
         "nivel": "ok"
       },
       {
@@ -30,11 +35,6 @@
         "nivel": "bad"
       },
       {
-        "nombre": "Heladas en la capital, martes 8",
-        "valor": "No se pronostican",
-        "nivel": "ok"
-      },
-      {
         "nombre": "Jueves 10",
         "valor": "Día más fresco de la semana: 6 a 17 °C",
         "nivel": "warn"
@@ -43,6 +43,11 @@
         "nombre": "Domingo 13",
         "valor": "Madrugada más fría: cerca de 4 °C",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Gómez Palacio, miércoles 9",
+        "valor": "13 a 20 °C; 87 % de lluvia por la noche",
+        "nivel": "warn"
       }
     ]
   },
@@ -50,8 +55,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.86",
-      "nota": "Apertura del martes 8 dic (Dow Jones, vía Infobae); cierre previo 19.83"
+      "valor": "$19.88",
+      "nota": "Cierre del martes 8 dic (Banxico, vía El Economista): cuarta jornada de alza; máximo del año en 19.95"
     },
     {
       "nombre": "Gasolina Magna",
@@ -70,6 +75,14 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "11 y 18 dic",
+      "texto": "El viernes 11 hay clases normales (no hay puente por el Día de la Virgen); el 18 de diciembre no asisten alumnos de preescolar, primaria y secundaria y se adelantan las vacaciones"
+    },
+    {
+      "hora": "8–9 dic",
+      "texto": "Pago de aguinaldo a unos 30 mil trabajadores de la educación federalizados (secciones 12 y 35 del SNTE)"
+    },
     {
       "hora": "7–18 dic",
       "texto": "El IEPC recibe propuestas de instituciones académicas para auditar el PREP de la elección local de 2027; designará al auditor a más tardar el 22 de enero"
@@ -91,10 +104,6 @@
       "texto": "Operativo Paisano en Gómez Palacio, con orientación y teléfonos de denuncia; vigilancia en bancos y comercios de tarde y noche hasta el 6 de enero"
     },
     {
-      "hora": "8 dic, 10:30 h",
-      "texto": "La presidenta Sheinbaum entrega equipo policial en Mazatlán; no habrá conferencia matutina ese día"
-    },
-    {
       "hora": "Dic–ene",
       "texto": "Operativos antialcohol diarios en la capital con multas de 16,423 a 18,769 pesos; el 24 y 31 de diciembre no habrá multas si otra persona conduce el vehículo"
     },
@@ -107,10 +116,6 @@
       "texto": "Final del Apertura 2026: Cruz Azul contra Chivas; ida el jueves 10 a las 20:00 h en el Estadio Banorte y vuelta el domingo 13 a las 20:06 h en el Estadio Akron"
     },
     {
-      "hora": "8 dic, 18:40 h",
-      "texto": "Caravana Coca-Cola en la capital: de Casa Ley (bulevar de la Juventud) por Heroico Colegio Militar, 20 de Noviembre, Florida, Negrete y Dolores del Río hasta el Bicentenario"
-    },
-    {
       "hora": "Dic 2026–feb 2027",
       "texto": "Acopio de frijol de Alimentación para el Bienestar: 24 pesos por kilo; es indispensable la tarjeta del Bienestar, que se tramita gratis en los centros de acopio"
     },
@@ -121,10 +126,6 @@
     {
       "hora": "4–15 dic, 8:00–15:00 h",
       "texto": "Módulos móviles del INE para trámites de credencial en Cuencamé, Santa Clara, San Juan de Guadalupe, Simón Bolívar, Lerdo, Peñón Blanco, Canatlán, Nuevo Ideal, Pánuco de Coronado, Nazas, Rodeo y Súchil"
-    },
-    {
-      "hora": "8–9 dic",
-      "texto": "Pago de aguinaldo a unos 30 mil trabajadores de la educación federalizados (secciones 12 y 35 del SNTE)"
     },
     {
       "hora": "Hasta 28 dic",
@@ -149,10 +150,6 @@
     {
       "hora": "Hasta 18 dic, 16:00 h",
       "texto": "Postulaciones a la Presea Ancla «Santiago Lavín Cuadra» 2026 en la Presidencia de Gómez Palacio (Av. Madero 400); premiación el 21 de diciembre"
-    },
-    {
-      "hora": "8 dic, 19:00 h",
-      "texto": "Concierto navideño «El sonido de la Navidad» de Aureum Brass en el Teatro Victoria; boleto de 50 pesos en taquilla"
     },
     {
       "hora": "Hasta 20 dic",
