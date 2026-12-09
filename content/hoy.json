@@ -1,38 +1,38 @@
 {
-  "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Miércoles 9 de diciembre de 2026",
+  "actualizado": "07:30 h",
   "clima": {
     "ahora": "",
-    "max": 26,
-    "min": 7,
-    "texto": "Martes mayormente soleado en la capital, de 7 a 26 °C, con rachas de viento de hasta 50 km/h. Para el miércoles 9 el SMN prevé de 6 a 23 °C, mañana despejada y tarde nublada, con 3 % de probabilidad de lluvia de día y 11 % de noche. En las partes altas de la sierra siguen las heladas, con mínimas de -10 a -5 °C (El Siglo de Durango).",
+    "max": 23,
+    "min": 6,
+    "texto": "Miércoles con mañana despejada y tarde mayormente nublada en la capital, de 6 a 23 °C (máxima entre las 14:00 y 16:00 h), viento de 10 a 20 km/h con rachas de hasta 50 km/h y 3 % de probabilidad de lluvia de día y 11 % de noche, según el SMN (El Siglo de Durango). El SMN prevé intervalos de chubascos en el estado por el frente frío 11 y, en las partes altas de la sierra, heladas con mínimas de -10 a -5 °C en las madrugadas del miércoles y jueves; El Salto, de 4 a 17 °C.",
     "laguna_max": 21,
     "laguna_min": 10,
     "filas": [
       {
-        "nombre": "Capital, martes 8",
-        "valor": "7 a 26 °C, mayormente soleado",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Miércoles 9, capital",
+        "nombre": "Capital, miércoles 9",
         "valor": "6 a 23 °C, tarde nublada; lluvia 3–11 %",
         "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "Rachas de hasta 50 km/h",
+        "valor": "10 a 20 km/h, rachas de hasta 50 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Lluvia en la capital",
-        "valor": "10 % o menos toda la semana",
-        "nivel": "ok"
+        "nombre": "Frente frío 11",
+        "valor": "Intervalos de chubascos en Durango (SMN)",
+        "nivel": "warn"
       },
       {
-        "nombre": "Sierra, 8 al 11 dic",
-        "valor": "Madrugadas de -10 a -5 °C",
+        "nombre": "Sierra, mié y jue",
+        "valor": "Madrugadas de -10 a -5 °C, heladas",
         "nivel": "bad"
+      },
+      {
+        "nombre": "El Salto",
+        "valor": "4 a 17 °C, sol y nubes",
+        "nivel": "ok"
       },
       {
         "nombre": "Jueves 10",
@@ -56,7 +56,7 @@
     {
       "nombre": "Dólar",
       "valor": "$19.88",
-      "nota": "Cierre del martes 8 dic (Banxico, vía El Economista): cuarta jornada de alza; máximo del año en 19.95"
+      "nota": "Apertura del miércoles 9 dic: 19.8808 (El Congresista); FIX del martes 19.9158. Hoy decide la Fed"
     },
     {
       "nombre": "Gasolina Magna",
@@ -76,16 +76,20 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy 9 dic, tarde",
+      "texto": "La Reserva Federal de EU anuncia su decisión de tasas; se espera un alza de 25 puntos base"
+    },
+    {
       "hora": "11 y 18 dic",
       "texto": "El viernes 11 hay clases normales (no hay puente por el Día de la Virgen); el 18 de diciembre no asisten alumnos de preescolar, primaria y secundaria y se adelantan las vacaciones"
     },
     {
-      "hora": "8–9 dic",
-      "texto": "Pago de aguinaldo a unos 30 mil trabajadores de la educación federalizados (secciones 12 y 35 del SNTE)"
-    },
-    {
       "hora": "7–18 dic",
       "texto": "El IEPC recibe propuestas de instituciones académicas para auditar el PREP de la elección local de 2027; designará al auditor a más tardar el 22 de enero"
+    },
+    {
+      "hora": "15 dic, 18:30 y 20:30 h",
+      "texto": "Concierto navideño «Camino a Belén» en el Teatro Ricardo Castro, con más de 200 artistas; boletos de 250 pesos, la mitad para el Patronato Pro Deficiente Mental"
     },
     {
       "hora": "Desde 1 ene 2027",
@@ -168,10 +172,6 @@
       "texto": "El Congreso del Estado revisa el Presupuesto de Egresos 2027, de 55 mil 494 millones de pesos"
     },
     {
-      "hora": "24 nov–9 dic",
-      "texto": "Convocatoria del Programa Municipal de Estímulos Deportivos 2026 (5 mil pesos a estudiantes deportistas) en la Dirección de Deporte del Instituto de Desarrollo Humano"
-    },
-    {
       "hora": "Todo diciembre, 8:00–15:00 h",
       "texto": "Descuentos vehiculares en Centros Multipago de Gómez Palacio y Lerdo: 50 % en licencias y 5 mil pesos para regularizar autos con más de cinco años de adeudo"
     },
@@ -226,6 +226,10 @@
     {
       "hora": "19 dic, 14:00 h",
       "texto": "Foro de Salud Mental y Prevención de Adicciones en el Auditorio del Pueblo, con cinco conferencistas"
+    },
+    {
+      "hora": "27 dic–1 ene",
+      "texto": "Torneo Nacional de Campeones 2026/27 de futbol en la capital: ocho equipos, fase de grupos del 27 al 29 y final el 1 de enero; bolsa de 500 mil pesos"
     }
   ]
 }
