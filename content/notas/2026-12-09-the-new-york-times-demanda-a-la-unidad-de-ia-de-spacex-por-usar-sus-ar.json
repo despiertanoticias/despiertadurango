@@ -1,0 +1,18 @@
+{
+  "titulo": "The New York Times demanda a la unidad de IA de SpaceX por usar sus artículos en Grok",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-09T18:12",
+  "resumen": "El diario acusa a SpaceX Super Intelligence, antes xAI, de entrenar a Grok con millones de sus artículos sin permiso y de reproducir textos casi completos, incluso de pago, en las respuestas del asistente.",
+  "cuerpo": "La demanda se presentó el 7 de diciembre en un tribunal federal del norte de California. Pide una indemnización de hasta 150 mil dólares por obra en caso de infracción intencional y la destrucción de los modelos o bases de datos que contengan su material. La empresa de Elon Musk no había respondido. El periódico mantiene otro litigio contra OpenAI y Microsoft.",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/09/the-new-york-times-demando-a-spacex-por-utilizar-sus-notas-pagas-en-las-respuestas-de-grok/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

@@ -1,53 +1,43 @@
 {
   "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "07:30 h",
+  "actualizado": "18:30 h",
   "clima": {
     "ahora": "",
-    "max": 23,
-    "min": 6,
-    "texto": "Miércoles con mañana despejada y tarde mayormente nublada en la capital, de 6 a 23 °C (máxima entre las 14:00 y 16:00 h), viento de 10 a 20 km/h con rachas de hasta 50 km/h y 3 % de probabilidad de lluvia de día y 11 % de noche, según el SMN (El Siglo de Durango). El SMN prevé intervalos de chubascos en el estado por el frente frío 11 y, en las partes altas de la sierra, heladas con mínimas de -10 a -5 °C en las madrugadas del miércoles y jueves; El Salto, de 4 a 17 °C.",
-    "laguna_max": 21,
-    "laguna_min": 10,
+    "max": 19,
+    "min": 7,
+    "texto": "Jueves más fresco en la capital: de 7 a 19 °C, con viento del norte de 13 a 34 km/h y sin lluvia prevista (Meteored). Las heladas siguen en zonas montañosas del norte y la sierra, con mínimas de -10 a -5 °C en la madrugada del jueves, según el SMN. Del viernes al domingo aumentará el viento del suroeste.",
+    "laguna_max": 19,
+    "laguna_min": 9,
     "filas": [
       {
-        "nombre": "Capital, miércoles 9",
-        "valor": "6 a 23 °C, tarde nublada; lluvia 3–11 %",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Viento",
-        "valor": "10 a 20 km/h, rachas de hasta 50 km/h",
+        "nombre": "Capital, jueves 10",
+        "valor": "7 a 19 °C, sin lluvia prevista",
         "nivel": "warn"
       },
       {
-        "nombre": "Frente frío 11",
-        "valor": "Intervalos de chubascos en Durango (SMN)",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Sierra, mié y jue",
-        "valor": "Madrugadas de -10 a -5 °C, heladas",
+        "nombre": "Sierra, madrugada del jueves",
+        "valor": "-10 a -5 °C, heladas",
         "nivel": "bad"
       },
       {
-        "nombre": "El Salto",
-        "valor": "4 a 17 °C, sol y nubes",
-        "nivel": "ok"
+        "nombre": "Viernes 11",
+        "valor": "7 a 24 °C; viento con rachas de hasta 59 km/h",
+        "nivel": "warn"
       },
       {
-        "nombre": "Jueves 10",
-        "valor": "Día más fresco de la semana: 6 a 17 °C",
+        "nombre": "Sábado 12",
+        "valor": "11 a 23 °C; rachas de hasta 60 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Domingo 13",
-        "valor": "Madrugada más fría: cerca de 4 °C",
-        "nivel": "warn"
+        "valor": "6 a 21 °C; rachas de hasta 69 km/h",
+        "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, miércoles 9",
-        "valor": "13 a 20 °C; 87 % de lluvia por la noche",
-        "nivel": "warn"
+        "nombre": "Gómez Palacio y Lerdo, miércoles 9",
+        "valor": "9 a 19 °C, mucha nubosidad",
+        "nivel": "ok"
       }
     ]
   },
@@ -55,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.88",
-      "nota": "Apertura del miércoles 9 dic: 19.8808 (El Congresista); FIX del martes 19.9158. Hoy decide la Fed"
+      "valor": "$19.85",
+      "nota": "Miércoles 9 dic, tras el alza de la Fed (Expansión, 13:10 h); FIX de Banxico: 19.7590"
     },
     {
       "nombre": "Gasolina Magna",
@@ -75,10 +65,6 @@
     }
   ],
   "agenda": [
-    {
-      "hora": "Hoy 9 dic, tarde",
-      "texto": "La Reserva Federal de EU anuncia su decisión de tasas; se espera un alza de 25 puntos base"
-    },
     {
       "hora": "11 y 18 dic",
       "texto": "El viernes 11 hay clases normales (no hay puente por el Día de la Virgen); el 18 de diciembre no asisten alumnos de preescolar, primaria y secundaria y se adelantan las vacaciones"
@@ -168,10 +154,6 @@
       "texto": "Conciertos Candlelight en el Teatro Victoria: tributo a Juan Gabriel y clásicos navideños; boletos de 250 a 695 pesos"
     },
     {
-      "hora": "Hasta 15 dic",
-      "texto": "El Congreso del Estado revisa el Presupuesto de Egresos 2027, de 55 mil 494 millones de pesos"
-    },
-    {
       "hora": "Todo diciembre, 8:00–15:00 h",
       "texto": "Descuentos vehiculares en Centros Multipago de Gómez Palacio y Lerdo: 50 % en licencias y 5 mil pesos para regularizar autos con más de cinco años de adeudo"
     },
@@ -192,8 +174,8 @@
       "texto": "20 % de descuento en regularización y mantenimiento en panteones municipales de la capital (Plaza Oriente, locales 10 y 11; 618 137 83 91)"
     },
     {
-      "hora": "10–13 dic",
-      "texto": "Romería guadalupana alrededor del Santuario de Guadalupe y la explanada de Insurgentes, con unos mil puestos y una franja libre para peregrinos y danzantes; retiro de puestos el 14"
+      "hora": "10–14 dic",
+      "texto": "Romería guadalupana alrededor del Santuario de Guadalupe y la explanada de Insurgentes, con más de 970 puestos autorizados y una franja libre para peregrinos y danzantes; retiro de puestos el 14 a las 18:00 h"
     },
     {
       "hora": "15 nov–20 dic",

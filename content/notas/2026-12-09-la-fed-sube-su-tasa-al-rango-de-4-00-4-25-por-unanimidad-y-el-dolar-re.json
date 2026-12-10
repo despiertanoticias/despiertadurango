@@ -1,0 +1,26 @@
+{
+  "titulo": "La Fed sube su tasa al rango de 4.00-4.25 % por unanimidad y el dólar repunta a 19.85 pesos",
+  "seccion": "economia",
+  "fecha": "2026-12-09T18:27",
+  "resumen": "La Reserva Federal de Estados Unidos elevó este miércoles su tasa en 25 puntos base, con 12 votos a favor y ninguno en contra. El peso, que ganaba terreno, revirtió parte del avance: el dólar pasó de 19.77 a 19.85 pesos en unos minutos, aunque siguió por debajo del cierre del martes, de 19.8794.",
+  "cuerpo": "La proyección mediana de la Fed para el cierre de 2027 subió de 4.1 a 4.6 %, lo que apunta a dos alzas más, y su previsión de inflación subyacente para el próximo año pasó de 2.5 a 2.7 %. Con la tasa del Banco de México en 6.25 %, la diferencia entre ambos países se reduce de 225 a 200 puntos base. El FIX de Banxico quedó en 19.7590 pesos.",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Expansión",
+      "enlace": "https://expansion.mx/mercados/2026/12/09/el-dolar-rebota-a-19-85-pesos-tras-decision-unanime-de-la-fed-en-el-alza-de-tasas"
+    },
+    {
+      "medio": "La Razón",
+      "enlace": "https://www.razon.com.mx/negocios/2026/12/09/fed-eleva-tasas-de-interes-pese-a-presiones-de-trump/"
+    },
+    {
+      "medio": "Es Noticia MX",
+      "enlace": "https://esnoticia.mx/2026/12/cierra-con-fuerza-el-peso-frente-al-dolar-banxico-ubica-el-tipo-de-cambio-en-19-7590-unidades-este-9-de-diciembre/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
