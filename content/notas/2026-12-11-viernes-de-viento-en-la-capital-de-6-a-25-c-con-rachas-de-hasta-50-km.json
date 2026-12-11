@@ -1,0 +1,22 @@
+{
+  "titulo": "Viernes de viento en la capital: de 6 a 25 °C, con rachas de hasta 50 km/h",
+  "seccion": "durango",
+  "fecha": "2026-12-11T07:18",
+  "resumen": "La ciudad de Durango tendrá este viernes una mínima de 6 °C y una máxima de 24 a 25 °C, con rachas de viento de 50 km/h que harán sentir más frío. Para el fin de semana se esperan rachas de hasta 60 km/h.",
+  "cuerpo": "El jueves, La Rosilla, en Guanaceví, amaneció a -8 °C. El Servicio Meteorológico Nacional prevé para el estado intervalos de chubascos de 5 a 25 mm, viento de 20 a 30 km/h con rachas de 40 a 60 km/h, y temperaturas de -10 a -5 °C con heladas en las zonas serranas antes del amanecer del sábado. Un nuevo frente frío se acercará a la frontera norte el sábado por la noche.",
+  "imagen_tema": "sierra",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Siglo de Durango",
+      "enlace": "https://www.elsiglodedurango.com.mx/noticia/2026/continuan-los-fuertes-vientos-y-bajas-temperaturas-en-durango-asi-sera-el-clima-este-viernes.html"
+    },
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/clima/clima-mexico-hoy-11-de-diciembre-2026-viernes-de-lluvias-y-ambiente-frio-en-la-mayor-parte-del-pais/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

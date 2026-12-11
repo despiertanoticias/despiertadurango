@@ -1,43 +1,38 @@
 {
-  "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "19:20 h",
+  "fecha": "Viernes 11 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
     "ahora": "",
-    "max": 22,
-    "min": 4,
-    "texto": "Jueves templado y con viento en la capital: mínima de 4 a 5 °C y máxima de 22 a 23 °C, con rachas de 30 a 40 km/h y baja probabilidad de lluvia (Conagua). Siguen las heladas en la sierra en las mañanas del jueves y el viernes. Del viernes al domingo aumentará el viento.",
+    "max": 25,
+    "min": 6,
+    "texto": "Viernes con viento en la capital: mínima de 6 °C y máxima de 24 a 25 °C, con rachas de 50 km/h que harán sentir más frío (El Siglo de Durango). El SMN prevé chubascos aislados de 5 a 25 mm en el estado y heladas de -10 a -5 °C en la sierra antes del amanecer del sábado. El fin de semana, rachas de hasta 60 km/h.",
     "laguna_max": 19,
     "laguna_min": 9,
     "filas": [
       {
-        "nombre": "Capital, jueves 10",
-        "valor": "4 a 23 °C; rachas de 30 a 40 km/h, sin lluvia",
+        "nombre": "Capital, viernes 11",
+        "valor": "6 a 25 °C; rachas de 50 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra, mañanas de jueves y viernes",
+        "nombre": "Sierra, madrugada del sábado",
         "valor": "-10 a -5 °C, heladas",
         "nivel": "bad"
       },
       {
-        "nombre": "Viernes 11",
-        "valor": "7 a 24 °C; viento con rachas de hasta 59 km/h",
+        "nombre": "Estado, viernes",
+        "valor": "Chubascos de 5 a 25 mm; rachas de 40 a 60 km/h (SMN)",
         "nivel": "warn"
       },
       {
-        "nombre": "Sábado 12",
-        "valor": "11 a 23 °C; rachas de hasta 60 km/h",
+        "nombre": "Fin de semana",
+        "valor": "Rachas de hasta 60 km/h; nuevo frente frío llega a la frontera norte el sábado por la noche",
         "nivel": "warn"
       },
       {
-        "nombre": "Domingo 13",
-        "valor": "6 a 21 °C; rachas de hasta 69 km/h",
+        "nombre": "La Rosilla (Guanaceví), jueves",
+        "valor": "-8 °C",
         "nivel": "bad"
-      },
-      {
-        "nombre": "Gómez Palacio y Lerdo, miércoles 9",
-        "valor": "9 a 19 °C, mucha nubosidad",
-        "nivel": "ok"
       }
     ]
   },
@@ -45,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.98",
-      "nota": "Cierre del jueves 10 dic, +1.09 % (Infobae/Dow Jones)"
+      "valor": "$19.91",
+      "nota": "Apertura del viernes 11 dic, -0.55 % (Infobae/Dow Jones)"
     },
     {
       "nombre": "Gasolina Magna",
@@ -66,16 +61,32 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy 11 y 12 dic",
+      "texto": "Romería guadalupana en el Santuario de Guadalupe de la capital; Protección Civil inspecciona los puestos y prohíbe tanques de gas de 30 kg. Policía Ambiental vigila peregrinaciones: se pide no quemar pirotecnia y reportar al 072"
+    },
+    {
+      "hora": "Dom 13 dic, 20:06 h",
+      "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Chivas recibe a Cruz Azul, que ganó la ida 2-1"
+    },
+    {
+      "hora": "18 dic",
+      "texto": "Último día con alumnos antes de vacaciones: el 18 de diciembre no asisten alumnos de preescolar, primaria y secundaria y se adelantan las vacaciones"
+    },
+    {
+      "hora": "11, 18, 22 y 30 dic",
+      "texto": "Amistosos de pretemporada de Alacranes de Durango, a puerta cerrada: hoy contra Correcaminos (12:00 h, Zuazua); Tigres de Álica el 18 (10:00 h, Estadio Francisco Zarco); Mineros el 22 en casa y Leones Negros el 30"
+    },
+    {
+      "hora": "Desde hoy 11 dic",
+      "texto": "Cierre temporal de la calle Héroe de Nacozari, entre Ciprés Pereyra y Roble, en la colonia Bellavista de Gómez Palacio, por obra de drenaje del Sideapa"
+    },
+    {
       "hora": "11 y 12 dic",
       "texto": "Policía Ambiental vigila peregrinaciones guadalupanas en la capital para evitar la quema de pirotecnia; se pide usar pólvora fría y reportar al 072"
     },
     {
       "hora": "17 dic–6 ene",
       "texto": "Feria Navideña de Durango: inauguración el 17 a las 19:00 h con encendido de luces y concierto de Matute en la Velaria; charreada con escaramuzas el 19. La mayoría de actividades, pista de hielo y estacionamiento, gratis"
-    },
-    {
-      "hora": "11 y 18 dic",
-      "texto": "El viernes 11 hay clases normales (no hay puente por el Día de la Virgen); el 18 de diciembre no asisten alumnos de preescolar, primaria y secundaria y se adelantan las vacaciones"
     },
     {
       "hora": "14 dic",
@@ -112,10 +123,6 @@
     {
       "hora": "Temporada invernal, 24 h",
       "texto": "Refugios temporales en Gómez Palacio para 440 personas: Gimnasio Luis L. Vargas, Gimnasio Jesús Ibarra Rayas (Chapala), Centro Deportivo San Antonio y Auditorio Centenario; reportes al 911"
-    },
-    {
-      "hora": "Hoy 10 y 13 dic",
-      "texto": "Final del Apertura 2026: Cruz Azul contra Chivas; ida el jueves 10 a las 20:00 h en el Estadio Banorte y vuelta el domingo 13 a las 20:06 h en el Estadio Akron"
     },
     {
       "hora": "Dic 2026–feb 2027",
