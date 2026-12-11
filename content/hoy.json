@@ -1,18 +1,18 @@
 {
   "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "06:36 h",
+  "actualizado": "19:20 h",
   "clima": {
     "ahora": "",
     "max": 22,
     "min": 4,
-    "texto": "Jueves mayormente soleado en la capital: de 4 a 22 °C, con viento de hasta 20 km/h y sin lluvia prevista (Conagua). Siguen las heladas en la sierra, con mínimas de -10 a -5 °C en las mañanas del jueves y el viernes, según el SMN. Del viernes al domingo aumentará el viento.",
+    "texto": "Jueves templado y con viento en la capital: mínima de 4 a 5 °C y máxima de 22 a 23 °C, con rachas de 30 a 40 km/h y baja probabilidad de lluvia (Conagua). Siguen las heladas en la sierra en las mañanas del jueves y el viernes. Del viernes al domingo aumentará el viento.",
     "laguna_max": 19,
     "laguna_min": 9,
     "filas": [
       {
         "nombre": "Capital, jueves 10",
-        "valor": "4 a 22 °C, sin lluvia prevista",
-        "nivel": "ok"
+        "valor": "4 a 23 °C; rachas de 30 a 40 km/h, sin lluvia",
+        "nivel": "warn"
       },
       {
         "nombre": "Sierra, mañanas de jueves y viernes",
@@ -45,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.81",
-      "nota": "Apertura del jueves 10 dic (Infobae)"
+      "valor": "$19.98",
+      "nota": "Cierre del jueves 10 dic, +1.09 % (Infobae/Dow Jones)"
     },
     {
       "nombre": "Gasolina Magna",
@@ -65,6 +65,14 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "11 y 12 dic",
+      "texto": "Policía Ambiental vigila peregrinaciones guadalupanas en la capital para evitar la quema de pirotecnia; se pide usar pólvora fría y reportar al 072"
+    },
+    {
+      "hora": "17 dic–6 ene",
+      "texto": "Feria Navideña de Durango: inauguración el 17 a las 19:00 h con encendido de luces y concierto de Matute en la Velaria; charreada con escaramuzas el 19. La mayoría de actividades, pista de hielo y estacionamiento, gratis"
+    },
     {
       "hora": "11 y 18 dic",
       "texto": "El viernes 11 hay clases normales (no hay puente por el Día de la Virgen); el 18 de diciembre no asisten alumnos de preescolar, primaria y secundaria y se adelantan las vacaciones"
