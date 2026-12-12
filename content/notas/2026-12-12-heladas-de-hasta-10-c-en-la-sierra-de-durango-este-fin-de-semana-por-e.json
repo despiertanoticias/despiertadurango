@@ -1,0 +1,22 @@
+{
+  "titulo": "Heladas de hasta -10 °C en la sierra de Durango este fin de semana por el frente frío 12",
+  "seccion": "durango",
+  "fecha": "2026-12-12T06:51",
+  "resumen": "El Servicio Meteorológico Nacional prevé temperaturas de -10 a -5 °C con heladas al amanecer en las zonas serranas de Durango y Chihuahua el sábado 12 y el domingo 13 de diciembre, con la entrada del frente frío número 12.",
+  "cuerpo": "No se esperan nevadas ni aguanieve. En Zacatecas, Sonora, Baja California y estados del centro las mínimas serán de -5 a 0 °C. Para la capital, Meteored pronostica entre 11 y 23 °C este sábado, con viento del suroeste de 27 a 57 km/h.",
+  "imagen_tema": "sierra",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Siglo de Durango",
+      "enlace": "https://www.elsiglodedurango.com.mx/noticia/2026/nuevo-frente-frio-12-dejara-heladas-con-hasta-10-grados-este-fin-de-semana-en-estos-estados.html"
+    },
+    {
+      "medio": "Meteored",
+      "enlace": "https://www.meteored.mx/clima_Durango-America+Norte-Mexico-Durango-MMDO-1-22326.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

@@ -1,38 +1,33 @@
 {
-  "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Sábado 12 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
-    "ahora": "17 °C",
-    "max": 26,
-    "min": 5,
-    "texto": "Viernes ventoso en el estado: mínimas de 5 a 6 °C y máximas de 25 a 26 °C, con rachas de 50 a 60 km/h y riesgo de tolvaneras y caída de ramas (El Siglo de Durango con datos de Conagua). Posibles lluvias ligeras en la sierra y La Laguna. A las 18:00 la capital marcaba 17 °C, con sensación de 13 °C (Meteored). Fin de semana con viento fuerte del suroeste.",
+    "ahora": "",
+    "max": 23,
+    "min": 11,
+    "texto": "Sábado de nubes y claros en la capital, de 11 a 23 °C, con viento fuerte del suroeste de 27 a 57 km/h y sin lluvia prevista (Meteored). Con la entrada del frente frío 12, el SMN prevé heladas de -10 a -5 °C en la sierra de Durango el sábado y el domingo. El lunes 14 la mínima bajaría a 3 °C.",
     "laguna_max": 19,
     "laguna_min": 9,
     "filas": [
       {
-        "nombre": "Capital, ahora (18:00)",
-        "valor": "17 °C, sensación de 13 °C; viento SO de 15 a 38 km/h",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Estado, viernes 11",
-        "valor": "5 a 26 °C; rachas de 50 a 60 km/h, posibles tolvaneras",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Sierra y La Laguna",
-        "valor": "Posibles lluvias ligeras (Conagua)",
-        "nivel": "warn"
-      },
-      {
         "nombre": "Capital, sábado 12",
-        "valor": "11 a 23 °C; viento de 27 a 57 km/h (Meteored)",
+        "valor": "11 a 23 °C; viento SO de 27 a 57 km/h; lluvia 0 %",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Sierra, sábado 12 y domingo 13",
+        "valor": "Heladas de -10 a -5 °C al amanecer (SMN, frente frío 12)",
+        "nivel": "bad"
       },
       {
         "nombre": "Capital, domingo 13",
-        "valor": "9 a 22 °C; viento de 31 a 63 km/h (Meteored)",
+        "valor": "9 a 22 °C; viento SO de 31 a 63 km/h (Meteored)",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Capital, lunes 14",
+        "valor": "3 a 23 °C, soleado; viento O de 19 a 39 km/h",
+        "nivel": "ok"
       }
     ]
   },
@@ -61,6 +56,10 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy 12 dic, 19:00 h",
+      "texto": "Vuelta de semifinales de la Liga MX Femenil: Rayadas recibe a Chivas en el Estadio BBVA (la ida terminó 1-1)"
+    },
+    {
       "hora": "Dom 13 dic, 9:30 y 10:00 h",
       "texto": "Semifinales de la Liga Nuevo Durango (Premier): Team Campestre vs. Campestre FC en la cancha Enrique Rosas y Camarón de Oro «A» vs. Alacranes en el Tecolote; final el 20 de diciembre"
     },
@@ -73,8 +72,8 @@
       "texto": "Módulos de Finanzas en Paseo Gómez Palacio (licencias al 50 % y regularización de refrendo) y en el museo Acertijo (refrendo 2027 con 35 %)"
     },
     {
-      "hora": "Hoy 11 y 12 dic",
-      "texto": "Romería guadalupana en el Santuario de Guadalupe de la capital; Protección Civil inspecciona los puestos y prohíbe tanques de gas de 30 kg. Policía Ambiental vigila peregrinaciones: se pide no quemar pirotecnia y reportar al 072"
+      "hora": "Hoy 12 dic",
+      "texto": "Día de la Virgen de Guadalupe: romería en el Santuario de Guadalupe de la capital; Protección Civil prohíbe tanques de gas de 30 kg en los puestos"
     },
     {
       "hora": "Dom 13 dic, 20:06 h",
@@ -85,15 +84,15 @@
       "texto": "Último día con alumnos antes de vacaciones: el 18 de diciembre no asisten alumnos de preescolar, primaria y secundaria y se adelantan las vacaciones"
     },
     {
-      "hora": "11, 18, 22 y 30 dic",
-      "texto": "Amistosos de pretemporada de Alacranes de Durango, a puerta cerrada: hoy contra Correcaminos (12:00 h, Zuazua); Tigres de Álica el 18 (10:00 h, Estadio Francisco Zarco); Mineros el 22 en casa y Leones Negros el 30"
+      "hora": "18, 22 y 30 dic",
+      "texto": "Amistosos de pretemporada de Alacranes de Durango, a puerta cerrada: Tigres de Álica el 18 (10:00 h, Estadio Francisco Zarco); Mineros el 22 en casa y Leones Negros el 30"
     },
     {
-      "hora": "Desde hoy 11 dic",
+      "hora": "Desde 11 dic",
       "texto": "Cierre temporal de la calle Héroe de Nacozari, entre Ciprés Pereyra y Roble, en la colonia Bellavista de Gómez Palacio, por obra de drenaje del Sideapa"
     },
     {
-      "hora": "11 y 12 dic",
+      "hora": "Hoy 12 dic",
       "texto": "Policía Ambiental vigila peregrinaciones guadalupanas en la capital para evitar la quema de pirotecnia; se pide usar pólvora fría y reportar al 072"
     },
     {
@@ -181,7 +180,7 @@
       "texto": "Mercadito Navideño de Lerdo sobre la calle Madero, en la Plaza Principal"
     },
     {
-      "hora": "12 dic, 19:00 y 21:00 h",
+      "hora": "Hoy 12 dic, 19:00 y 21:00 h",
       "texto": "Conciertos Candlelight en el Teatro Victoria: tributo a Juan Gabriel y clásicos navideños; boletos de 250 a 695 pesos"
     },
     {
@@ -235,6 +234,14 @@
     {
       "hora": "27 dic–1 ene",
       "texto": "Torneo Nacional de Campeones 2026/27 de futbol en la capital: ocho equipos, fase de grupos del 27 al 29 y final el 1 de enero; bolsa de 500 mil pesos"
+    },
+    {
+      "hora": "Lun 14 dic",
+      "texto": "Vuelta de semifinales de la Liga MX Femenil: América vs. Pumas en el Estadio Banorte (ida 2-2)"
+    },
+    {
+      "hora": "Desde 25 ene 2027",
+      "texto": "Reapertura del cruce fronterizo de Ciudad Acuña para la exportación de ganado de Durango, según el gobernador"
     }
   ]
 }
