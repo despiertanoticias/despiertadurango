@@ -1,38 +1,38 @@
 {
   "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "18:50 h",
   "clima": {
-    "ahora": "",
-    "max": 25,
-    "min": 6,
-    "texto": "Viernes con viento en la capital: mínima de 6 °C y máxima de 24 a 25 °C, con rachas de 50 km/h que harán sentir más frío (El Siglo de Durango). El SMN prevé chubascos aislados de 5 a 25 mm en el estado y heladas de -10 a -5 °C en la sierra antes del amanecer del sábado. El fin de semana, rachas de hasta 60 km/h.",
+    "ahora": "17 °C",
+    "max": 26,
+    "min": 5,
+    "texto": "Viernes ventoso en el estado: mínimas de 5 a 6 °C y máximas de 25 a 26 °C, con rachas de 50 a 60 km/h y riesgo de tolvaneras y caída de ramas (El Siglo de Durango con datos de Conagua). Posibles lluvias ligeras en la sierra y La Laguna. A las 18:00 la capital marcaba 17 °C, con sensación de 13 °C (Meteored). Fin de semana con viento fuerte del suroeste.",
     "laguna_max": 19,
     "laguna_min": 9,
     "filas": [
       {
-        "nombre": "Capital, viernes 11",
-        "valor": "6 a 25 °C; rachas de 50 km/h",
+        "nombre": "Capital, ahora (18:00)",
+        "valor": "17 °C, sensación de 13 °C; viento SO de 15 a 38 km/h",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Estado, viernes 11",
+        "valor": "5 a 26 °C; rachas de 50 a 60 km/h, posibles tolvaneras",
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra, madrugada del sábado",
-        "valor": "-10 a -5 °C, heladas",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Estado, viernes",
-        "valor": "Chubascos de 5 a 25 mm; rachas de 40 a 60 km/h (SMN)",
+        "nombre": "Sierra y La Laguna",
+        "valor": "Posibles lluvias ligeras (Conagua)",
         "nivel": "warn"
       },
       {
-        "nombre": "Fin de semana",
-        "valor": "Rachas de hasta 60 km/h; nuevo frente frío llega a la frontera norte el sábado por la noche",
+        "nombre": "Capital, sábado 12",
+        "valor": "11 a 23 °C; viento de 27 a 57 km/h (Meteored)",
         "nivel": "warn"
       },
       {
-        "nombre": "La Rosilla (Guanaceví), jueves",
-        "valor": "-8 °C",
-        "nivel": "bad"
+        "nombre": "Capital, domingo 13",
+        "valor": "9 a 22 °C; viento de 31 a 63 km/h (Meteored)",
+        "nivel": "warn"
       }
     ]
   },
@@ -40,26 +40,38 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.91",
-      "nota": "Apertura del viernes 11 dic, -0.55 % (Infobae/Dow Jones)"
+      "valor": "$19.86",
+      "nota": "Cierre del viernes 11 dic, peso +0.77 % (Banxico, vía Heraldo Binario)"
     },
     {
       "nombre": "Gasolina Magna",
-      "valor": "$23.90",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 10 dic"
+      "valor": "$23.92",
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 12 dic"
     },
     {
       "nombre": "Gasolina Premium",
-      "valor": "$29.17",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 10 dic"
+      "valor": "$29.18",
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 12 dic"
     },
     {
       "nombre": "Diésel",
-      "valor": "$26.98",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 10 dic"
+      "valor": "$26.97",
+      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 12 dic"
     }
   ],
   "agenda": [
+    {
+      "hora": "Dom 13 dic, 9:30 y 10:00 h",
+      "texto": "Semifinales de la Liga Nuevo Durango (Premier): Team Campestre vs. Campestre FC en la cancha Enrique Rosas y Camarón de Oro «A» vs. Alacranes en el Tecolote; final el 20 de diciembre"
+    },
+    {
+      "hora": "Desde 26 dic",
+      "texto": "56.º Gran Torneo de Campeones de Año Nuevo del Club Deportivo Maderera; inauguración en las canchas del Picamoscos, Campo Rodríguez, con cuadrangular para mayores de 60"
+    },
+    {
+      "hora": "Hasta 29 y 31 dic, 8:00–15:00 h",
+      "texto": "Módulos de Finanzas en Paseo Gómez Palacio (licencias al 50 % y regularización de refrendo) y en el museo Acertijo (refrendo 2027 con 35 %)"
+    },
     {
       "hora": "Hoy 11 y 12 dic",
       "texto": "Romería guadalupana en el Santuario de Guadalupe de la capital; Protección Civil inspecciona los puestos y prohíbe tanques de gas de 30 kg. Policía Ambiental vigila peregrinaciones: se pide no quemar pirotecnia y reportar al 072"
@@ -177,10 +189,6 @@
       "texto": "Descuentos vehiculares en Centros Multipago de Gómez Palacio y Lerdo: 50 % en licencias y 5 mil pesos para regularizar autos con más de cinco años de adeudo"
     },
     {
-      "hora": "1–11 dic",
-      "texto": "Peregrinaciones guadalupanas en Lerdo hacia el templo de Guadalupe de la colonia San Isidro, con más de 50 contingentes registrados"
-    },
-    {
       "hora": "7–12 dic",
       "texto": "Conferencias empresariales gratuitas de Canacintra Gómez Palacio a cambio de un juguete nuevo, sin baterías y no bélico"
     },
@@ -207,10 +215,6 @@
     {
       "hora": "13 nov–31 dic",
       "texto": "50 % de descuento en multas de Tránsito en Gómez Palacio (no aplica a alcohol, accidentes con lesionados, arrancones ni lugares para personas con discapacidad)"
-    },
-    {
-      "hora": "13 nov–11 dic",
-      "texto": "Mes de la Vivienda del Inmuvi en la capital: hasta 40 % de descuento en materiales y en titulación"
     },
     {
       "hora": "19 dic",

@@ -1,0 +1,22 @@
+{
+  "titulo": "El Senado de EU avanza 85-14 el plan para evitar el cierre de gobierno; falta la votación final",
+  "seccion": "internacional",
+  "fecha": "2026-12-11T18:55",
+  "resumen": "El Senado de Estados Unidos aprobó por 85 votos contra 14 un paso de procedimiento para el proyecto de financiamiento temporal que ya pasó la Cámara de Representantes (344 a 74). Sin la votación final, el gobierno se queda sin fondos al terminar este viernes.",
+  "cuerpo": "La medida extiende la mayor parte del gasto federal hasta el 19 de marzo y además incluye presupuesto de todo el año fiscal 2027 para veteranos, construcción militar y el Poder Legislativo. Después del Senado, la ley debe firmarla el presidente Donald Trump.",
+  "imagen_tema": "texas",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "WUNC/NPR",
+      "enlace": "https://www.wunc.org/news/2026-12-11/senate-inches-closer-to-a-vote-to-avoid-an-end-of-day-government-shutdown"
+    },
+    {
+      "medio": "Government Executive",
+      "enlace": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
