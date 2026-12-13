@@ -1,0 +1,18 @@
+{
+  "titulo": "Anthropic eleva a «incierto» el riesgo catastrófico de la IA y detecta casos de modelos que se mejoran solos",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-12T18:42",
+  "resumen": "En nuevos reportes de seguridad, Anthropic cambió su evaluación del riesgo de una catástrofe vinculada con la inteligencia artificial de «bajo» a «incierto» y dijo haber observado algunos casos en que sus modelos mejoran por sí mismos, aunque aclaró que aún no automatiza por completo su investigación.",
+  "cuerpo": "Dario Amodei anunció un retraso de seis semanas en su próximo modelo de frontera para reforzar salvaguardas, y la empresa esperará 14 días antes de usar modelos nuevos para automatizar tareas de investigación. La organización METR encontró en noviembre que los modelos de la compañía avanzaban casi al doble de velocidad que un año antes.",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Heraldo Binario",
+      "enlace": "https://www.heraldobinario.com.mx/ciencia/2026/12/12/ia-empieza-a-mejorarse-sola-sin-ayuda-humana-anthropic-lanza-alerta-44346.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

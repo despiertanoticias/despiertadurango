@@ -1,11 +1,11 @@
 {
   "fecha": "Sábado 12 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
     "max": 23,
     "min": 11,
-    "texto": "Sábado de nubes y claros en la capital, de 11 a 23 °C, con viento fuerte del suroeste de 27 a 57 km/h y sin lluvia prevista (Meteored). Con la entrada del frente frío 12, el SMN prevé heladas de -10 a -5 °C en la sierra de Durango el sábado y el domingo. El lunes 14 la mínima bajaría a 3 °C.",
+    "texto": "Sábado de nubes y claros en la capital, de 11 a 23 °C, con viento fuerte del suroeste y sin lluvia (Meteored). Para el domingo 13, con el frente frío 12, el SMN prevé en la capital de 2 a 21 °C y en todo el estado viento de 30 a 40 km/h con rachas de 50 a 70 km/h y posibles tolvaneras. En la sierra alta, heladas de -10 a -5 °C el domingo y el lunes.",
     "laguna_max": 19,
     "laguna_min": 9,
     "filas": [
@@ -21,8 +21,13 @@
       },
       {
         "nombre": "Capital, domingo 13",
-        "valor": "9 a 22 °C; viento SO de 31 a 63 km/h (Meteored)",
+        "valor": "2 a 21 °C; viento de 30 a 40 km/h, rachas de 50 a 70 km/h y posibles tolvaneras (SMN)",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Gómez Palacio, domingo 13",
+        "valor": "8 a 25 °C, soleado (SMN)",
+        "nivel": "ok"
       },
       {
         "nombre": "Capital, lunes 14",
@@ -56,12 +61,20 @@
   ],
   "agenda": [
     {
+      "hora": "14–15 dic",
+      "texto": "Cumbre del G20 en Miami; Sheinbaum viaja el domingo 13. EU no prevé acuerdos comerciales con México ni reunión bilateral con Trump"
+    },
+    {
       "hora": "Hoy 12 dic, 19:00 h",
       "texto": "Vuelta de semifinales de la Liga MX Femenil: Rayadas recibe a Chivas en el Estadio BBVA (la ida terminó 1-1)"
     },
     {
       "hora": "Dom 13 dic, 9:30 y 10:00 h",
       "texto": "Semifinales de la Liga Nuevo Durango (Premier): Team Campestre vs. Campestre FC en la cancha Enrique Rosas y Camarón de Oro «A» vs. Alacranes en el Tecolote; final el 20 de diciembre"
+    },
+    {
+      "hora": "Desde 13 dic",
+      "texto": "Módulo «Bienvenido Paisano» en El Vergel, Gómez Palacio: información, números de emergencia y zona de descanso para viajeros"
     },
     {
       "hora": "Desde 26 dic",
