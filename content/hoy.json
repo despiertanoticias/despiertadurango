@@ -1,37 +1,42 @@
 {
-  "fecha": "Sábado 12 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Domingo 13 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": "",
-    "max": 23,
-    "min": 11,
-    "texto": "Sábado de nubes y claros en la capital, de 11 a 23 °C, con viento fuerte del suroeste y sin lluvia (Meteored). Para el domingo 13, con el frente frío 12, el SMN prevé en la capital de 2 a 21 °C y en todo el estado viento de 30 a 40 km/h con rachas de 50 a 70 km/h y posibles tolvaneras. En la sierra alta, heladas de -10 a -5 °C el domingo y el lunes.",
-    "laguna_max": 19,
-    "laguna_min": 9,
+    "max": 21,
+    "min": 2,
+    "texto": "Domingo frío y con mucho viento en la capital por el frente frío 12: mínima cercana a 2 °C, unos 9 °C a las 8:00 y máxima de 21 °C hacia las 14:00. Viento de 30 a 40 km/h con rachas de 50 a 70 km/h y posibles tolvaneras; lluvia prácticamente nula. En la sierra alta, heladas de -10 a -5 °C al amanecer del domingo y del lunes (SMN, vía El Siglo de Durango).",
+    "laguna_max": 25,
+    "laguna_min": 8,
     "filas": [
       {
-        "nombre": "Capital, sábado 12",
-        "valor": "11 a 23 °C; viento SO de 27 a 57 km/h; lluvia 0 %",
+        "nombre": "Capital, domingo 13",
+        "valor": "2 a 21 °C; viento de 30 a 40 km/h, rachas de 50 a 70 km/h y posibles tolvaneras; lluvia 0–2 %",
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra, sábado 12 y domingo 13",
-        "valor": "Heladas de -10 a -5 °C al amanecer (SMN, frente frío 12)",
+        "nombre": "Sierra alta, domingo 13 y lunes 14",
+        "valor": "Heladas de -10 a -5 °C al amanecer",
         "nivel": "bad"
       },
       {
-        "nombre": "Capital, domingo 13",
-        "valor": "2 a 21 °C; viento de 30 a 40 km/h, rachas de 50 a 70 km/h y posibles tolvaneras (SMN)",
+        "nombre": "El Salto (Pueblo Nuevo)",
+        "valor": "0 a 14 °C",
         "nivel": "warn"
       },
       {
         "nombre": "Gómez Palacio, domingo 13",
-        "valor": "8 a 25 °C, soleado (SMN)",
+        "valor": "8 a 25 °C, soleado",
         "nivel": "ok"
       },
       {
-        "nombre": "Capital, lunes 14",
-        "valor": "3 a 23 °C, soleado; viento O de 19 a 39 km/h",
+        "nombre": "Santiago Papasquiaro",
+        "valor": "2 a 20 °C, ventoso, poca probabilidad de lluvia",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Tamazula",
+        "valor": "10 a 26 °C",
         "nivel": "ok"
       }
     ]
@@ -61,15 +66,19 @@
   ],
   "agenda": [
     {
-      "hora": "14–15 dic",
-      "texto": "Cumbre del G20 en Miami; Sheinbaum viaja el domingo 13. EU no prevé acuerdos comerciales con México ni reunión bilateral con Trump"
+      "hora": "Hoy 13 dic, 15:00–19:00 h",
+      "texto": "Último Durango de Rol del año, por la tarde, del Parque Guadiana a Las Alamedas, con escenario familiar en Las Alamedas"
     },
     {
-      "hora": "Hoy 12 dic, 19:00 h",
-      "texto": "Vuelta de semifinales de la Liga MX Femenil: Rayadas recibe a Chivas en el Estadio BBVA (la ida terminó 1-1)"
+      "hora": "Hoy 13 dic, 8:00–13:00 h",
+      "texto": "Entrega de cartillas militares liberadas (clase 2007 y remisos) en la Plaza de Armas de Lerdo"
     },
     {
-      "hora": "Dom 13 dic, 9:30 y 10:00 h",
+      "hora": "Hoy 13 dic y 14–15 dic",
+      "texto": "Sheinbaum viaja hoy a Miami para la cumbre del G20 (lunes 14 y martes 15). Trump confirmó que Putin participará por videoconferencia; no se prevén acuerdos comerciales con México"
+    },
+    {
+      "hora": "Hoy 13 dic, 9:30 y 10:00 h",
       "texto": "Semifinales de la Liga Nuevo Durango (Premier): Team Campestre vs. Campestre FC en la cancha Enrique Rosas y Camarón de Oro «A» vs. Alacranes en el Tecolote; final el 20 de diciembre"
     },
     {
@@ -85,12 +94,8 @@
       "texto": "Módulos de Finanzas en Paseo Gómez Palacio (licencias al 50 % y regularización de refrendo) y en el museo Acertijo (refrendo 2027 con 35 %)"
     },
     {
-      "hora": "Hoy 12 dic",
-      "texto": "Día de la Virgen de Guadalupe: romería en el Santuario de Guadalupe de la capital; Protección Civil prohíbe tanques de gas de 30 kg en los puestos"
-    },
-    {
-      "hora": "Dom 13 dic, 20:06 h",
-      "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Chivas recibe a Cruz Azul, que ganó la ida 2-1"
+      "hora": "Hoy 13 dic, 20:07 h",
+      "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Chivas recibe a Cruz Azul, que ganó la ida 2-1; proyección gratuita en la Glorieta de La Minerva"
     },
     {
       "hora": "18 dic",
@@ -103,10 +108,6 @@
     {
       "hora": "Desde 11 dic",
       "texto": "Cierre temporal de la calle Héroe de Nacozari, entre Ciprés Pereyra y Roble, en la colonia Bellavista de Gómez Palacio, por obra de drenaje del Sideapa"
-    },
-    {
-      "hora": "Hoy 12 dic",
-      "texto": "Policía Ambiental vigila peregrinaciones guadalupanas en la capital para evitar la quema de pirotecnia; se pide usar pólvora fría y reportar al 072"
     },
     {
       "hora": "17 dic–6 ene",
@@ -165,7 +166,7 @@
       "texto": "Renovación de abonos de Alacranes de Durango para el Clausura 2027: 1,800 pesos (2,100 para nuevos abonados) en taquillas del Estadio Francisco Zarco o Boletomóvil"
     },
     {
-      "hora": "13–14 dic",
+      "hora": "Hoy 13 y lun 14 dic",
       "texto": "Lluvia de estrellas Gemínidas: máximo hacia las 08:00 del lunes 14; mejor observación la noche del 13 o después de la medianoche"
     },
     {
@@ -193,16 +194,8 @@
       "texto": "Mercadito Navideño de Lerdo sobre la calle Madero, en la Plaza Principal"
     },
     {
-      "hora": "Hoy 12 dic, 19:00 y 21:00 h",
-      "texto": "Conciertos Candlelight en el Teatro Victoria: tributo a Juan Gabriel y clásicos navideños; boletos de 250 a 695 pesos"
-    },
-    {
       "hora": "Todo diciembre, 8:00–15:00 h",
       "texto": "Descuentos vehiculares en Centros Multipago de Gómez Palacio y Lerdo: 50 % en licencias y 5 mil pesos para regularizar autos con más de cinco años de adeudo"
-    },
-    {
-      "hora": "7–12 dic",
-      "texto": "Conferencias empresariales gratuitas de Canacintra Gómez Palacio a cambio de un juguete nuevo, sin baterías y no bélico"
     },
     {
       "hora": "Lun a vie, 8:00–15:00 h",
@@ -250,7 +243,7 @@
     },
     {
       "hora": "Lun 14 dic",
-      "texto": "Vuelta de semifinales de la Liga MX Femenil: América vs. Pumas en el Estadio Banorte (ida 2-2)"
+      "texto": "Vuelta de semifinales de la Liga MX Femenil: América vs. Pumas en el Estadio Banorte (ida 2-2); el ganador enfrenta en la final a Rayadas, que eliminó a Chivas"
     },
     {
       "hora": "Desde 25 ene 2027",
