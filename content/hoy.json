@@ -1,41 +1,36 @@
 {
-  "fecha": "Domingo 13 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Lunes 14 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "clima": {
     "ahora": "",
-    "max": 21,
-    "min": 2,
-    "texto": "Domingo frío y ventoso en la capital por el frente frío 12, con máxima de 21 °C y rachas de 50 a 60 km/h. Para el lunes 14, Conagua prevé una mínima cercana a -1 °C (unos 3 °C a las 7:00), máxima de 22 °C entre las 14:00 y 16:00, cielo despejado, 0 % de lluvia y rachas de 30 a 40 km/h. En la sierra, mínimas de hasta -3 °C en El Salto y Santiago Papasquiaro, y posibles heladas en las partes más altas (vía El Siglo de Durango).",
-    "laguna_max": 25,
-    "laguna_min": 8,
+    "max": 22,
+    "min": -1,
+    "texto": "Lunes frío al amanecer y despejado en la capital: Conagua prevé una mínima cercana a -1 °C (unos 3 °C a las 7:00), alrededor de 18 °C al mediodía y máxima de 22 °C entre las 14:00 y 16:00. Sin lluvia y con viento más débil que el domingo, con rachas de 30 a 40 km/h. En la sierra, mínimas de -3 °C en El Salto y Santiago Papasquiaro y posibles heladas en las partes altas (vía El Siglo de Durango).",
+    "laguna_max": 19,
+    "laguna_min": 6,
     "filas": [
       {
-        "nombre": "Capital, domingo 13",
-        "valor": "2 a 21 °C; rachas de 50 a 60 km/h y posibles tolvaneras",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Capital, lunes 14",
+        "nombre": "Capital, hoy",
         "valor": "-1 a 22 °C; despejado, lluvia 0 %, rachas de 30 a 40 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra alta, lunes 14",
+        "nombre": "Sierra alta, hoy",
         "valor": "Posibles heladas; El Salto -3 a 16 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Santiago Papasquiaro, lunes 14",
+        "nombre": "Santiago Papasquiaro, hoy",
         "valor": "-3 a 22 °C",
         "nivel": "warn"
       },
       {
-        "nombre": "Gómez Palacio, lunes 14",
+        "nombre": "Gómez Palacio, hoy",
         "valor": "6 a 19 °C, soleado y sin lluvia",
         "nivel": "ok"
       },
       {
-        "nombre": "Tamazula, lunes 14",
+        "nombre": "Tamazula, hoy",
         "valor": "10 a 26 °C",
         "nivel": "ok"
       }
@@ -45,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.86",
-      "nota": "Cierre del viernes 11 dic, peso +0.77 % (Banxico, vía Heraldo Binario)"
+      "valor": "$19.95",
+      "nota": "Apertura del lunes 14 dic, peso -0.58 % (Dow Jones, vía Infobae)"
     },
     {
       "nombre": "Gasolina Magna",
@@ -67,7 +62,19 @@
   "agenda": [
     {
       "hora": "14–15 dic",
-      "texto": "Cumbre del G20 en Trump National Doral, Miami. Sheinbaum ya llegó; una reunión con Trump sigue sin fecha. Xi Jinping también está en Miami y Putin participará por videoconferencia"
+      "texto": "Cumbre del G20 en Trump National Doral, Miami: hoy foto oficial a las 10:00 y sesión de crecimiento, y cena en Mar-a-Lago; el martes, sesiones de energía e innovación y cierre a las 15:00. Sheinbaum asiste; reunión con Trump, sin confirmar"
+    },
+    {
+      "hora": "14–18 dic",
+      "texto": "Inscripciones de la UJED para el ciclo A-2027: consulta de matrícula y carga de documentos en miportal.ujed.mx; luego cita en el Edificio Central"
+    },
+    {
+      "hora": "Dic",
+      "texto": "La Fiscalía Anticorrupción vigila los retenes antialcohol; denuncias por WhatsApp al 618 151 6409 o al 618 825 5151"
+    },
+    {
+      "hora": "Jue 17 dic",
+      "texto": "Estreno de «Duna: Parte Tres» en cines de México, en salas regulares e IMAX"
     },
     {
       "hora": "Hasta sáb 19 dic",
@@ -90,10 +97,6 @@
       "texto": "Módulos de Finanzas en Paseo Gómez Palacio (licencias al 50 % y regularización de refrendo) y en el museo Acertijo (refrendo 2027 con 35 %)"
     },
     {
-      "hora": "Hoy 13 dic, 20:07 h",
-      "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Chivas recibe a Cruz Azul, que ganó la ida 2-1 y con un empate es campeón; proyección gratuita en la Glorieta de La Minerva"
-    },
-    {
       "hora": "14–17 dic",
       "texto": "Últimos cuatro días de clases en educación básica: las vacaciones en Durango empiezan el viernes 18 y el regreso es el jueves 7 de enero"
     },
@@ -110,7 +113,7 @@
       "texto": "Feria Navideña de Durango: inauguración el 17 a las 19:00 h con encendido de luces y concierto de Matute en la Velaria; charreada con escaramuzas el 19. La mayoría de actividades, pista de hielo y estacionamiento, gratis"
     },
     {
-      "hora": "14 dic",
+      "hora": "Hoy 14 dic",
       "texto": "El Ayuntamiento de Lerdo paga el 50 % del aguinaldo a unos 2 mil 200 trabajadores municipales"
     },
     {
@@ -160,10 +163,6 @@
     {
       "hora": "Hasta 28 dic",
       "texto": "Renovación de abonos de Alacranes de Durango para el Clausura 2027: 1,800 pesos (2,100 para nuevos abonados) en taquillas del Estadio Francisco Zarco o Boletomóvil"
-    },
-    {
-      "hora": "Hoy 13 y lun 14 dic",
-      "texto": "Lluvia de estrellas Gemínidas: máximo hacia las 08:00 del lunes 14; mejor observación la noche del 13 o después de la medianoche"
     },
     {
       "hora": "21 dic, 14:50 h",
@@ -238,7 +237,7 @@
       "texto": "Torneo Nacional de Campeones 2026/27 de futbol en la capital: ocho equipos, fase de grupos del 27 al 29 y final el 1 de enero; bolsa de 500 mil pesos"
     },
     {
-      "hora": "Lun 14 dic",
+      "hora": "Hoy 14 dic",
       "texto": "Vuelta de semifinales de la Liga MX Femenil: América vs. Pumas en el Estadio Banorte (ida 2-2); el ganador enfrenta en la final a Rayadas, que eliminó a Chivas"
     },
     {
