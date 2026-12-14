@@ -1,41 +1,41 @@
 {
   "fecha": "Domingo 13 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": "",
     "max": 21,
     "min": 2,
-    "texto": "Domingo frío y con mucho viento en la capital por el frente frío 12: mínima cercana a 2 °C, unos 9 °C a las 8:00 y máxima de 21 °C hacia las 14:00. Viento de 30 a 40 km/h con rachas de 50 a 70 km/h y posibles tolvaneras; lluvia prácticamente nula. En la sierra alta, heladas de -10 a -5 °C al amanecer del domingo y del lunes (SMN, vía El Siglo de Durango).",
+    "texto": "Domingo frío y ventoso en la capital por el frente frío 12, con máxima de 21 °C y rachas de 50 a 60 km/h. Para el lunes 14, Conagua prevé una mínima cercana a -1 °C (unos 3 °C a las 7:00), máxima de 22 °C entre las 14:00 y 16:00, cielo despejado, 0 % de lluvia y rachas de 30 a 40 km/h. En la sierra, mínimas de hasta -3 °C en El Salto y Santiago Papasquiaro, y posibles heladas en las partes más altas (vía El Siglo de Durango).",
     "laguna_max": 25,
     "laguna_min": 8,
     "filas": [
       {
         "nombre": "Capital, domingo 13",
-        "valor": "2 a 21 °C; viento de 30 a 40 km/h, rachas de 50 a 70 km/h y posibles tolvaneras; lluvia 0–2 %",
+        "valor": "2 a 21 °C; rachas de 50 a 60 km/h y posibles tolvaneras",
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra alta, domingo 13 y lunes 14",
-        "valor": "Heladas de -10 a -5 °C al amanecer",
+        "nombre": "Capital, lunes 14",
+        "valor": "-1 a 22 °C; despejado, lluvia 0 %, rachas de 30 a 40 km/h",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Sierra alta, lunes 14",
+        "valor": "Posibles heladas; El Salto -3 a 16 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "El Salto (Pueblo Nuevo)",
-        "valor": "0 a 14 °C",
+        "nombre": "Santiago Papasquiaro, lunes 14",
+        "valor": "-3 a 22 °C",
         "nivel": "warn"
       },
       {
-        "nombre": "Gómez Palacio, domingo 13",
-        "valor": "8 a 25 °C, soleado",
+        "nombre": "Gómez Palacio, lunes 14",
+        "valor": "6 a 19 °C, soleado y sin lluvia",
         "nivel": "ok"
       },
       {
-        "nombre": "Santiago Papasquiaro",
-        "valor": "2 a 20 °C, ventoso, poca probabilidad de lluvia",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Tamazula",
+        "nombre": "Tamazula, lunes 14",
         "valor": "10 a 26 °C",
         "nivel": "ok"
       }
@@ -66,20 +66,16 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy 13 dic, 15:00–19:00 h",
-      "texto": "Último Durango de Rol del año, por la tarde, del Parque Guadiana a Las Alamedas, con escenario familiar en Las Alamedas"
+      "hora": "14–15 dic",
+      "texto": "Cumbre del G20 en Trump National Doral, Miami. Sheinbaum ya llegó; una reunión con Trump sigue sin fecha. Xi Jinping también está en Miami y Putin participará por videoconferencia"
     },
     {
-      "hora": "Hoy 13 dic, 8:00–13:00 h",
-      "texto": "Entrega de cartillas militares liberadas (clase 2007 y remisos) en la Plaza de Armas de Lerdo"
+      "hora": "Hasta sáb 19 dic",
+      "texto": "Fecha límite para pagar el aguinaldo (mínimo 15 días de salario), porque el 20 cae en domingo. Asesoría gratuita de Profedet: 800 911 7877 y 800 717 2942"
     },
     {
-      "hora": "Hoy 13 dic y 14–15 dic",
-      "texto": "Sheinbaum viaja hoy a Miami para la cumbre del G20 (lunes 14 y martes 15). Trump confirmó que Putin participará por videoconferencia; no se prevén acuerdos comerciales con México"
-    },
-    {
-      "hora": "Hoy 13 dic, 9:30 y 10:00 h",
-      "texto": "Semifinales de la Liga Nuevo Durango (Premier): Team Campestre vs. Campestre FC en la cancha Enrique Rosas y Camarón de Oro «A» vs. Alacranes en el Tecolote; final el 20 de diciembre"
+      "hora": "13–19 dic",
+      "texto": "Gas LP en Gómez Palacio y Lerdo: precio máximo de 21.52 pesos por kilo y 11.62 por litro"
     },
     {
       "hora": "Desde 13 dic",
@@ -95,11 +91,11 @@
     },
     {
       "hora": "Hoy 13 dic, 20:07 h",
-      "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Chivas recibe a Cruz Azul, que ganó la ida 2-1; proyección gratuita en la Glorieta de La Minerva"
+      "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Chivas recibe a Cruz Azul, que ganó la ida 2-1 y con un empate es campeón; proyección gratuita en la Glorieta de La Minerva"
     },
     {
-      "hora": "18 dic",
-      "texto": "Último día con alumnos antes de vacaciones: el 18 de diciembre no asisten alumnos de preescolar, primaria y secundaria y se adelantan las vacaciones"
+      "hora": "14–17 dic",
+      "texto": "Últimos cuatro días de clases en educación básica: las vacaciones en Durango empiezan el viernes 18 y el regreso es el jueves 7 de enero"
     },
     {
       "hora": "18, 22 y 30 dic",
