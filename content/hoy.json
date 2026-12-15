@@ -1,37 +1,42 @@
 {
   "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
-    "max": 22,
-    "min": -1,
-    "texto": "Lunes frío al amanecer y despejado en la capital: Conagua prevé una mínima cercana a -1 °C (unos 3 °C a las 7:00), alrededor de 18 °C al mediodía y máxima de 22 °C entre las 14:00 y 16:00. Sin lluvia y con viento más débil que el domingo, con rachas de 30 a 40 km/h. En la sierra, mínimas de -3 °C en El Salto y Santiago Papasquiaro y posibles heladas en las partes altas (vía El Siglo de Durango).",
-    "laguna_max": 19,
+    "max": 23,
+    "min": 0,
+    "texto": "Lunes frío al amanecer y soleado por la tarde en la capital: la Conagua registró 0 °C en la zona sur y 3 °C en el resto de la ciudad, con máxima de 23 °C y rachas de 30 a 40 km/h. La Rosilla (Guanaceví) llegó a -14 °C. Para el martes 15 se pronostica día soleado en la capital, de 0 a 22 °C y con viento débil, y heladas en San Bernardo, Guanaceví, Tepehuanes, Santiago Papasquiaro, San Dimas, Canatlán y la sierra (vía El Siglo de Durango).",
+    "laguna_max": 25,
     "laguna_min": 6,
     "filas": [
       {
         "nombre": "Capital, hoy",
-        "valor": "-1 a 22 °C; despejado, lluvia 0 %, rachas de 30 a 40 km/h",
+        "valor": "0 a 23 °C; soleado, sin lluvia, rachas de 30 a 40 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra alta, hoy",
-        "valor": "Posibles heladas; El Salto -3 a 16 °C",
+        "nombre": "Capital, martes 15",
+        "valor": "0 a 22 °C, soleado, viento de hasta 10 km/h",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "La Rosilla, hoy",
+        "valor": "-14 °C de mínima; heladas también el martes en Guanaceví y Tepehuanes",
         "nivel": "bad"
       },
       {
-        "nombre": "Santiago Papasquiaro, hoy",
-        "valor": "-3 a 22 °C",
-        "nivel": "warn"
+        "nombre": "El Salto y Navíos, hoy",
+        "valor": "-3 °C de mínima",
+        "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, hoy",
-        "valor": "6 a 19 °C, soleado y sin lluvia",
+        "nombre": "Lerdo, hoy",
+        "valor": "Máxima de 25 °C",
         "nivel": "ok"
       },
       {
         "nombre": "Tamazula, hoy",
-        "valor": "10 a 26 °C",
+        "valor": "10 a 33 °C",
         "nivel": "ok"
       }
     ]
@@ -40,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.95",
-      "nota": "Apertura del lunes 14 dic, peso -0.58 % (Dow Jones, vía Infobae)"
+      "valor": "$19.82",
+      "nota": "Cierre del lunes 14 dic, -0.06 % (Dow Jones, vía Infobae)"
     },
     {
       "nombre": "Gasolina Magna",
@@ -60,6 +65,18 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "15–18 dic",
+      "texto": "El Gobierno del Estado prevé pagar el aguinaldo a sus trabajadores el martes 15 o, a más tardar, el viernes 18"
+    },
+    {
+      "hora": "14–18 dic, 9:00–15:00 h",
+      "texto": "Entrega de tarjetas del Bienestar (Adultos Mayores y Mujeres Bienestar) en el Centro de Convenciones Francisco Zarco de Gómez Palacio; llevar dos copias de INE, CURP y comprobante de domicilio. En Tlahualilo y Mapimí, en los centros integradores"
+    },
+    {
+      "hora": "Mar 15 dic",
+      "texto": "La Oficina Móvil del SAT atiende en Santiago Papasquiaro (inscripción al RFC y firma electrónica)"
+    },
     {
       "hora": "14–15 dic",
       "texto": "Cumbre del G20 en Trump National Doral, Miami: hoy foto oficial a las 10:00 y sesión de crecimiento, y cena en Mar-a-Lago; el martes, sesiones de energía e innovación y cierre a las 15:00. Sheinbaum asiste; reunión con Trump, sin confirmar"
@@ -111,10 +128,6 @@
     {
       "hora": "17 dic–6 ene",
       "texto": "Feria Navideña de Durango: inauguración el 17 a las 19:00 h con encendido de luces y concierto de Matute en la Velaria; charreada con escaramuzas el 19. La mayoría de actividades, pista de hielo y estacionamiento, gratis"
-    },
-    {
-      "hora": "Hoy 14 dic",
-      "texto": "El Ayuntamiento de Lerdo paga el 50 % del aguinaldo a unos 2 mil 200 trabajadores municipales"
     },
     {
       "hora": "7–18 dic",
@@ -199,10 +212,6 @@
     {
       "hora": "Hasta 31 dic",
       "texto": "20 % de descuento en regularización y mantenimiento en panteones municipales de la capital (Plaza Oriente, locales 10 y 11; 618 137 83 91)"
-    },
-    {
-      "hora": "10–14 dic",
-      "texto": "Romería guadalupana alrededor del Santuario de Guadalupe y la explanada de Insurgentes, con más de 970 puestos autorizados y una franja libre para peregrinos y danzantes; retiro de puestos el 14 a las 18:00 h"
     },
     {
       "hora": "15 nov–20 dic",
