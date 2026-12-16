@@ -1,38 +1,43 @@
 {
   "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:55 h",
   "clima": {
     "ahora": "",
-    "max": 22,
-    "min": 0,
-    "texto": "Martes soleado y frío al amanecer en la capital: la Conagua prevé de 0 a 22 °C, con viento de hasta 10 km/h. El SMN espera mínimas de -15 a -10 °C con heladas en las zonas serranas de Durango y Chihuahua, y temperaturas bajo cero en San Bernardo, Guanaceví, Tepehuanes, Santiago Papasquiaro, San Dimas, Canatlán y Pueblo Nuevo (vía El Siglo de Durango y Uno TV). El lunes, La Peña (Pueblo Nuevo) amaneció con escarcha a -2 °C.",
+    "max": 25,
+    "min": 4,
+    "texto": "El martes la capital llegó a 25 °C de máxima y el sur de la ciudad amaneció a -3 °C. Para el miércoles 16 se esperan de 4 a 25 °C: soleado por la mañana, nublado por la tarde y rachas de viento de hasta 20 km/h; las heladas seguirán en la sierra y el norte del estado. La Rosilla (Guanaceví) marcó -13 °C el martes (vía El Siglo de Durango). En Gómez Palacio se registraron 5 °C y se prevén de 4 a 6 °C de mínima.",
     "laguna_max": 25,
-    "laguna_min": 6,
+    "laguna_min": 4,
     "filas": [
       {
-        "nombre": "Capital, hoy",
-        "valor": "0 a 22 °C; soleado, viento de hasta 10 km/h",
+        "nombre": "Capital, miércoles 16",
+        "valor": "4 a 25 °C; soleado y nublado por la tarde, viento de hasta 20 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra de Durango, hoy",
-        "valor": "Mínimas de -15 a -10 °C con heladas (SMN)",
+        "nombre": "Sur de la ciudad, martes",
+        "valor": "-3 °C al amanecer",
         "nivel": "bad"
       },
       {
-        "nombre": "Bajo cero, hoy",
-        "valor": "San Bernardo, Guanaceví, Tepehuanes, Santiago Papasquiaro, San Dimas, Canatlán y Pueblo Nuevo",
+        "nombre": "La Rosilla (Guanaceví), martes",
+        "valor": "-13 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "La Peña (Pueblo Nuevo), lunes",
-        "valor": "-2 °C, con escarcha",
+        "nombre": "Navíos y San Bernardo, martes",
+        "valor": "-8 y -4 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Lluvia en la capital",
-        "valor": "Sin lluvia prevista",
-        "nivel": "ok"
+        "nombre": "Gómez Palacio, miércoles",
+        "valor": "Mínima de 4 a 6 °C, sensación de 2 a 3 °C",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Heladas",
+        "valor": "Continúan en la sierra y el norte del estado",
+        "nivel": "bad"
       }
     ]
   },
@@ -40,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.80",
-      "nota": "Apertura del martes 15 dic, -0.06 % (Dow Jones, vía Infobae)"
+      "valor": "$19.84",
+      "nota": "Cierre del martes 15 dic, peso -0.17 % (Bloomberg, vía El Financiero)"
     },
     {
       "nombre": "Gasolina Magna",
@@ -61,12 +66,16 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy 15 dic",
-      "texto": "Último día para vincular a la CURP las líneas celulares terminadas en 8; las terminadas en 9 tienen hasta el 31 de diciembre. Trámite gratuito con la compañía telefónica"
+      "hora": "Mié 16 dic",
+      "texto": "Inicia el periodo vacacional de los tribunales laborales federales"
     },
     {
-      "hora": "Hoy 15 dic, 11:00 h",
-      "texto": "Presentación del libro «Surcos del capital: territorio y Revolución Mexicana en Durango (1892-1965)», de Daniel Guillermo Rodríguez Barragán, en el Instituto de Bellas Artes de la UJED"
+      "hora": "Hasta 18 dic, 19:00–7:00 h",
+      "texto": "Refugio temporal por frío en el gimnasio Luis L. Vargas (avenida Mina), Gómez Palacio: abrigo, comida caliente y atención médica; emergencias al 911"
+    },
+    {
+      "hora": "Hasta 31 dic",
+      "texto": "Empresas con tanques de combustible para autoconsumo deben registrarse ante la CNE en registroautoconsumo.cne.gob.mx"
     },
     {
       "hora": "Hasta 31 dic, 10:00–18:00 h",
@@ -83,14 +92,6 @@
     {
       "hora": "14–18 dic, 9:00–15:00 h",
       "texto": "Entrega de tarjetas del Bienestar (Adultos Mayores y Mujeres Bienestar) en el Centro de Convenciones Francisco Zarco de Gómez Palacio; llevar dos copias de INE, CURP y comprobante de domicilio. En Tlahualilo y Mapimí, en los centros integradores"
-    },
-    {
-      "hora": "Mar 15 dic",
-      "texto": "La Oficina Móvil del SAT atiende en Santiago Papasquiaro (inscripción al RFC y firma electrónica)"
-    },
-    {
-      "hora": "Hoy 15 dic",
-      "texto": "Cierre de la cumbre del G20 en Doral, Miami: sesiones de energía e innovación y cena de Trump con Xi Jinping. Sheinbaum asiste; no habrá reunión bilateral con Trump, solo el saludo formal"
     },
     {
       "hora": "14–18 dic",
@@ -145,10 +146,6 @@
       "texto": "El IEPC recibe propuestas de instituciones académicas para auditar el PREP de la elección local de 2027; designará al auditor a más tardar el 22 de enero"
     },
     {
-      "hora": "15 dic, 18:30 y 20:30 h",
-      "texto": "Concierto navideño «Camino a Belén» en el Teatro Ricardo Castro, con más de 200 artistas; boletos de 250 pesos, la mitad para el Patronato Pro Deficiente Mental"
-    },
-    {
       "hora": "Desde 1 ene 2027",
       "texto": "Salario mínimo general de 348.12 pesos diarios (aumento de 10.5 %); en Durango aplica la zona general"
     },
@@ -179,10 +176,6 @@
     {
       "hora": "Fines de semana de dic, desde el 5",
       "texto": "Entrega de cartillas militares liberadas (clase 2007 y remisos): Gómez Palacio en el Auditorio Benito Juárez de la Presidencia, 9:00–12:00 h (sin servicio el 12); Lerdo en la Plaza de Armas, 8:00–13:00 h. Llevar comprobante original e INE"
-    },
-    {
-      "hora": "Hasta hoy 15 dic, 8:00–15:00 h",
-      "texto": "Módulos móviles del INE para trámites de credencial en Cuencamé, Santa Clara, San Juan de Guadalupe, Simón Bolívar, Lerdo, Peñón Blanco, Canatlán, Nuevo Ideal, Pánuco de Coronado, Nazas, Rodeo y Súchil"
     },
     {
       "hora": "Hasta 28 dic",
