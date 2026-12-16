@@ -1,22 +1,22 @@
 {
-  "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Miércoles 16 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
     "ahora": "",
     "max": 25,
     "min": 4,
-    "texto": "El martes la capital llegó a 25 °C de máxima y el sur de la ciudad amaneció a -3 °C. Para el miércoles 16 se esperan de 4 a 25 °C: soleado por la mañana, nublado por la tarde y rachas de viento de hasta 20 km/h; las heladas seguirán en la sierra y el norte del estado. La Rosilla (Guanaceví) marcó -13 °C el martes (vía El Siglo de Durango). En Gómez Palacio se registraron 5 °C y se prevén de 4 a 6 °C de mínima.",
+    "texto": "Para este miércoles 16 se esperan en la capital de 4 a 25 °C: mañana soleada, tarde nublada, 9 °C por la noche y rachas de viento de hasta 20 km/h; habrá heladas al amanecer en la sierra. El martes, La Rosilla (Guanaceví) marcó -13 °C y Navíos -8 °C (vía El Siglo de Durango). En La Laguna, Tlahualilo llegó a 0 °C y Lerdo a 3 °C; para hoy se prevén mínimas de 3 a 6 °C en la región (El Siglo de Torreón).",
     "laguna_max": 25,
-    "laguna_min": 4,
+    "laguna_min": 3,
     "filas": [
       {
         "nombre": "Capital, miércoles 16",
-        "valor": "4 a 25 °C; soleado y nublado por la tarde, viento de hasta 20 km/h",
+        "valor": "4 a 25 °C; soleado, nublado por la tarde, viento de hasta 20 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Sur de la ciudad, martes",
-        "valor": "-3 °C al amanecer",
+        "nombre": "Heladas",
+        "valor": "Al amanecer en la sierra",
         "nivel": "bad"
       },
       {
@@ -30,14 +30,14 @@
         "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, miércoles",
-        "valor": "Mínima de 4 a 6 °C, sensación de 2 a 3 °C",
-        "nivel": "warn"
+        "nombre": "Tlahualilo y Lerdo",
+        "valor": "0 °C y 3 °C de mínima, primera helada del periodo en Tlahualilo",
+        "nivel": "bad"
       },
       {
-        "nombre": "Heladas",
-        "valor": "Continúan en la sierra y el norte del estado",
-        "nivel": "bad"
+        "nombre": "La Laguna, miércoles",
+        "valor": "Mínimas de 3 a 6 °C",
+        "nivel": "warn"
       }
     ]
   },
@@ -45,26 +45,58 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.84",
-      "nota": "Cierre del martes 15 dic, peso -0.17 % (Bloomberg, vía El Financiero)"
+      "valor": "$19.89",
+      "nota": "Apertura del miércoles 16 dic (Dow Jones, vía Infobae); cierre oficial del martes 19.89, peso -0.40 %"
     },
     {
       "nombre": "Gasolina Magna",
-      "valor": "$23.92",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 12 dic"
+      "valor": "$23.93",
+      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 16 dic"
     },
     {
       "nombre": "Gasolina Premium",
-      "valor": "$29.18",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 12 dic"
+      "valor": "$28.93",
+      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 16 dic"
     },
     {
       "nombre": "Diésel",
-      "valor": "$26.97",
-      "nota": "Promedio en la ciudad de Durango (gasolinamx.com), 12 dic"
+      "valor": "$26.69",
+      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 16 dic"
     }
   ],
   "agenda": [
+    {
+      "hora": "Hoy, 10:00–14:00 h",
+      "texto": "Reclutamiento de SAMAS para 250 vacantes en la Sedeco (bulevar Felipe Pescador 800, Centro); llevar acta, RFC, NSS, CURP, comprobante de domicilio, INE y certificado de estudios"
+    },
+    {
+      "hora": "Hoy, 11:00 h",
+      "texto": "Colecta del Juguetón 2026 en el Domo del Parque Victoria de Lerdo: juguetes nuevos, no bélicos y sin baterías"
+    },
+    {
+      "hora": "Jue 17 dic, 8:00–16:00 h",
+      "texto": "Corte de luz de la CFE en comunidades de Cuencamé, Nazas, Rodeo, Simón Bolívar, San Juan de Guadalupe y San Luis del Cordero; reportes al 071"
+    },
+    {
+      "hora": "Jue 17 dic",
+      "texto": "Las escuelas de educación básica que estén listas pueden iniciar vacaciones; el calendario oficial marca el 18 como último día y el regreso es el jueves 7 de enero"
+    },
+    {
+      "hora": "17–22 dic, 18:00 h",
+      "texto": "Posadas gratuitas diarias en la Feria Navideña de la capital; pastorela «El cuento del ermitaño» el 19 y Aureum Brass el 21"
+    },
+    {
+      "hora": "17–20 dic",
+      "texto": "Festival Cultural Migrante de la Fundación Enlace: exposiciones en el Museo Francisco Villa (17, 10:00 h), concurso de canto en el Corredor Constitución (18, 18:00 h), tango en el Museo Villa (19) y Posada Migrante (20)"
+    },
+    {
+      "hora": "Dom 20 dic",
+      "texto": "Torneo de tocho «De Tocho Corazón 2026» en el Polideportivo Mario Vázquez Raña; la inscripción es un juguete o aguinaldo por jugador y una piñata por equipo"
+    },
+    {
+      "hora": "18–23 dic",
+      "texto": "Dispersión del bono navideño a trabajadores de la educación; aguinaldos estatales el 18"
+    },
     {
       "hora": "Mié 16 dic",
       "texto": "Inicia el periodo vacacional de los tribunales laborales federales"
@@ -84,10 +116,6 @@
     {
       "hora": "Desde 24 dic",
       "texto": "Exhibición en el recinto de la Feria de la escultura monumental de Francisco Villa, que después irá a la plaza de la Central Camionera"
-    },
-    {
-      "hora": "15–18 dic",
-      "texto": "El Gobierno del Estado prevé pagar el aguinaldo a sus trabajadores el martes 15 o, a más tardar, el viernes 18"
     },
     {
       "hora": "14–18 dic, 9:00–15:00 h",
@@ -124,10 +152,6 @@
     {
       "hora": "Hasta 29 y 31 dic, 8:00–15:00 h",
       "texto": "Módulos de Finanzas en Paseo Gómez Palacio (licencias al 50 % y regularización de refrendo) y en el museo Acertijo (refrendo 2027 con 35 %)"
-    },
-    {
-      "hora": "15–17 dic",
-      "texto": "Últimos tres días de clases en educación básica: las vacaciones en Durango empiezan el viernes 18 y el regreso es el jueves 7 de enero"
     },
     {
       "hora": "18, 22 y 30 dic",
