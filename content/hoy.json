@@ -1,42 +1,47 @@
 {
   "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": "",
-    "max": 25,
-    "min": 4,
-    "texto": "Para este miércoles 16 se esperan en la capital de 4 a 25 °C: mañana soleada, tarde nublada, 9 °C por la noche y rachas de viento de hasta 20 km/h; habrá heladas al amanecer en la sierra. El martes, La Rosilla (Guanaceví) marcó -13 °C y Navíos -8 °C (vía El Siglo de Durango). En La Laguna, Tlahualilo llegó a 0 °C y Lerdo a 3 °C; para hoy se prevén mínimas de 3 a 6 °C en la región (El Siglo de Torreón).",
+    "max": 22,
+    "min": 2,
+    "texto": "La capital amaneció este miércoles con 2 a 3 °C de mínima (hasta -2 °C en colonias del sur) y por la tarde llega a 21–22 °C, con algo de nubosidad, sin lluvia y rachas de hasta 20 km/h. La Rosilla (Guanaceví) marcó -16 °C, la mínima más baja de la temporada, y Navíos -10 °C. El jueves 17 entra el frente frío 13: en la capital, de 4 a 25 °C, mayormente nublado y rachas de hasta 40 km/h (hasta 50 km/h en otras zonas del estado) (El Siglo de Durango). Lerdo registró 1 °C.",
     "laguna_max": 25,
-    "laguna_min": 3,
+    "laguna_min": 1,
     "filas": [
       {
         "nombre": "Capital, miércoles 16",
-        "valor": "4 a 25 °C; soleado, nublado por la tarde, viento de hasta 20 km/h",
+        "valor": "2 a 22 °C; algo nublado, sin lluvia, rachas de hasta 20 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Heladas",
-        "valor": "Al amanecer en la sierra",
+        "nombre": "Capital, jueves 17 (frente frío 13)",
+        "valor": "4 a 25 °C; mayormente nublado, rachas de hasta 40 km/h",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Viento en el estado, jueves",
+        "valor": "Rachas de hasta 50 km/h en algunas zonas",
         "nivel": "bad"
       },
       {
-        "nombre": "La Rosilla (Guanaceví), martes",
-        "valor": "-13 °C",
+        "nombre": "La Rosilla (Guanaceví), miércoles",
+        "valor": "-16 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Navíos y San Bernardo, martes",
-        "valor": "-8 y -4 °C",
+        "nombre": "Navíos; San Bernardo y Ocampo",
+        "valor": "-10 °C; -6 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Tlahualilo y Lerdo",
-        "valor": "0 °C y 3 °C de mínima, primera helada del periodo en Tlahualilo",
+        "nombre": "Heladas en la sierra",
+        "valor": "Mínimas de -10 a -5 °C al amanecer",
         "nivel": "bad"
       },
       {
-        "nombre": "La Laguna, miércoles",
-        "valor": "Mínimas de 3 a 6 °C",
+        "nombre": "Lerdo y Poanas",
+        "valor": "1 °C de mínima el miércoles",
         "nivel": "warn"
       }
     ]
@@ -45,8 +50,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.89",
-      "nota": "Apertura del miércoles 16 dic (Dow Jones, vía Infobae); cierre oficial del martes 19.89, peso -0.40 %"
+      "valor": "$19.99",
+      "nota": "Cierre del miércoles 16 dic (Dow Jones, vía Infobae), alza de 0.46 %"
     },
     {
       "nombre": "Gasolina Magna",
@@ -66,12 +71,12 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 10:00–14:00 h",
-      "texto": "Reclutamiento de SAMAS para 250 vacantes en la Sedeco (bulevar Felipe Pescador 800, Centro); llevar acta, RFC, NSS, CURP, comprobante de domicilio, INE y certificado de estudios"
+      "hora": "16–23 dic, 18:00 h",
+      "texto": "Posadas de la Catedral de Durango, diarias, desde Las Alamedas y el Corredor Constitución por la calle Constitución"
     },
     {
-      "hora": "Hoy, 11:00 h",
-      "texto": "Colecta del Juguetón 2026 en el Domo del Parque Victoria de Lerdo: juguetes nuevos, no bélicos y sin baterías"
+      "hora": "Jue 17 dic",
+      "texto": "Banxico anuncia su última decisión de política monetaria del año; se espera que mantenga la tasa en 6.25 %"
     },
     {
       "hora": "Jue 17 dic, 8:00–16:00 h",
