@@ -1,19 +1,14 @@
 {
-  "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Jueves 17 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
     "ahora": "",
-    "max": 22,
-    "min": 2,
-    "texto": "La capital amaneció este miércoles con 2 a 3 °C de mínima (hasta -2 °C en colonias del sur) y por la tarde llega a 21–22 °C, con algo de nubosidad, sin lluvia y rachas de hasta 20 km/h. La Rosilla (Guanaceví) marcó -16 °C, la mínima más baja de la temporada, y Navíos -10 °C. El jueves 17 entra el frente frío 13: en la capital, de 4 a 25 °C, mayormente nublado y rachas de hasta 40 km/h (hasta 50 km/h en otras zonas del estado) (El Siglo de Durango). Lerdo registró 1 °C.",
+    "max": 25,
+    "min": 4,
+    "texto": "Con la entrada del frente frío 13, la capital tendría este jueves una mínima de 4 °C y una máxima de 25 °C, cielo mayormente nublado y rachas de hasta 40 km/h (hasta 50 km/h en otras zonas del estado), según El Siglo de Durango; se espera una ligera recuperación de temperaturas, pero el frío sigue el resto de la semana. Panorama pronostica 7 a 22 °C con baja probabilidad de lluvia. El miércoles La Rosilla (Guanaceví) marcó -16 °C y Navíos -10 °C.",
     "laguna_max": 25,
     "laguna_min": 1,
     "filas": [
-      {
-        "nombre": "Capital, miércoles 16",
-        "valor": "2 a 22 °C; algo nublado, sin lluvia, rachas de hasta 20 km/h",
-        "nivel": "warn"
-      },
       {
         "nombre": "Capital, jueves 17 (frente frío 13)",
         "valor": "4 a 25 °C; mayormente nublado, rachas de hasta 40 km/h",
@@ -25,23 +20,23 @@
         "nivel": "bad"
       },
       {
+        "nombre": "Lluvia en la capital",
+        "valor": "Probabilidad baja",
+        "nivel": "ok"
+      },
+      {
         "nombre": "La Rosilla (Guanaceví), miércoles",
         "valor": "-16 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Navíos; San Bernardo y Ocampo",
-        "valor": "-10 °C; -6 °C",
+        "nombre": "Navíos, miércoles",
+        "valor": "-10 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Heladas en la sierra",
-        "valor": "Mínimas de -10 a -5 °C al amanecer",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Lerdo y Poanas",
-        "valor": "1 °C de mínima el miércoles",
+        "nombre": "Resto de la semana",
+        "valor": "El frío se mantiene",
         "nivel": "warn"
       }
     ]
@@ -50,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.99",
-      "nota": "Cierre del miércoles 16 dic (Dow Jones, vía Infobae), alza de 0.46 %"
+      "valor": "$19.88",
+      "nota": "Apertura del jueves 17 dic (Dow Jones, vía Infobae), baja de 0.58 %"
     },
     {
       "nombre": "Gasolina Magna",
@@ -79,6 +74,18 @@
       "texto": "Banxico anuncia su última decisión de política monetaria del año; se espera que mantenga la tasa en 6.25 %"
     },
     {
+      "hora": "Jue 17 dic, 18:00 h",
+      "texto": "Festival navideño gratuito en el Museo Chalet Gorosave de Lerdo: pastorela, lecturas, música, piñata y regalos"
+    },
+    {
+      "hora": "Hasta 23 dic",
+      "texto": "Último día de servicio del restaurante La Tostada en la capital, tras 24 años"
+    },
+    {
+      "hora": "29 dic–21 ene",
+      "texto": "Precampañas para diputaciones locales de Durango; la elección es el 6 de junio de 2027"
+    },
+    {
       "hora": "Jue 17 dic, 8:00–16:00 h",
       "texto": "Corte de luz de la CFE en comunidades de Cuencamé, Nazas, Rodeo, Simón Bolívar, San Juan de Guadalupe y San Luis del Cordero; reportes al 071"
     },
@@ -101,10 +108,6 @@
     {
       "hora": "18–23 dic",
       "texto": "Dispersión del bono navideño a trabajadores de la educación; aguinaldos estatales el 18"
-    },
-    {
-      "hora": "Mié 16 dic",
-      "texto": "Inicia el periodo vacacional de los tribunales laborales federales"
     },
     {
       "hora": "Hasta 18 dic, 19:00–7:00 h",
