@@ -1,43 +1,43 @@
 {
   "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": "",
     "max": 25,
     "min": 4,
-    "texto": "Con la entrada del frente frío 13, la capital tendría este jueves una mínima de 4 °C y una máxima de 25 °C, cielo mayormente nublado y rachas de hasta 40 km/h (hasta 50 km/h en otras zonas del estado), según El Siglo de Durango; se espera una ligera recuperación de temperaturas, pero el frío sigue el resto de la semana. Panorama pronostica 7 a 22 °C con baja probabilidad de lluvia. El miércoles La Rosilla (Guanaceví) marcó -16 °C y Navíos -10 °C.",
+    "texto": "Este jueves la capital tuvo una mínima de 4 a 5 °C y una máxima de 24 a 25 °C hacia el mediodía, con rachas de 30 a 40 km/h, según El Siglo de Durango. Para el viernes 18, con el frente frío 13 y un río atmosférico, se prevé mínima de 9 a 10 °C, cielo nublado y 84 % de probabilidad de lluvia durante el día (60 % de noche); Conagua local ubica las mayores probabilidades de lluvia el sábado y el domingo. En Gómez Palacio, el viernes de 10 a 18 °C con cielo cubierto.",
     "laguna_max": 25,
     "laguna_min": 1,
     "filas": [
       {
-        "nombre": "Capital, jueves 17 (frente frío 13)",
-        "valor": "4 a 25 °C; mayormente nublado, rachas de hasta 40 km/h",
+        "nombre": "Capital, jueves 17",
+        "valor": "4 a 25 °C; rachas de 30 a 40 km/h, posibles tolvaneras",
         "nivel": "warn"
       },
       {
-        "nombre": "Viento en el estado, jueves",
-        "valor": "Rachas de hasta 50 km/h en algunas zonas",
+        "nombre": "Lluvia en la capital, viernes 18",
+        "valor": "84 % de día, 60 % de noche; chubascos desde las 11:00",
         "nivel": "bad"
       },
       {
-        "nombre": "Lluvia en la capital",
-        "valor": "Probabilidad baja",
+        "nombre": "Capital, viernes 18",
+        "valor": "Mínima de 9 a 10 °C; máxima de 17 a 25 °C según el modelo",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Fin de semana",
+        "valor": "Mayor probabilidad de lluvia sábado y domingo (Conagua local)",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Gómez Palacio, viernes 18",
+        "valor": "10 a 18 °C, cielo cubierto, lluvia poco probable",
         "nivel": "ok"
       },
       {
         "nombre": "La Rosilla (Guanaceví), miércoles",
         "valor": "-16 °C",
         "nivel": "bad"
-      },
-      {
-        "nombre": "Navíos, miércoles",
-        "valor": "-10 °C",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Resto de la semana",
-        "valor": "El frío se mantiene",
-        "nivel": "warn"
       }
     ]
   },
@@ -45,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.88",
-      "nota": "Apertura del jueves 17 dic (Dow Jones, vía Infobae), baja de 0.58 %"
+      "valor": "$19.94",
+      "nota": "Cierre del jueves 17 dic (19.9436), el peso ganó 5.73 centavos tras la decisión de Banxico"
     },
     {
       "nombre": "Gasolina Magna",
@@ -66,12 +66,28 @@
   ],
   "agenda": [
     {
-      "hora": "16–23 dic, 18:00 h",
-      "texto": "Posadas de la Catedral de Durango, diarias, desde Las Alamedas y el Corredor Constitución por la calle Constitución"
+      "hora": "Vie 18 dic, 19:00 h",
+      "texto": "Desfile navideño del Municipio de Durango por la avenida 20 de Noviembre, con más de 30 carros alegóricos"
     },
     {
-      "hora": "Jue 17 dic",
-      "texto": "Banxico anuncia su última decisión de política monetaria del año; se espera que mantenga la tasa en 6.25 %"
+      "hora": "Sáb 19 y dom 20 dic, 17:30 h",
+      "texto": "Macroposadas gratuitas en la capital: el sábado junto al Lago de los Patos (Parque Guadiana) y el domingo en el Parque de la Vida"
+    },
+    {
+      "hora": "20 dic–6 ene, 17:00–22:00 h",
+      "texto": "Villa Navideña en el Parque de la Vida, con 11 estaciones temáticas; nacimiento monumental en el recinto ferial de 16:00 a 23:00 h"
+    },
+    {
+      "hora": "21 dic–5 ene",
+      "texto": "Vacaciones en el Gobierno del Estado y el Ayuntamiento de Gómez Palacio, con guardias de 9:00 a 14:00 h; en Lerdo, guardias por turnos y regreso el 4 de enero"
+    },
+    {
+      "hora": "15 dic–28 feb",
+      "texto": "Periodo de poda libre de árboles en Lerdo (sin talar ni derribar); los residuos van al relleno sanitario"
+    },
+    {
+      "hora": "16–23 dic, 18:00 h",
+      "texto": "Posadas de la Catedral de Durango, diarias, desde Las Alamedas y el Corredor Constitución por la calle Constitución"
     },
     {
       "hora": "Jue 17 dic, 18:00 h",
@@ -84,10 +100,6 @@
     {
       "hora": "29 dic–21 ene",
       "texto": "Precampañas para diputaciones locales de Durango; la elección es el 6 de junio de 2027"
-    },
-    {
-      "hora": "Jue 17 dic, 8:00–16:00 h",
-      "texto": "Corte de luz de la CFE en comunidades de Cuencamé, Nazas, Rodeo, Simón Bolívar, San Juan de Guadalupe y San Luis del Cordero; reportes al 071"
     },
     {
       "hora": "Jue 17 dic",
@@ -184,10 +196,6 @@
     {
       "hora": "Dic",
       "texto": "Ruta de las Sonrisas: 15 camiones reparten juguetes y aguinaldos en escuelas de los 39 municipios, con meta de 300 mil juguetes"
-    },
-    {
-      "hora": "18 dic",
-      "texto": "Desfile Navideño del Municipio de Durango por la avenida 20 de Noviembre (se movió del jueves 17 al viernes 18)"
     },
     {
       "hora": "13 dic–3 ene",
