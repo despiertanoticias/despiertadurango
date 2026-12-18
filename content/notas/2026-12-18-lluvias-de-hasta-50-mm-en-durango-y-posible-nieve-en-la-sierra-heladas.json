@@ -1,0 +1,22 @@
+{
+  "titulo": "Lluvias de hasta 50 mm en Durango y posible nieve en la sierra; heladas de hasta -15 °C el sábado",
+  "seccion": "durango",
+  "fecha": "2026-12-18T06:59",
+  "resumen": "El Servicio Meteorológico Nacional prevé para este viernes chubascos con lluvias fuertes puntuales de 25 a 50 milímetros en Durango por el paso de un río atmosférico, y no descarta caída de nieve o aguanieve en las partes altas durante la madrugada del sábado. En la sierra, las mínimas podrían bajar a entre -10 y -15 °C con heladas.",
+  "cuerpo": "En la capital, El Siglo de Durango reporta una mínima de 9 a 10 °C y 84 % de probabilidad de lluvia de día (60 % de noche), con los primeros chubascos hacia las 11:00 y otros episodios entre las 14:00 y las 16:00. La máxima varía según el modelo: Conagua local da 24 a 25 °C y otros apenas 17 °C por la nubosidad. En Gómez Palacio se esperan de 10 a 18 °C con cielo cubierto. El frente frío 13 dejará de afectar al país al final del periodo.",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/clima/clima-mexico-hoy-18-de-diciembre-2026-lluvia-en-la-mayor-parte-del-pais-con-probabilidad-de-nieve-en-algunos-estados/"
+    },
+    {
+      "medio": "El Siglo de Durango",
+      "enlace": "https://www.elsiglodedurango.com.mx/noticia/2026/clima-en-durango-regresaran-las-lluvias-este-viernes-18-de-diciembre-a-la-capital.html"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

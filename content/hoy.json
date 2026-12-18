@@ -1,26 +1,31 @@
 {
-  "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Viernes 18 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "clima": {
     "ahora": "",
     "max": 25,
-    "min": 4,
-    "texto": "Este jueves la capital tuvo una mínima de 4 a 5 °C y una máxima de 24 a 25 °C hacia el mediodía, con rachas de 30 a 40 km/h, según El Siglo de Durango. Para el viernes 18, con el frente frío 13 y un río atmosférico, se prevé mínima de 9 a 10 °C, cielo nublado y 84 % de probabilidad de lluvia durante el día (60 % de noche); Conagua local ubica las mayores probabilidades de lluvia el sábado y el domingo. En Gómez Palacio, el viernes de 10 a 18 °C con cielo cubierto.",
-    "laguna_max": 25,
-    "laguna_min": 1,
+    "min": 9,
+    "texto": "Viernes nublado y lluvioso en la capital: mínima de 9 a 10 °C y máxima de 24 a 25 °C según Conagua local (otros modelos dan apenas 17 °C), con 84 % de probabilidad de lluvia de día y 60 % de noche; chubascos hacia las 11:00 y entre las 14:00 y las 16:00, según El Siglo de Durango. El SMN prevé lluvias de 25 a 50 mm en el estado por un río atmosférico y posible nieve o aguanieve en las partes altas en la madrugada del sábado, con heladas de -10 a -15 °C en la sierra. En Gómez Palacio, de 10 a 18 °C con cielo cubierto.",
+    "laguna_max": 18,
+    "laguna_min": 10,
     "filas": [
       {
-        "nombre": "Capital, jueves 17",
-        "valor": "4 a 25 °C; rachas de 30 a 40 km/h, posibles tolvaneras",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Lluvia en la capital, viernes 18",
-        "valor": "84 % de día, 60 % de noche; chubascos desde las 11:00",
+        "nombre": "Lluvia en la capital, hoy",
+        "valor": "84 % de día, 60 % de noche; chubascos desde las 11:00 y entre 14:00 y 16:00",
         "nivel": "bad"
       },
       {
-        "nombre": "Capital, viernes 18",
+        "nombre": "Lluvia en el estado (SMN)",
+        "valor": "Chubascos con lluvias fuertes puntuales de 25 a 50 mm",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Sierra, madrugada del sábado",
+        "valor": "Posible nieve o aguanieve; heladas de -10 a -15 °C",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Capital, hoy",
         "valor": "Mínima de 9 a 10 °C; máxima de 17 a 25 °C según el modelo",
         "nivel": "warn"
       },
@@ -30,14 +35,9 @@
         "nivel": "warn"
       },
       {
-        "nombre": "Gómez Palacio, viernes 18",
+        "nombre": "Gómez Palacio, hoy",
         "valor": "10 a 18 °C, cielo cubierto, lluvia poco probable",
         "nivel": "ok"
-      },
-      {
-        "nombre": "La Rosilla (Guanaceví), miércoles",
-        "valor": "-16 °C",
-        "nivel": "bad"
       }
     ]
   },
@@ -45,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.94",
-      "nota": "Cierre del jueves 17 dic (19.9436), el peso ganó 5.73 centavos tras la decisión de Banxico"
+      "valor": "$19.92",
+      "nota": "Apertura del viernes 18 dic (promedio Dow Jones vía Infobae), 0.06 % abajo del cierre previo"
     },
     {
       "nombre": "Gasolina Magna",
@@ -67,7 +67,7 @@
   "agenda": [
     {
       "hora": "Vie 18 dic, 19:00 h",
-      "texto": "Desfile navideño del Municipio de Durango por la avenida 20 de Noviembre, con más de 30 carros alegóricos"
+      "texto": "Desfile navideño del Municipio de Durango por la avenida 20 de Noviembre. Cierres desde las 18:00 entre Laureano Roncal e Independencia (Everardo Gámiz, lado sur, desde las 7:00); rutas alternas: Felipe Pescador, Armando del Castillo, 5 de Febrero y Dolores del Río"
     },
     {
       "hora": "Sáb 19 y dom 20 dic, 17:30 h",
@@ -76,6 +76,18 @@
     {
       "hora": "20 dic–6 ene, 17:00–22:00 h",
       "texto": "Villa Navideña en el Parque de la Vida, con 11 estaciones temáticas; nacimiento monumental en el recinto ferial de 16:00 a 23:00 h"
+    },
+    {
+      "hora": "Vie 18 dic",
+      "texto": "Último día de clases del calendario oficial en educación básica; el regreso es el jueves 7 de enero"
+    },
+    {
+      "hora": "Hasta 31 dic",
+      "texto": "Últimos días de tres guarderías de prestación indirecta del IMSS en Durango; los 504 niños inscritos pueden reubicarse en otras 17 guarderías del estado"
+    },
+    {
+      "hora": "Desde 1 ene 2027",
+      "texto": "La jornada laboral máxima baja de 48 a 46 horas semanales; los patrones deberán llevar registro electrónico de entrada y salida"
     },
     {
       "hora": "21 dic–5 ene",
@@ -90,20 +102,12 @@
       "texto": "Posadas de la Catedral de Durango, diarias, desde Las Alamedas y el Corredor Constitución por la calle Constitución"
     },
     {
-      "hora": "Jue 17 dic, 18:00 h",
-      "texto": "Festival navideño gratuito en el Museo Chalet Gorosave de Lerdo: pastorela, lecturas, música, piñata y regalos"
-    },
-    {
       "hora": "Hasta 23 dic",
       "texto": "Último día de servicio del restaurante La Tostada en la capital, tras 24 años"
     },
     {
       "hora": "29 dic–21 ene",
       "texto": "Precampañas para diputaciones locales de Durango; la elección es el 6 de junio de 2027"
-    },
-    {
-      "hora": "Jue 17 dic",
-      "texto": "Las escuelas de educación básica que estén listas pueden iniciar vacaciones; el calendario oficial marca el 18 como último día y el regreso es el jueves 7 de enero"
     },
     {
       "hora": "17–22 dic, 18:00 h",
@@ -148,10 +152,6 @@
     {
       "hora": "Dic",
       "texto": "La Fiscalía Anticorrupción vigila los retenes antialcohol; denuncias por WhatsApp al 618 151 6409 o al 618 825 5151"
-    },
-    {
-      "hora": "Jue 17 dic",
-      "texto": "Estreno de «Duna: Parte Tres» en cines de México, en salas regulares e IMAX"
     },
     {
       "hora": "Hasta sáb 19 dic",
