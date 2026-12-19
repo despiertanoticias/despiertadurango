@@ -1,43 +1,38 @@
 {
-  "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Sábado 19 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": "",
-    "max": 25,
-    "min": 9,
-    "texto": "Viernes nublado y lluvioso en la capital: mínima de 9 a 10 °C y máxima de 22 a 25 °C según Conagua local, con 84 % de probabilidad de lluvia de día y 60 % de noche; nuevos chubascos posibles entre las 20:00 y las 21:00, y rachas de 30 a 40 km/h, según El Siglo de Durango. El SMN prevé posible nieve o aguanieve en las partes altas de la sierra en la madrugada del sábado, con heladas de -10 a -15 °C. Conagua local da la mayor probabilidad de lluvia en la capital el sábado y el domingo. En Gómez Palacio, de 10 a 18 °C con cielo cubierto.",
+    "max": 21,
+    "min": 7,
+    "texto": "Sábado mayormente nublado en la capital: mínima de 7 °C en la mañana, máxima de 21 °C por la tarde y 12 °C en la noche, con vientos de hasta 30 km/h, según el pronóstico de Conagua publicado por El Siglo de Durango. Lluvias ligeras a moderadas en la mayor parte del estado y posible nieve o aguanieve en las partes altas de la sierra desde la madrugada. El domingo, lluvia de moderada a fuerte en la sierra occidental, el sur y el Valle del Guadiana, con mínima de 8 °C y máxima de 14 °C en la capital. El viernes, La Rosilla (Guanaceví) registró -12 °C.",
     "laguna_max": 18,
     "laguna_min": 10,
     "filas": [
       {
-        "nombre": "Lluvia en la capital, hoy",
-        "valor": "84 % de día, 60 % de noche; chubascos posibles entre 20:00 y 21:00",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Lluvia en el estado (SMN)",
-        "valor": "Chubascos con lluvias fuertes puntuales de 25 a 50 mm",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Sierra, madrugada del sábado",
-        "valor": "Posible nieve o aguanieve; heladas de -10 a -15 °C",
-        "nivel": "bad"
+        "nombre": "Capital, hoy",
+        "valor": "7 a 21 °C, mayormente nublado; lluvia ligera a moderada",
+        "nivel": "warn"
       },
       {
         "nombre": "Viento",
-        "valor": "Rachas de 30 a 40 km/h",
+        "valor": "Hasta 30 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Fin de semana",
-        "valor": "Mayor probabilidad de lluvia sábado y domingo (Conagua local)",
-        "nivel": "warn"
+        "nombre": "Sierra",
+        "valor": "Posible nieve o aguanieve en las partes altas desde la madrugada",
+        "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, hoy",
-        "valor": "10 a 18 °C, cielo cubierto, lluvia poco probable",
-        "nivel": "ok"
+        "nombre": "Domingo 20",
+        "valor": "Lluvia moderada a fuerte en el Valle del Guadiana; 8 a 14 °C en la capital",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Más frío del viernes",
+        "valor": "La Rosilla -12 °C, San Bernardo -6 °C, Santiago Papasquiaro -3 °C",
+        "nivel": "bad"
       }
     ]
   },
@@ -66,8 +61,20 @@
   ],
   "agenda": [
     {
-      "hora": "Vie 18 dic, 19:00 h",
-      "texto": "Desfile navideño del Municipio de Durango por la avenida 20 de Noviembre; cierres desde las 18:00 entre Laureano Roncal e Independencia. Rutas alternas: Felipe Pescador, Armando del Castillo, 5 de Febrero y Dolores del Río"
+      "hora": "Hoy sáb 19 dic",
+      "texto": "Montéz de Durango regresa tras 20 años al Palenque de la Feria Navideña, con La Marca de Durango; boletos de 350 a 2,350 pesos en Boletea.com"
+    },
+    {
+      "hora": "Hasta 6 ene",
+      "texto": "Transporte gratuito a la Feria Navideña desde Plazuela Baca Ortiz, Soriana Madero, Walmart Francisco Villa, Al Súper del Ojo de Agua y la Central Camionera: lun–vie 16:00–23:00 h, sáb y dom 14:00–23:00 h"
+    },
+    {
+      "hora": "Dom 20 dic, 9:00 h",
+      "texto": "Gran final del Serial SPL y Open Show Durango (sonido automotriz y exhibición de autos) en el Tecnológico de la Región de los Llanos, Guadalupe Victoria; rifa de un Jetta MK3"
+    },
+    {
+      "hora": "6 o 7 ene",
+      "texto": "Regreso a clases previsto para unos 150 mil alumnos de Gómez Palacio, Lerdo, Tlahualilo y Mapimí"
     },
     {
       "hora": "Hasta mié 23 dic",
