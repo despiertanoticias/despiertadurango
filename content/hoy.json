@@ -1,17 +1,17 @@
 {
   "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
     "max": 25,
     "min": 9,
-    "texto": "Viernes nublado y lluvioso en la capital: mínima de 9 a 10 °C y máxima de 24 a 25 °C según Conagua local (otros modelos dan apenas 17 °C), con 84 % de probabilidad de lluvia de día y 60 % de noche; chubascos hacia las 11:00 y entre las 14:00 y las 16:00, según El Siglo de Durango. El SMN prevé lluvias de 25 a 50 mm en el estado por un río atmosférico y posible nieve o aguanieve en las partes altas en la madrugada del sábado, con heladas de -10 a -15 °C en la sierra. En Gómez Palacio, de 10 a 18 °C con cielo cubierto.",
+    "texto": "Viernes nublado y lluvioso en la capital: mínima de 9 a 10 °C y máxima de 22 a 25 °C según Conagua local, con 84 % de probabilidad de lluvia de día y 60 % de noche; nuevos chubascos posibles entre las 20:00 y las 21:00, y rachas de 30 a 40 km/h, según El Siglo de Durango. El SMN prevé posible nieve o aguanieve en las partes altas de la sierra en la madrugada del sábado, con heladas de -10 a -15 °C. Conagua local da la mayor probabilidad de lluvia en la capital el sábado y el domingo. En Gómez Palacio, de 10 a 18 °C con cielo cubierto.",
     "laguna_max": 18,
     "laguna_min": 10,
     "filas": [
       {
         "nombre": "Lluvia en la capital, hoy",
-        "valor": "84 % de día, 60 % de noche; chubascos desde las 11:00 y entre 14:00 y 16:00",
+        "valor": "84 % de día, 60 % de noche; chubascos posibles entre 20:00 y 21:00",
         "nivel": "bad"
       },
       {
@@ -25,8 +25,8 @@
         "nivel": "bad"
       },
       {
-        "nombre": "Capital, hoy",
-        "valor": "Mínima de 9 a 10 °C; máxima de 17 a 25 °C según el modelo",
+        "nombre": "Viento",
+        "valor": "Rachas de 30 a 40 km/h",
         "nivel": "warn"
       },
       {
@@ -45,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.92",
-      "nota": "Apertura del viernes 18 dic (promedio Dow Jones vía Infobae), 0.06 % abajo del cierre previo"
+      "valor": "$20.14",
+      "nota": "Cierre oficial Banxico del viernes 18 dic (20.1365), el peor cierre del peso en 2026"
     },
     {
       "nombre": "Gasolina Magna",
@@ -67,7 +67,27 @@
   "agenda": [
     {
       "hora": "Vie 18 dic, 19:00 h",
-      "texto": "Desfile navideño del Municipio de Durango por la avenida 20 de Noviembre. Cierres desde las 18:00 entre Laureano Roncal e Independencia (Everardo Gámiz, lado sur, desde las 7:00); rutas alternas: Felipe Pescador, Armando del Castillo, 5 de Febrero y Dolores del Río"
+      "texto": "Desfile navideño del Municipio de Durango por la avenida 20 de Noviembre; cierres desde las 18:00 entre Laureano Roncal e Independencia. Rutas alternas: Felipe Pescador, Armando del Castillo, 5 de Febrero y Dolores del Río"
+    },
+    {
+      "hora": "Hasta mié 23 dic",
+      "texto": "Pago de la Beca Rita Cetina (secundaria) del bimestre noviembre-diciembre en tarjetas del Banco del Bienestar, por letra del primer apellido; el 18 cobraron H a L"
+    },
+    {
+      "hora": "20–24 dic",
+      "texto": "Venta autorizada de temporada en las calles Pasteur y Patoni del Centro Histórico de Durango, sin toldos y con una mesa por puesto"
+    },
+    {
+      "hora": "21–31 dic, 9:00–14:00 h",
+      "texto": "Cajas de la Presidencia de Gómez Palacio, de lunes a viernes; hasta el 31, 50 % en predial 2022-2025, sin multas y 80 % menos en recargos. Pago en línea en gomezpalacio.gob.mx"
+    },
+    {
+      "hora": "18 dic–18 abr",
+      "texto": "Exposición «10 preguntas sobre el dinero» del Museo Banxico en el Museo Acertijo de Gómez Palacio; en vacaciones, lun–vie de 10:00 a 18:00 (cerrado 24 y 31 dic). Entrada: 70 pesos"
+    },
+    {
+      "hora": "15–24 ene 2027",
+      "texto": "Cartelera de enero: El cascanueces (15, Teatro Ricardo Castro, 20:00), títeres «Ventura» (15–17) y danza «Catástrofe» (22–24) en el Teatro Durango del IMSS, y Rogelio Ramos (23, Ricardo Castro)"
     },
     {
       "hora": "Sáb 19 y dom 20 dic, 17:30 h",
@@ -76,10 +96,6 @@
     {
       "hora": "20 dic–6 ene, 17:00–22:00 h",
       "texto": "Villa Navideña en el Parque de la Vida, con 11 estaciones temáticas; nacimiento monumental en el recinto ferial de 16:00 a 23:00 h"
-    },
-    {
-      "hora": "Vie 18 dic",
-      "texto": "Último día de clases del calendario oficial en educación básica; el regreso es el jueves 7 de enero"
     },
     {
       "hora": "Hasta 31 dic",
@@ -122,12 +138,8 @@
       "texto": "Torneo de tocho «De Tocho Corazón 2026» en el Polideportivo Mario Vázquez Raña; la inscripción es un juguete o aguinaldo por jugador y una piñata por equipo"
     },
     {
-      "hora": "18–23 dic",
+      "hora": "Hasta 23 dic",
       "texto": "Dispersión del bono navideño a trabajadores de la educación; aguinaldos estatales el 18"
-    },
-    {
-      "hora": "Hasta 18 dic, 19:00–7:00 h",
-      "texto": "Refugio temporal por frío en el gimnasio Luis L. Vargas (avenida Mina), Gómez Palacio: abrigo, comida caliente y atención médica; emergencias al 911"
     },
     {
       "hora": "Hasta 31 dic",
@@ -140,14 +152,6 @@
     {
       "hora": "Desde 24 dic",
       "texto": "Exhibición en el recinto de la Feria de la escultura monumental de Francisco Villa, que después irá a la plaza de la Central Camionera"
-    },
-    {
-      "hora": "14–18 dic, 9:00–15:00 h",
-      "texto": "Entrega de tarjetas del Bienestar (Adultos Mayores y Mujeres Bienestar) en el Centro de Convenciones Francisco Zarco de Gómez Palacio; llevar dos copias de INE, CURP y comprobante de domicilio. En Tlahualilo y Mapimí, en los centros integradores"
-    },
-    {
-      "hora": "14–18 dic",
-      "texto": "Inscripciones de la UJED para el ciclo A-2027: consulta de matrícula y carga de documentos en miportal.ujed.mx; luego cita en el Edificio Central"
     },
     {
       "hora": "Dic",
@@ -174,8 +178,8 @@
       "texto": "Módulos de Finanzas en Paseo Gómez Palacio (licencias al 50 % y regularización de refrendo) y en el museo Acertijo (refrendo 2027 con 35 %)"
     },
     {
-      "hora": "18, 22 y 30 dic",
-      "texto": "Amistosos de pretemporada de Alacranes de Durango, a puerta cerrada: Tigres de Álica el 18 (10:00 h, Estadio Francisco Zarco); Mineros el 22 en casa y Leones Negros el 30"
+      "hora": "22 y 30 dic",
+      "texto": "Amistosos de pretemporada de Alacranes de Durango: Mineros el 22 en casa y Leones Negros el 30 (el 18 goleó 4-0 a Tigres de Álica)"
     },
     {
       "hora": "Desde 11 dic",
@@ -184,10 +188,6 @@
     {
       "hora": "17 dic–6 ene",
       "texto": "Feria Navideña de Durango: inauguración el 17 a las 19:00 h con encendido de luces y concierto de Matute en la Velaria; charreada con escaramuzas el 19. La mayoría de actividades, pista de hielo y estacionamiento, gratis"
-    },
-    {
-      "hora": "7–18 dic",
-      "texto": "El IEPC recibe propuestas de instituciones académicas para auditar el PREP de la elección local de 2027; designará al auditor a más tardar el 22 de enero"
     },
     {
       "hora": "Desde 1 ene 2027",
@@ -232,10 +232,6 @@
     {
       "hora": "13 dic–13 ene, 13:00–22:30 h",
       "texto": "Villa La Esperanza en el Parque La Esperanza de Gómez Palacio: pista de hielo en turnos de media hora para 50 personas, villancicos y emprendedores"
-    },
-    {
-      "hora": "Hasta 18 dic, 16:00 h",
-      "texto": "Postulaciones a la Presea Ancla «Santiago Lavín Cuadra» 2026 en la Presidencia de Gómez Palacio (Av. Madero 400); premiación el 21 de diciembre"
     },
     {
       "hora": "Hasta 20 dic",
