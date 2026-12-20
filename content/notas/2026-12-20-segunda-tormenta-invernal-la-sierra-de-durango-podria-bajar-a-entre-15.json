@@ -1,0 +1,22 @@
+{
+  "titulo": "Segunda tormenta invernal: la sierra de Durango podría bajar a entre -15 y -10 °C el lunes, con rachas de hasta 100 km/h",
+  "seccion": "durango",
+  "fecha": "2026-12-20T06:38",
+  "resumen": "El frente frío 14 podría dar lugar a la segunda tormenta invernal de la temporada. Desde este domingo se prevé nieve o aguanieve en zonas montañosas, y para el lunes 21 se esperan mínimas de -15 a -10 °C en la sierra de Durango, con heladas al amanecer.",
+  "cuerpo": "Según el pronóstico difundido por El Siglo de Torreón, la posibilidad de nieve o aguanieve en partes altas se mantendría hasta el martes 22, y podrían registrarse rachas de viento de hasta 100 km/h en zonas de Chihuahua, Coahuila, Durango y Zacatecas. Las temperaturas bajo cero no se refieren a Gómez Palacio, Lerdo ni Torreón. Antes de la llegada del frente, un río atmosférico deja lluvia este domingo en la capital, donde se espera una máxima de 15 °C.",
+  "imagen_tema": "sierra",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Siglo de Torreón",
+      "enlace": "https://www.elsiglodetorreon.com.mx/noticia/2026/segunda-tormenta-invernal-preven-nieve-y-frio-extremo-en-durango.html"
+    },
+    {
+      "medio": "El Siglo de Durango",
+      "enlace": "https://www.elsiglodedurango.com.mx/noticia/2026/clima-en-durango-rio-atmosferico-dejara-un-domingo-lluvioso-y-una-maxima-de-apenas-15-grados-en-la-capital.html"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

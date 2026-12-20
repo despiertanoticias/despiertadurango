@@ -1,0 +1,18 @@
+{
+  "titulo": "SpaceX lanza hoy el vuelo 16 de Starship e intentará atrapar sus dos etapas en la torre por primera vez",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-20T06:26",
+  "resumen": "SpaceX tiene programado para este domingo, desde Starbase, en el sur de Texas, el vuelo 16 de Starship, con una ventana de 75 minutos que abre a las 15:00 hora local. El objetivo es recuperar en la torre tanto el propulsor Super Heavy como la nave, algo que nunca ha logrado en una misma misión.",
+  "cuerpo": "El propulsor regresaría unos 6.5 minutos después del despegue y la nave, tras unas 22.5 horas en órbita, con captura prevista para el lunes 21. La nave llevará 24 satélites Starlink V3, tres de ellos con cámaras para vigilar el escudo térmico. Hay fechas de respaldo el 21 y 22 de diciembre. En el vuelo 15, en noviembre, la torre atrapó la nave, pero el propulsor se quedó sin combustible y cayó al golfo de México.",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/america/ciencia-america/2026/12/20/spacex-lanzara-hoy-starship-y-buscara-recuperar-todo-el-cohete-por-primera-vez-como-sera-la-maniobra/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

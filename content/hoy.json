@@ -1,41 +1,41 @@
 {
-  "fecha": "Sábado 19 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Domingo 20 de diciembre de 2026",
+  "actualizado": "06:20 h",
   "clima": {
     "ahora": "",
-    "max": 17,
-    "min": 7,
-    "texto": "Sábado nublado en la capital: mínima de 7 a 9 °C, máxima de 16 a 17 °C entre las 16:00 y 17:00 h, viento de 5 a 10 km/h con rachas de más de 15 km/h y posibilidad de lluvia de 16:00 a 18:00 h, según El Siglo de Durango. Por un río atmosférico, el domingo será lluvioso: mínima de 8 a 9 °C y máxima de 14 a 15 °C (Conagua), con lluvia sobre todo de 8:00 a 12:00 h y acumulados de 75 a 150 mm en el sur del estado. El SMN mantiene posible nieve o aguanieve en la sierra, con -15 a -10 °C en las partes altas, y el frente frío 14 podría traer una segunda tormenta invernal el martes 22.",
-    "laguna_max": 18,
-    "laguna_min": 10,
+    "max": 15,
+    "min": 8,
+    "texto": "Domingo lluvioso en la capital por un río atmosférico: mínima de 8 a 9 °C y máxima de 14 a 15 °C (Conagua), con lluvia sobre todo de 8:00 a 12:00 h y acumulados de 75 a 150 mm en el sur del estado, según El Siglo de Durango. El frente frío 14 podría formar la segunda tormenta invernal: desde hoy hay posible nieve o aguanieve en zonas montañosas, el lunes 21 se esperan de -15 a -10 °C en la sierra y rachas de hasta 100 km/h en zonas del estado, y el martes 22 sigue la posibilidad de nieve en partes altas.",
+    "laguna_max": 19,
+    "laguna_min": 8,
     "filas": [
       {
         "nombre": "Capital, hoy",
-        "valor": "7 a 17 °C, nublado; posible lluvia de 16:00 a 18:00 h",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Domingo 20",
         "valor": "8 a 15 °C, lluvia sobre todo de 8:00 a 12:00 h",
         "nivel": "bad"
       },
       {
         "nombre": "Sur del estado",
-        "valor": "Lluvia intensa de 75 a 150 mm el domingo",
+        "valor": "Lluvia intensa de 75 a 150 mm hoy",
         "nivel": "bad"
       },
       {
-        "nombre": "Sierra",
-        "valor": "Posible nieve o aguanieve; -15 a -10 °C en zonas altas",
+        "nombre": "Sierra, lunes 21",
+        "valor": "-15 a -10 °C; posible nieve o aguanieve",
         "nivel": "bad"
       },
       {
-        "nombre": "Martes 22",
-        "valor": "Posible segunda tormenta invernal por el frente frío 14",
+        "nombre": "Viento",
+        "valor": "Rachas de hasta 100 km/h en zonas del estado con el frente frío 14",
         "nivel": "warn"
       },
       {
-        "nombre": "Gómez Palacio, domingo",
+        "nombre": "Martes 22",
+        "valor": "Sigue posible nieve o aguanieve en zonas altas",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Gómez Palacio, hoy",
         "valor": "8 a 19 °C, chubascos temprano",
         "nivel": "warn"
       }
@@ -46,7 +46,7 @@
     {
       "nombre": "Dólar",
       "valor": "$20.14",
-      "nota": "Cierre oficial Banxico del viernes 18 dic (20.1365), el peor cierre del peso en 2026"
+      "nota": "Cierre oficial Banxico del viernes 18 dic (20.1365); sin operaciones el fin de semana"
     },
     {
       "nombre": "Gasolina Magna",
@@ -68,6 +68,22 @@
     {
       "hora": "Dom 20 dic",
       "texto": "Lerdo aclara que no hay ningún evento autorizado en el Teatro Hermila Galindo; no comprar boletos de «La Granja de Zenón» anunciada en redes"
+    },
+    {
+      "hora": "Hoy y mañana",
+      "texto": "Posible nieve o aguanieve en la sierra; el lunes 21, mínimas de -15 a -10 °C en zonas altas. Precaución en carreteras serranas"
+    },
+    {
+      "hora": "Ene–feb 2027",
+      "texto": "Entrega de tarjetas de la beca Rita Cetina a unos 30 mil alumnos de primaria que se registraron en octubre"
+    },
+    {
+      "hora": "Hasta fin de abril, 9:00–18:00 h",
+      "texto": "Exposición «El Alacrán a 100 años del antídoto» en el Museo del Aguacate, todos los días"
+    },
+    {
+      "hora": "Hasta 10 may 2027",
+      "texto": "Registro de observadores electorales ante el INE para la elección del 6 de junio"
     },
     {
       "hora": "Lun 21 dic",
@@ -114,8 +130,8 @@
       "texto": "Cartelera de enero: El cascanueces (15, Teatro Ricardo Castro, 20:00), títeres «Ventura» (15–17) y danza «Catástrofe» (22–24) en el Teatro Durango del IMSS, y Rogelio Ramos (23, Ricardo Castro)"
     },
     {
-      "hora": "Sáb 19 y dom 20 dic, 17:30 h",
-      "texto": "Macroposadas gratuitas en la capital: el sábado junto al Lago de los Patos (Parque Guadiana) y el domingo en el Parque de la Vida"
+      "hora": "Hoy, 17:30 h",
+      "texto": "Macroposada gratuita en el Parque de la Vida de la capital, que hoy abre también su Villa Navideña"
     },
     {
       "hora": "20 dic–6 ene, 17:00–22:00 h",
