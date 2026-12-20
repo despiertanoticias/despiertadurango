@@ -1,38 +1,43 @@
 {
   "fecha": "Sábado 19 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:55 h",
   "clima": {
     "ahora": "",
-    "max": 21,
+    "max": 17,
     "min": 7,
-    "texto": "Sábado mayormente nublado en la capital: mínima de 7 °C en la mañana, máxima de 21 °C por la tarde y 12 °C en la noche, con vientos de hasta 30 km/h, según el pronóstico de Conagua publicado por El Siglo de Durango. Lluvias ligeras a moderadas en la mayor parte del estado y posible nieve o aguanieve en las partes altas de la sierra desde la madrugada. El domingo, lluvia de moderada a fuerte en la sierra occidental, el sur y el Valle del Guadiana, con mínima de 8 °C y máxima de 14 °C en la capital. El viernes, La Rosilla (Guanaceví) registró -12 °C.",
+    "texto": "Sábado nublado en la capital: mínima de 7 a 9 °C, máxima de 16 a 17 °C entre las 16:00 y 17:00 h, viento de 5 a 10 km/h con rachas de más de 15 km/h y posibilidad de lluvia de 16:00 a 18:00 h, según El Siglo de Durango. Por un río atmosférico, el domingo será lluvioso: mínima de 8 a 9 °C y máxima de 14 a 15 °C (Conagua), con lluvia sobre todo de 8:00 a 12:00 h y acumulados de 75 a 150 mm en el sur del estado. El SMN mantiene posible nieve o aguanieve en la sierra, con -15 a -10 °C en las partes altas, y el frente frío 14 podría traer una segunda tormenta invernal el martes 22.",
     "laguna_max": 18,
     "laguna_min": 10,
     "filas": [
       {
         "nombre": "Capital, hoy",
-        "valor": "7 a 21 °C, mayormente nublado; lluvia ligera a moderada",
+        "valor": "7 a 17 °C, nublado; posible lluvia de 16:00 a 18:00 h",
         "nivel": "warn"
-      },
-      {
-        "nombre": "Viento",
-        "valor": "Hasta 30 km/h",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Sierra",
-        "valor": "Posible nieve o aguanieve en las partes altas desde la madrugada",
-        "nivel": "bad"
       },
       {
         "nombre": "Domingo 20",
-        "valor": "Lluvia moderada a fuerte en el Valle del Guadiana; 8 a 14 °C en la capital",
+        "valor": "8 a 15 °C, lluvia sobre todo de 8:00 a 12:00 h",
         "nivel": "bad"
       },
       {
-        "nombre": "Más frío del viernes",
-        "valor": "La Rosilla -12 °C, San Bernardo -6 °C, Santiago Papasquiaro -3 °C",
+        "nombre": "Sur del estado",
+        "valor": "Lluvia intensa de 75 a 150 mm el domingo",
         "nivel": "bad"
+      },
+      {
+        "nombre": "Sierra",
+        "valor": "Posible nieve o aguanieve; -15 a -10 °C en zonas altas",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Martes 22",
+        "valor": "Posible segunda tormenta invernal por el frente frío 14",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Gómez Palacio, domingo",
+        "valor": "8 a 19 °C, chubascos temprano",
+        "nivel": "warn"
       }
     ]
   },
@@ -45,24 +50,36 @@
     },
     {
       "nombre": "Gasolina Magna",
-      "valor": "$23.93",
-      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 16 dic"
+      "valor": "$24.10",
+      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 19 dic"
     },
     {
       "nombre": "Gasolina Premium",
-      "valor": "$28.93",
-      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 16 dic"
+      "valor": "$28.97",
+      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 19 dic"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.69",
-      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 16 dic"
+      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 19 dic"
     }
   ],
   "agenda": [
     {
-      "hora": "Hoy sáb 19 dic",
-      "texto": "Montéz de Durango regresa tras 20 años al Palenque de la Feria Navideña, con La Marca de Durango; boletos de 350 a 2,350 pesos en Boletea.com"
+      "hora": "Dom 20 dic",
+      "texto": "Lerdo aclara que no hay ningún evento autorizado en el Teatro Hermila Galindo; no comprar boletos de «La Granja de Zenón» anunciada en redes"
+    },
+    {
+      "hora": "Lun 21 dic",
+      "texto": "121 aniversario de la fundación de Gómez Palacio; la presea Ancla Santiago Lavín se entregó el sábado 19"
+    },
+    {
+      "hora": "Mar 22 dic",
+      "texto": "Posible segunda tormenta invernal por el frente frío 14: lluvia, rachas fuertes y nieve o aguanieve en zonas altas"
+    },
+    {
+      "hora": "Lun a vie, 8:00–16:00 h",
+      "texto": "Acopio permanente de aceite de cocina usado en Gómez Palacio, en la Dirección de Ecología del Parque La Esperanza (frío, colado y en botella cerrada)"
     },
     {
       "hora": "Hasta 6 ene",
@@ -165,14 +182,6 @@
       "texto": "La Fiscalía Anticorrupción vigila los retenes antialcohol; denuncias por WhatsApp al 618 151 6409 o al 618 825 5151"
     },
     {
-      "hora": "Hasta sáb 19 dic",
-      "texto": "Fecha límite para pagar el aguinaldo (mínimo 15 días de salario), porque el 20 cae en domingo. Asesoría gratuita de Profedet: 800 911 7877 y 800 717 2942"
-    },
-    {
-      "hora": "13–19 dic",
-      "texto": "Gas LP en Gómez Palacio y Lerdo: precio máximo de 21.52 pesos por kilo y 11.62 por litro"
-    },
-    {
       "hora": "Desde 13 dic",
       "texto": "Módulo «Bienvenido Paisano» en El Vergel, Gómez Palacio: información, números de emergencia y zona de descanso para viajeros"
     },
@@ -273,20 +282,12 @@
       "texto": "50 % de descuento en multas de Tránsito en Gómez Palacio (no aplica a alcohol, accidentes con lesionados, arrancones ni lugares para personas con discapacidad)"
     },
     {
-      "hora": "19 dic",
-      "texto": "Montéz de Durango abre la Feria Navideña de la capital en el recinto ferial"
-    },
-    {
       "hora": "Hasta fin de dic",
       "texto": "Vacunación contra influenza y Covid en centros de salud, plazuela Baca Ortiz y Hospital General 450 (también desde el auto); no requiere derechohabiencia"
     },
     {
       "hora": "Desde 15 nov",
       "texto": "Pasaporte del café de Canirac: 30 cafeterías con promociones hasta febrero; venta general a 100 pesos"
-    },
-    {
-      "hora": "19 dic, 14:00 h",
-      "texto": "Foro de Salud Mental y Prevención de Adicciones en el Auditorio del Pueblo, con cinco conferencistas"
     },
     {
       "hora": "27 dic–1 ene",

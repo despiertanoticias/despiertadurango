@@ -1,0 +1,22 @@
+{
+  "titulo": "Río atmosférico: domingo lluvioso en la capital con máxima de 15 °C; prevén otra tormenta invernal el martes",
+  "seccion": "durango",
+  "fecha": "2026-12-19T18:39",
+  "resumen": "Conagua pronostica para este domingo en la ciudad de Durango una mínima de 8 a 9 °C y una máxima de 14 a 15 °C, con lluvia sobre todo entre las 8:00 y las 12:00 horas. En el sur del estado podrían caer acumulados de 75 a 150 milímetros.",
+  "cuerpo": "Se espera lluvia de moderada a fuerte en la Sierra Occidental, los Valles del Sureste y el Valle del Guadiana, y el SMN mantiene la posibilidad de nieve o aguanieve en las partes altas de la sierra. Para El Salto se prevén entre 5 y 10 °C; para Santiago Papasquiaro, de 4 a 14 °C con posibles tormentas eléctricas, y para Gómez Palacio, de 8 a 19 °C. El frente frío 14 podría traer una segunda tormenta invernal hacia el martes 22 de diciembre, con más lluvia, rachas fuertes y nieve en zonas altas. A nivel nacional, el SMN prevé temperaturas de -15 a -10 °C en las montañas de Durango, las más bajas del país.",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Siglo de Durango",
+      "enlace": "https://www.elsiglodedurango.com.mx/noticia/2026/clima-en-durango-rio-atmosferico-dejara-un-domingo-lluvioso-y-una-maxima-de-apenas-15-grados-en-la-capital.html"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/12/19/nieve-y-hasta-15-c-en-mexico-hoy-19-de-diciembre-lista-de-estados-con-heladas-severas-y-lluvias-por-rio-atmosferico/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
