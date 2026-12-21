@@ -1,43 +1,48 @@
 {
-  "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Lunes 21 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": "",
-    "max": 15,
-    "min": 8,
-    "texto": "Domingo lluvioso y frío en la capital, con máxima de 13 a 16 °C según El Siglo de Durango. El lunes 21 amanecería entre 4 y 7 °C, con máxima de 21 a 22 °C y rachas de 40 a 50 km/h (Conagua, vía Meganoticias); en el norte y oriente del estado, picos de 60 a 70 km/h. El frente frío 14 podría originar la segunda tormenta invernal el lunes. En la sierra se prevén de -15 a -10 °C y posible nieve o aguanieve en zonas altas.",
-    "laguna_max": 19,
+    "max": 22,
+    "min": 4,
+    "texto": "Regresa el sol a la capital: amanecer de 4 a 5 °C, máxima de 21 a 23 °C y unos 11 °C antes de medianoche, según El Siglo de Durango. En el norte y oriente del estado, viento de 30 a 40 km/h con rachas de 50 a 70 km/h; lluvias de 25 a 50 mm en el oeste y sur. Desde la madrugada del martes, el frente frío 14 y la segunda tormenta invernal podrían dejar nieve o aguanieve en la sierra.",
+    "laguna_max": 24,
     "laguna_min": 8,
     "filas": [
       {
-        "nombre": "Capital, lunes 21",
-        "valor": "Mínima de 4 a 7 °C, máxima de 21 a 22 °C",
+        "nombre": "Viento, norte y oriente",
+        "valor": "30 a 40 km/h, con rachas de 50 a 70 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Viento, lunes y martes",
-        "valor": "Rachas de 40 a 50 km/h; hasta 60 a 70 km/h en norte y oriente",
+        "nombre": "Lluvia, oeste y sur del estado",
+        "valor": "25 a 50 mm",
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra",
-        "valor": "-15 a -10 °C; posible nieve o aguanieve",
+        "nombre": "Sierra, hoy",
+        "valor": "-10 a -5 °C, con heladas (SMN)",
         "nivel": "bad"
       },
       {
-        "nombre": "Capital, martes 22",
-        "valor": "3 a 4 °C de mínima, 19 a 20 °C de máxima",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Capital, miércoles 23",
-        "valor": "0 a 1 °C de mínima, 18 a 19 °C de máxima",
+        "nombre": "Sierra, desde el martes 22",
+        "valor": "Posible nieve o aguanieve y rachas de hasta 80 km/h",
         "nivel": "bad"
       },
       {
-        "nombre": "Lluvia, lunes a miércoles",
-        "valor": "Ligera a moderada, sobre todo en la sierra occidental",
-        "nivel": "warn"
+        "nombre": "Capital, Nochebuena (jueves 24)",
+        "valor": "Mínima de -1 °C; lluvia menor a 10 %",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Capital, Navidad (viernes 25)",
+        "valor": "Mínima de -2 °C; sin lluvia significativa",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Sierra, jueves 24",
+        "valor": "-20 a -10 °C al amanecer en partes altas",
+        "nivel": "bad"
       }
     ]
   },
@@ -46,36 +51,54 @@
       "nombre": "Durango-Mazatlán, km 128",
       "icono": "40D",
       "color": "#10275d",
-      "estado": "Derrumbe esta tarde con una persona muerta; precaución",
+      "estado": "Cierre hacia Mazatlán por derrumbe, reporte del domingo; confirma en el 074",
       "nivel": "bad"
+    },
+    {
+      "nombre": "Durango-Mazatlán, km 144",
+      "icono": "40D",
+      "color": "#10275d",
+      "estado": "Cierre en ambos sentidos por caída de poste, reporte del domingo; confirma en el 074",
+      "nivel": "bad"
+    },
+    {
+      "nombre": "Durango-Mazatlán, km 165",
+      "icono": "40D",
+      "color": "#10275d",
+      "estado": "Contraflujo por derrumbe, reporte del domingo",
+      "nivel": "warn"
     }
   ],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$20.14",
-      "nota": "Cierre oficial Banxico del viernes 18 dic (20.1365); sin operaciones el fin de semana"
+      "valor": "$20.01",
+      "nota": "Apertura de hoy, 21 dic (Infobae, con datos de Dow Jones); cierre previo: 20.12"
     },
     {
       "nombre": "Gasolina Magna",
       "valor": "$24.10",
-      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 19 dic"
+      "nota": "Municipio de Durango (gasolinamexico.com.mx), 21 dic"
     },
     {
       "nombre": "Gasolina Premium",
       "valor": "$28.97",
-      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 19 dic"
+      "nota": "Municipio de Durango (gasolinamexico.com.mx), 21 dic"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.69",
-      "nota": "Promedio en el municipio de Durango (gasolinamexico.com.mx), 19 dic"
+      "nota": "Municipio de Durango (gasolinamexico.com.mx), 21 dic"
     }
   ],
   "agenda": [
     {
+      "hora": "Mar 22–jue 24 dic",
+      "texto": "Periodo más frío de la semana por el frente frío 14 y la segunda tormenta invernal: posible nieve o aguanieve en zonas altas de la sierra y riesgo de hielo en carreteras"
+    },
+    {
       "hora": "Lun 21 dic",
-      "texto": "Posible nieve o aguanieve en la sierra, con mínimas de -15 a -10 °C en zonas altas. Precaución en carreteras serranas"
+      "texto": "Último día de servicio de Échate un Roll, en Lázaro Cárdenas 229 B, colonia Fátima, en la capital"
     },
     {
       "hora": "Ene–feb 2027",
@@ -96,10 +119,6 @@
     {
       "hora": "Lun 21 dic",
       "texto": "121 aniversario de la fundación de Gómez Palacio; la presea Ancla Santiago Lavín se entregó el sábado 19"
-    },
-    {
-      "hora": "Mar 22 dic",
-      "texto": "Posible segunda tormenta invernal por el frente frío 14: lluvia, rachas fuertes y nieve o aguanieve en zonas altas"
     },
     {
       "hora": "Lun a vie, 8:00–16:00 h",
