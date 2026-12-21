@@ -1,0 +1,22 @@
+{
+  "titulo": "Tras la lluvia, la capital amanecería el lunes entre 4 y 7 °C; prevén rachas de 40 a 50 km/h",
+  "seccion": "durango",
+  "fecha": "2026-12-20T18:34",
+  "resumen": "Después de un domingo lluvioso, la ciudad de Durango amanecería este lunes 21 con entre 4 y 7 °C, de acuerdo con los pronósticos publicados por Meganoticias y El Siglo de Durango. Lunes y martes habría rachas de 40 a 50 km/h.",
+  "cuerpo": "En el norte y oriente del estado, las rachas podrían llegar a entre 60 y 70 km/h. Según Meganoticias, con datos de Conagua, la máxima del lunes en la capital sería de 21 a 22 °C y el miércoles la mínima bajaría a entre 0 y 1 °C. Del lunes al miércoles se esperan lluvias ligeras a moderadas, sobre todo en la sierra occidental.",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Meganoticias Durango",
+      "enlace": "https://www.meganoticias.mx/durango/noticia/amanece-durango-bajo-la-lluvia-y-con-bajas-temperaturas-este-domingo/799809"
+    },
+    {
+      "medio": "El Siglo de Durango",
+      "enlace": "https://www.elsiglodedurango.com.mx/noticia/2026/llovera-todo-el-dia-en-la-ciudad-de-durango-asi-sera-el-clima-hoy-domingo-20-de-diciembre.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

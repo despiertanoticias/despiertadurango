@@ -1,47 +1,55 @@
 {
   "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "06:20 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
     "max": 15,
     "min": 8,
-    "texto": "Domingo lluvioso en la capital por un río atmosférico: mínima de 8 a 9 °C y máxima de 14 a 15 °C (Conagua), con lluvia sobre todo de 8:00 a 12:00 h y acumulados de 75 a 150 mm en el sur del estado, según El Siglo de Durango. El frente frío 14 podría formar la segunda tormenta invernal: desde hoy hay posible nieve o aguanieve en zonas montañosas, el lunes 21 se esperan de -15 a -10 °C en la sierra y rachas de hasta 100 km/h en zonas del estado, y el martes 22 sigue la posibilidad de nieve en partes altas.",
+    "texto": "Domingo lluvioso y frío en la capital, con máxima de 13 a 16 °C según El Siglo de Durango. El lunes 21 amanecería entre 4 y 7 °C, con máxima de 21 a 22 °C y rachas de 40 a 50 km/h (Conagua, vía Meganoticias); en el norte y oriente del estado, picos de 60 a 70 km/h. El frente frío 14 podría originar la segunda tormenta invernal el lunes. En la sierra se prevén de -15 a -10 °C y posible nieve o aguanieve en zonas altas.",
     "laguna_max": 19,
     "laguna_min": 8,
     "filas": [
       {
-        "nombre": "Capital, hoy",
-        "valor": "8 a 15 °C, lluvia sobre todo de 8:00 a 12:00 h",
-        "nivel": "bad"
+        "nombre": "Capital, lunes 21",
+        "valor": "Mínima de 4 a 7 °C, máxima de 21 a 22 °C",
+        "nivel": "warn"
       },
       {
-        "nombre": "Sur del estado",
-        "valor": "Lluvia intensa de 75 a 150 mm hoy",
-        "nivel": "bad"
+        "nombre": "Viento, lunes y martes",
+        "valor": "Rachas de 40 a 50 km/h; hasta 60 a 70 km/h en norte y oriente",
+        "nivel": "warn"
       },
       {
-        "nombre": "Sierra, lunes 21",
+        "nombre": "Sierra",
         "valor": "-15 a -10 °C; posible nieve o aguanieve",
         "nivel": "bad"
       },
       {
-        "nombre": "Viento",
-        "valor": "Rachas de hasta 100 km/h en zonas del estado con el frente frío 14",
+        "nombre": "Capital, martes 22",
+        "valor": "3 a 4 °C de mínima, 19 a 20 °C de máxima",
         "nivel": "warn"
       },
       {
-        "nombre": "Martes 22",
-        "valor": "Sigue posible nieve o aguanieve en zonas altas",
-        "nivel": "warn"
+        "nombre": "Capital, miércoles 23",
+        "valor": "0 a 1 °C de mínima, 18 a 19 °C de máxima",
+        "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, hoy",
-        "valor": "8 a 19 °C, chubascos temprano",
+        "nombre": "Lluvia, lunes a miércoles",
+        "valor": "Ligera a moderada, sobre todo en la sierra occidental",
         "nivel": "warn"
       }
     ]
   },
-  "carreteras": [],
+  "carreteras": [
+    {
+      "nombre": "Durango-Mazatlán, km 128",
+      "icono": "40D",
+      "color": "#10275d",
+      "estado": "Derrumbe esta tarde con una persona muerta; precaución",
+      "nivel": "bad"
+    }
+  ],
   "indicadores": [
     {
       "nombre": "Dólar",
@@ -66,16 +74,16 @@
   ],
   "agenda": [
     {
-      "hora": "Dom 20 dic",
-      "texto": "Lerdo aclara que no hay ningún evento autorizado en el Teatro Hermila Galindo; no comprar boletos de «La Granja de Zenón» anunciada en redes"
-    },
-    {
-      "hora": "Hoy y mañana",
-      "texto": "Posible nieve o aguanieve en la sierra; el lunes 21, mínimas de -15 a -10 °C en zonas altas. Precaución en carreteras serranas"
+      "hora": "Lun 21 dic",
+      "texto": "Posible nieve o aguanieve en la sierra, con mínimas de -15 a -10 °C en zonas altas. Precaución en carreteras serranas"
     },
     {
       "hora": "Ene–feb 2027",
       "texto": "Entrega de tarjetas de la beca Rita Cetina a unos 30 mil alumnos de primaria que se registraron en octubre"
+    },
+    {
+      "hora": "Mar 22 dic, 20:00 h",
+      "texto": "Final de vuelta de la Liga MX Femenil, América-Rayadas (4-2 en la ida), por Canal 5, TUDN y ViX"
     },
     {
       "hora": "Hasta fin de abril, 9:00–18:00 h",
@@ -102,10 +110,6 @@
       "texto": "Transporte gratuito a la Feria Navideña desde Plazuela Baca Ortiz, Soriana Madero, Walmart Francisco Villa, Al Súper del Ojo de Agua y la Central Camionera: lun–vie 16:00–23:00 h, sáb y dom 14:00–23:00 h"
     },
     {
-      "hora": "Dom 20 dic, 9:00 h",
-      "texto": "Gran final del Serial SPL y Open Show Durango (sonido automotriz y exhibición de autos) en el Tecnológico de la Región de los Llanos, Guadalupe Victoria; rifa de un Jetta MK3"
-    },
-    {
       "hora": "6 o 7 ene",
       "texto": "Regreso a clases previsto para unos 150 mil alumnos de Gómez Palacio, Lerdo, Tlahualilo y Mapimí"
     },
@@ -128,10 +132,6 @@
     {
       "hora": "15–24 ene 2027",
       "texto": "Cartelera de enero: El cascanueces (15, Teatro Ricardo Castro, 20:00), títeres «Ventura» (15–17) y danza «Catástrofe» (22–24) en el Teatro Durango del IMSS, y Rogelio Ramos (23, Ricardo Castro)"
-    },
-    {
-      "hora": "Hoy, 17:30 h",
-      "texto": "Macroposada gratuita en el Parque de la Vida de la capital, que hoy abre también su Villa Navideña"
     },
     {
       "hora": "20 dic–6 ene, 17:00–22:00 h",
@@ -168,14 +168,6 @@
     {
       "hora": "17–22 dic, 18:00 h",
       "texto": "Posadas gratuitas diarias en la Feria Navideña de la capital; pastorela «El cuento del ermitaño» el 19 y Aureum Brass el 21"
-    },
-    {
-      "hora": "17–20 dic",
-      "texto": "Festival Cultural Migrante de la Fundación Enlace: exposiciones en el Museo Francisco Villa (17, 10:00 h), concurso de canto en el Corredor Constitución (18, 18:00 h), tango en el Museo Villa (19) y Posada Migrante (20)"
-    },
-    {
-      "hora": "Dom 20 dic",
-      "texto": "Torneo de tocho «De Tocho Corazón 2026» en el Polideportivo Mario Vázquez Raña; la inscripción es un juguete o aguinaldo por jugador y una piñata por equipo"
     },
     {
       "hora": "Hasta 23 dic",
@@ -266,10 +258,6 @@
       "texto": "Villa La Esperanza en el Parque La Esperanza de Gómez Palacio: pista de hielo en turnos de media hora para 50 personas, villancicos y emprendedores"
     },
     {
-      "hora": "Hasta 20 dic",
-      "texto": "Sorteo de Usuarios Cumplidos de SAPAL Lerdo: un boleto por periodo pagado, hasta tres por usuario; premios incluyen pantallas, motos y un auto"
-    },
-    {
       "hora": "Diciembre",
       "texto": "Mercadito Navideño de Lerdo sobre la calle Madero, en la Plaza Principal"
     },
@@ -284,10 +272,6 @@
     {
       "hora": "Hasta 31 dic",
       "texto": "20 % de descuento en regularización y mantenimiento en panteones municipales de la capital (Plaza Oriente, locales 10 y 11; 618 137 83 91)"
-    },
-    {
-      "hora": "15 nov–20 dic",
-      "texto": "Donatón de juguetes nuevos (no bélicos ni de pilas) y dulces en la oficina del Templo Expiatorio del Sagrado Corazón de Jesús"
     },
     {
       "hora": "Desde 13 nov",
