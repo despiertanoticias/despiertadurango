@@ -1,16 +1,21 @@
 {
   "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
-    "max": 22,
-    "min": 4,
-    "texto": "Regresa el sol a la capital: amanecer de 4 a 5 °C, máxima de 21 a 23 °C y unos 11 °C antes de medianoche, según El Siglo de Durango. En el norte y oriente del estado, viento de 30 a 40 km/h con rachas de 50 a 70 km/h; lluvias de 25 a 50 mm en el oeste y sur. Desde la madrugada del martes, el frente frío 14 y la segunda tormenta invernal podrían dejar nieve o aguanieve en la sierra.",
+    "max": 21,
+    "min": 5,
+    "texto": "La capital amaneció con neblina densa y entre 5 y 6 °C; máxima de 21 °C hacia las 15:00, posibles lluvias ligeras y viento de 15 a 20 km/h con ráfagas de hasta 50 km/h, según El Siglo de Durango con datos del SMN. La madrugada del martes, entre 3 y 8 °C. La segunda tormenta invernal puede dejar nieve o aguanieve en la sierra hasta el martes 22, y el miércoles 23 se prevén hasta -15 °C en zonas montañosas.",
     "laguna_max": 24,
     "laguna_min": 8,
     "filas": [
       {
-        "nombre": "Viento, norte y oriente",
+        "nombre": "Neblina en la capital",
+        "valor": "Densa al amanecer; maneja con luces y a baja velocidad",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Viento, estado",
         "valor": "30 a 40 km/h, con rachas de 50 a 70 km/h",
         "nivel": "warn"
       },
@@ -20,13 +25,13 @@
         "nivel": "warn"
       },
       {
-        "nombre": "Sierra, hoy",
-        "valor": "-10 a -5 °C, con heladas (SMN)",
+        "nombre": "Sierra, hoy y martes 22",
+        "valor": "-10 a -5 °C, con posible nieve o aguanieve",
         "nivel": "bad"
       },
       {
-        "nombre": "Sierra, desde el martes 22",
-        "valor": "Posible nieve o aguanieve y rachas de hasta 80 km/h",
+        "nombre": "Sierra, miércoles 23",
+        "valor": "Hasta -15 °C en zonas montañosas",
         "nivel": "bad"
       },
       {
@@ -38,42 +43,37 @@
         "nombre": "Capital, Navidad (viernes 25)",
         "valor": "Mínima de -2 °C; sin lluvia significativa",
         "nivel": "bad"
-      },
-      {
-        "nombre": "Sierra, jueves 24",
-        "valor": "-20 a -10 °C al amanecer en partes altas",
-        "nivel": "bad"
       }
     ]
   },
   "carreteras": [
     {
-      "nombre": "Durango-Mazatlán, km 128",
+      "nombre": "Durango-Mazatlán, km 150",
       "icono": "40D",
       "color": "#10275d",
-      "estado": "Cierre hacia Mazatlán por derrumbe, reporte del domingo; confirma en el 074",
-      "nivel": "bad"
-    },
-    {
-      "nombre": "Durango-Mazatlán, km 144",
-      "icono": "40D",
-      "color": "#10275d",
-      "estado": "Cierre en ambos sentidos por caída de poste, reporte del domingo; confirma en el 074",
-      "nivel": "bad"
+      "estado": "Cierre por deslizamiento de talud a la 1:02; Capufe restableció el paso a las 2:11 de hoy",
+      "nivel": "warn"
     },
     {
       "nombre": "Durango-Mazatlán, km 165",
       "icono": "40D",
       "color": "#10275d",
-      "estado": "Contraflujo por derrumbe, reporte del domingo",
+      "estado": "Opera normal en ambos sentidos tras el contraflujo del domingo",
+      "nivel": "ok"
+    },
+    {
+      "nombre": "Durango-Mazatlán, km 128 y 144",
+      "icono": "40D",
+      "color": "#10275d",
+      "estado": "Cierres reportados el domingo, sin actualización hoy; confirma en el 074",
       "nivel": "warn"
     }
   ],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$20.01",
-      "nota": "Apertura de hoy, 21 dic (Infobae, con datos de Dow Jones); cierre previo: 20.12"
+      "valor": "$19.94",
+      "nota": "Cierre de hoy, 21 dic (Infobae, con datos de Dow Jones); cierre previo: 20.12"
     },
     {
       "nombre": "Gasolina Magna",
@@ -93,12 +93,12 @@
   ],
   "agenda": [
     {
-      "hora": "Mar 22–jue 24 dic",
-      "texto": "Periodo más frío de la semana por el frente frío 14 y la segunda tormenta invernal: posible nieve o aguanieve en zonas altas de la sierra y riesgo de hielo en carreteras"
+      "hora": "21 dic–6 ene",
+      "texto": "Descuento de 50 % a estudiantes y 25 % a maestros en autobuses federales de pasajeros (servicios de primera y económico), con credencial vigente; máximo ocho estudiantes y dos maestros por unidad"
     },
     {
-      "hora": "Lun 21 dic",
-      "texto": "Último día de servicio de Échate un Roll, en Lázaro Cárdenas 229 B, colonia Fátima, en la capital"
+      "hora": "Mar 22–jue 24 dic",
+      "texto": "Periodo más frío de la semana por el frente frío 14 y la segunda tormenta invernal: posible nieve o aguanieve en zonas altas de la sierra y riesgo de hielo en carreteras"
     },
     {
       "hora": "Ene–feb 2027",
