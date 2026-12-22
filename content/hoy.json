@@ -1,37 +1,37 @@
 {
-  "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Martes 22 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": "",
-    "max": 21,
+    "max": 19,
     "min": 5,
-    "texto": "La capital amaneció con neblina densa y entre 5 y 6 °C; máxima de 21 °C hacia las 15:00, posibles lluvias ligeras y viento de 15 a 20 km/h con ráfagas de hasta 50 km/h, según El Siglo de Durango con datos del SMN. La madrugada del martes, entre 3 y 8 °C. La segunda tormenta invernal puede dejar nieve o aguanieve en la sierra hasta el martes 22, y el miércoles 23 se prevén hasta -15 °C en zonas montañosas.",
-    "laguna_max": 24,
-    "laguna_min": 8,
+    "texto": "Martes soleado y sin lluvia en la capital, con mínima de 5 °C, máxima de 19 °C y rachas de viento de hasta 60 km/h, según El Siglo de Durango. En el norte del estado el viento puede llegar a 70 km/h y en la sierra habrá heladas al amanecer. El miércoles 23 la segunda tormenta invernal y el frente frío 14 traerán un descenso marcado de temperatura, con posible nieve o aguanieve en Guanaceví y Topia.",
+    "laguna_max": 27,
+    "laguna_min": 12,
     "filas": [
       {
-        "nombre": "Neblina en la capital",
-        "valor": "Densa al amanecer; maneja con luces y a baja velocidad",
+        "nombre": "Viento, capital",
+        "valor": "Rachas de hasta 60 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Viento, estado",
-        "valor": "30 a 40 km/h, con rachas de 50 a 70 km/h",
+        "nombre": "Viento, norte del estado",
+        "valor": "Hasta 70 km/h",
         "nivel": "warn"
       },
       {
-        "nombre": "Lluvia, oeste y sur del estado",
-        "valor": "25 a 50 mm",
-        "nivel": "warn"
+        "nombre": "Lluvia, capital",
+        "valor": "Sin lluvia; cielo despejado",
+        "nivel": "ok"
       },
       {
-        "nombre": "Sierra, hoy y martes 22",
-        "valor": "-10 a -5 °C, con posible nieve o aguanieve",
+        "nombre": "Sierra, madrugada",
+        "valor": "Muy frío a helado; el lunes San Bernardo amaneció a -6 °C",
         "nivel": "bad"
       },
       {
         "nombre": "Sierra, miércoles 23",
-        "valor": "Hasta -15 °C en zonas montañosas",
+        "valor": "Descenso marcado; posible nieve o aguanieve en Guanaceví y Topia",
         "nivel": "bad"
       },
       {
@@ -46,52 +46,38 @@
       }
     ]
   },
-  "carreteras": [
-    {
-      "nombre": "Durango-Mazatlán, km 150",
-      "icono": "40D",
-      "color": "#10275d",
-      "estado": "Cierre por deslizamiento de talud a la 1:02; Capufe restableció el paso a las 2:11 de hoy",
-      "nivel": "warn"
-    },
-    {
-      "nombre": "Durango-Mazatlán, km 165",
-      "icono": "40D",
-      "color": "#10275d",
-      "estado": "Opera normal en ambos sentidos tras el contraflujo del domingo",
-      "nivel": "ok"
-    },
-    {
-      "nombre": "Durango-Mazatlán, km 128 y 144",
-      "icono": "40D",
-      "color": "#10275d",
-      "estado": "Cierres reportados el domingo, sin actualización hoy; confirma en el 074",
-      "nivel": "warn"
-    }
-  ],
+  "carreteras": [],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.94",
-      "nota": "Cierre de hoy, 21 dic (Infobae, con datos de Dow Jones); cierre previo: 20.12"
+      "valor": "$19.98",
+      "nota": "Apertura de hoy, 22 dic (Infobae, con datos de Dow Jones); cierre previo: 19.96"
     },
     {
       "nombre": "Gasolina Magna",
-      "valor": "$24.10",
-      "nota": "Municipio de Durango (gasolinamexico.com.mx), 21 dic"
+      "valor": "$24.11",
+      "nota": "Municipio de Durango (gasolinamexico.com.mx), 22 dic"
     },
     {
       "nombre": "Gasolina Premium",
       "valor": "$28.97",
-      "nota": "Municipio de Durango (gasolinamexico.com.mx), 21 dic"
+      "nota": "Municipio de Durango (gasolinamexico.com.mx), 22 dic"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.69",
-      "nota": "Municipio de Durango (gasolinamexico.com.mx), 21 dic"
+      "nota": "Municipio de Durango (gasolinamexico.com.mx), 22 dic"
     }
   ],
   "agenda": [
+    {
+      "hora": "Desde ya",
+      "texto": "Consulta de Viviendas para el Bienestar del Infonavit en Durango en infonavit.org.mx/escogetuvivienda: para derechohabientes con ingresos de 1 a 2.9 salarios mínimos y sin casa propia; el trámite es gratuito"
+    },
+    {
+      "hora": "29 dic–21 ene",
+      "texto": "Precampañas rumbo a la elección del 6 de junio de 2027; el IEPC tiene 10 días para resolver la coalición PRI-PAN"
+    },
     {
       "hora": "21 dic–6 ene",
       "texto": "Descuento de 50 % a estudiantes y 25 % a maestros en autobuses federales de pasajeros (servicios de primera y económico), con credencial vigente; máximo ocho estudiantes y dos maestros por unidad"
@@ -115,10 +101,6 @@
     {
       "hora": "Hasta 10 may 2027",
       "texto": "Registro de observadores electorales ante el INE para la elección del 6 de junio"
-    },
-    {
-      "hora": "Lun 21 dic",
-      "texto": "121 aniversario de la fundación de Gómez Palacio; la presea Ancla Santiago Lavín se entregó el sábado 19"
     },
     {
       "hora": "Lun a vie, 8:00–16:00 h",
@@ -181,10 +163,6 @@
       "texto": "Último día de servicio del restaurante La Tostada en la capital, tras 24 años"
     },
     {
-      "hora": "29 dic–21 ene",
-      "texto": "Precampañas para diputaciones locales de Durango; la elección es el 6 de junio de 2027"
-    },
-    {
       "hora": "17–22 dic, 18:00 h",
       "texto": "Posadas gratuitas diarias en la Feria Navideña de la capital; pastorela «El cuento del ermitaño» el 19 y Aureum Brass el 21"
     },
@@ -221,8 +199,8 @@
       "texto": "Módulos de Finanzas en Paseo Gómez Palacio (licencias al 50 % y regularización de refrendo) y en el museo Acertijo (refrendo 2027 con 35 %)"
     },
     {
-      "hora": "22 y 30 dic",
-      "texto": "Amistosos de pretemporada de Alacranes de Durango: Mineros el 22 en casa y Leones Negros el 30 (el 18 goleó 4-0 a Tigres de Álica)"
+      "hora": "Mar 22 dic, 10:00 h",
+      "texto": "Alacranes de Durango recibe a Mineros de Zacatecas en amistoso de pretemporada a puerta cerrada en el Estadio Francisco Zarco"
     },
     {
       "hora": "Desde 11 dic",
@@ -263,10 +241,6 @@
     {
       "hora": "Hasta 28 dic",
       "texto": "Renovación de abonos de Alacranes de Durango para el Clausura 2027: 1,800 pesos (2,100 para nuevos abonados) en taquillas del Estadio Francisco Zarco o Boletomóvil"
-    },
-    {
-      "hora": "21 dic, 14:50 h",
-      "texto": "Solsticio de invierno: el día más corto del año, con unas 10 horas y 39 minutos de luz en la capital"
     },
     {
       "hora": "23 dic, 19:28 h",
@@ -315,6 +289,10 @@
     {
       "hora": "Desde 25 ene 2027",
       "texto": "Reapertura del cruce fronterizo de Ciudad Acuña para la exportación de ganado de Durango, según el gobernador"
+    },
+    {
+      "hora": "30 dic",
+      "texto": "Alacranes de Durango visita a Leones Negros en La Primavera, último amistoso del año"
     }
   ]
 }
