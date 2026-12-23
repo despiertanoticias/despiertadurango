@@ -1,57 +1,57 @@
 {
-  "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Miércoles 23 de diciembre de 2026",
+  "actualizado": "07:05 h",
   "clima": {
     "ahora": "",
-    "max": 19,
-    "min": 3,
-    "texto": "Martes soleado y sin lluvia en la capital, con máxima de 19 °C y mínima de entre 3 y 9 °C según el SMN, con vientos de 20 a 25 km/h y rachas de hasta 70 km/h. En la sierra se esperan de -10 a -5 °C, heladas y posible nieve o aguanieve. Para la madrugada del miércoles 23 la mínima en la capital bajará a entre 1 y 4 °C, por el frente frío 14 y la segunda tormenta invernal.",
-    "laguna_max": 27,
-    "laguna_min": 12,
+    "max": 20,
+    "min": 0,
+    "texto": "Miércoles soleado pero muy frío al amanecer en la capital por la segunda tormenta invernal y el frente frío 14: Conagua prevé de -2 a 2.5 °C en la madrugada, una máxima de 19 a 21 °C y unos 4 °C por la noche, con rachas de hasta 55 km/h. Al menos 16 municipios tendrán temperaturas bajo cero; en Guanaceví, de -7.5 a -5 °C.",
+    "laguna_max": 20,
+    "laguna_min": 2,
     "filas": [
       {
+        "nombre": "Capital, madrugada",
+        "valor": "De -2 a 2.5 °C",
+        "nivel": "bad"
+      },
+      {
         "nombre": "Viento, capital",
-        "valor": "20 a 25 km/h, rachas de hasta 70 km/h",
+        "valor": "Rachas de hasta 55 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Viento, norte del estado",
-        "valor": "Hasta 70 km/h",
+        "valor": "Rachas de hasta 60 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Lluvia, capital",
-        "valor": "Sin lluvia; cielo despejado",
+        "valor": "Cielo despejado",
         "nivel": "ok"
       },
       {
-        "nombre": "Sierra, hoy",
-        "valor": "De -10 a -5 °C, heladas y posible nieve o aguanieve",
+        "nombre": "Bajo cero hoy",
+        "valor": "16 municipios, entre ellos Pueblo Nuevo, San Dimas, Tepehuanes, Guanaceví, Ocampo, Canatlán y la capital",
         "nivel": "bad"
       },
       {
-        "nombre": "Capital, madrugada del miércoles 23",
-        "valor": "Mínima de 1 a 4 °C",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Sierra, miércoles 23",
-        "valor": "Descenso marcado; posible nieve o aguanieve en Guanaceví y Topia",
+        "nombre": "Guanaceví, hoy",
+        "valor": "De -7.5 a -5 °C",
         "nivel": "bad"
       },
       {
         "nombre": "Capital, Nochebuena (jueves 24)",
-        "valor": "Mínima de -1 °C; lluvia menor a 10 %",
+        "valor": "Mínima de -1 a 0 °C; máxima de 16 a 17 °C",
         "nivel": "bad"
       },
       {
         "nombre": "Capital, Navidad (viernes 25)",
-        "valor": "Mínima de -2 °C; sin lluvia significativa",
+        "valor": "Mínima de -2 a -1 °C; máxima de 22 a 23 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Gómez Palacio, hoy",
-        "valor": "Fuertes ráfagas; cerrados Parque y Villa La Esperanza",
+        "nombre": "La Laguna, hoy",
+        "valor": "Máxima de unos 20 °C y mínima cercana a 2 °C",
         "nivel": "warn"
       }
     ]
@@ -60,8 +60,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.95",
-      "nota": "Cierre del 22 dic (Infobae, con datos de Dow Jones); ventanilla Banamex: venta 20.43"
+      "valor": "$20.00",
+      "nota": "Apertura del 23 dic (Infobae, con datos de Dow Jones); cierre previo: 19.96"
     },
     {
       "nombre": "Gasolina Magna",
@@ -80,6 +80,10 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "Mié 23–jue 24 dic",
+      "texto": "Días más fríos de la semana: al menos 16 municipios bajo cero y mínima de -1 °C en la capital en Nochebuena; riesgo de hielo en carreteras de la sierra"
+    },
     {
       "hora": "Hasta mar 29 dic",
       "texto": "Refrendo 2027 anticipado con 35 % de subsidio: 1,825 pesos autos y 758 motos; ese día también termina la campaña municipal de predial y 50 % en multas de Vialidad en la capital"
@@ -109,16 +113,8 @@
       "texto": "Descuento de 50 % a estudiantes y 25 % a maestros en autobuses federales de pasajeros (servicios de primera y económico), con credencial vigente; máximo ocho estudiantes y dos maestros por unidad"
     },
     {
-      "hora": "Mar 22–jue 24 dic",
-      "texto": "Periodo más frío de la semana por el frente frío 14 y la segunda tormenta invernal: posible nieve o aguanieve en zonas altas de la sierra y riesgo de hielo en carreteras"
-    },
-    {
       "hora": "Ene–feb 2027",
       "texto": "Entrega de tarjetas de la beca Rita Cetina a unos 30 mil alumnos de primaria que se registraron en octubre"
-    },
-    {
-      "hora": "Mar 22 dic, 20:00 h",
-      "texto": "Final de vuelta de la Liga MX Femenil, América-Rayadas (4-2 en la ida), por Canal 5, TUDN y ViX"
     },
     {
       "hora": "Hasta fin de abril, 9:00–18:00 h",
@@ -311,6 +307,14 @@
     {
       "hora": "30 dic",
       "texto": "Alacranes de Durango visita a Leones Negros en La Primavera, último amistoso del año"
+    },
+    {
+      "hora": "Desde 21 dic",
+      "texto": "Quejas por falta de pago de aguinaldo ante la autoridad laboral, Profedet o el Centro de Conciliación Laboral; hay un año para demandar"
+    },
+    {
+      "hora": "Feb 2027",
+      "texto": "Entra en vigor la Ley General de Bienestar Animal, con registro nacional gratuito de mascotas"
     }
   ]
 }
