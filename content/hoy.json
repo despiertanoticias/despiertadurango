@@ -1,47 +1,42 @@
 {
   "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "07:05 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": "",
-    "max": 20,
+    "max": 19,
     "min": 0,
-    "texto": "Miércoles soleado pero muy frío al amanecer en la capital por la segunda tormenta invernal y el frente frío 14: Conagua prevé de -2 a 2.5 °C en la madrugada, una máxima de 19 a 21 °C y unos 4 °C por la noche, con rachas de hasta 55 km/h. Al menos 16 municipios tendrán temperaturas bajo cero; en Guanaceví, de -7.5 a -5 °C.",
-    "laguna_max": 20,
+    "texto": "Tarde soleada en la capital, con máxima de unos 19 °C y 5 % de probabilidad de lluvia, tras un amanecer de 0 a 3 °C en distintos puntos de la ciudad. Para Nochebuena se esperan heladas en al menos 25 municipios: la capital amanecerá el jueves a -1 °C, llegará a 16 °C y tendrá unos 3 °C por la noche. Este miércoles La Rosilla (Guanaceví) marcó -9.5 °C.",
+    "laguna_max": 23,
     "laguna_min": 2,
     "filas": [
       {
-        "nombre": "Capital, madrugada",
-        "valor": "De -2 a 2.5 °C",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Viento, capital",
-        "valor": "Rachas de hasta 55 km/h",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Viento, norte del estado",
-        "valor": "Rachas de hasta 60 km/h",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Lluvia, capital",
-        "valor": "Cielo despejado",
+        "nombre": "Capital, hoy",
+        "valor": "Máxima de 19 °C; 5 % de probabilidad de lluvia",
         "nivel": "ok"
       },
       {
-        "nombre": "Bajo cero hoy",
-        "valor": "16 municipios, entre ellos Pueblo Nuevo, San Dimas, Tepehuanes, Guanaceví, Ocampo, Canatlán y la capital",
+        "nombre": "Viento, estado",
+        "valor": "Rachas de 50 a 70 km/h",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "La Rosilla (Guanaceví), hoy",
+        "valor": "-9.5 °C registrados",
         "nivel": "bad"
       },
       {
-        "nombre": "Guanaceví, hoy",
-        "valor": "De -7.5 a -5 °C",
+        "nombre": "El Salto y San Bernardo, hoy",
+        "valor": "-5 y -4 °C registrados",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Bajo cero en Nochebuena",
+        "valor": "Al menos 25 municipios, más del 70 % del estado",
         "nivel": "bad"
       },
       {
         "nombre": "Capital, Nochebuena (jueves 24)",
-        "valor": "Mínima de -1 a 0 °C; máxima de 16 a 17 °C",
+        "valor": "Mínima de -1 °C, máxima de 16 °C y unos 3 °C por la noche; rachas de hasta 20 km/h",
         "nivel": "bad"
       },
       {
@@ -51,8 +46,8 @@
       },
       {
         "nombre": "La Laguna, hoy",
-        "valor": "Máxima de unos 20 °C y mínima cercana a 2 °C",
-        "nivel": "warn"
+        "valor": "Máxima de unos 23 °C y mínima cercana a 2 °C",
+        "nivel": "ok"
       }
     ]
   },
@@ -60,8 +55,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$20.00",
-      "nota": "Apertura del 23 dic (Infobae, con datos de Dow Jones); cierre previo: 19.96"
+      "valor": "$19.88",
+      "nota": "Cierre del 23 dic (Infobae, con datos de Dow Jones); baja de 0.43 %"
     },
     {
       "nombre": "Gasolina Magna",
@@ -82,7 +77,11 @@
   "agenda": [
     {
       "hora": "Mié 23–jue 24 dic",
-      "texto": "Días más fríos de la semana: al menos 16 municipios bajo cero y mínima de -1 °C en la capital en Nochebuena; riesgo de hielo en carreteras de la sierra"
+      "texto": "Heladas en Nochebuena en al menos 25 municipios; -1 °C al amanecer del jueves en la capital. En La Laguna, Magna difícil de conseguir en algunas gasolineras"
+    },
+    {
+      "hora": "Desde la semana pasada",
+      "texto": "Módulo de atención a visitantes en el kiosco del Centro Histórico de la capital, todos los días, con atención en inglés y español"
     },
     {
       "hora": "Hasta mar 29 dic",
