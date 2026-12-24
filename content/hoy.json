@@ -1,32 +1,22 @@
 {
-  "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Jueves 24 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "clima": {
     "ahora": "",
-    "max": 19,
-    "min": 0,
-    "texto": "Tarde soleada en la capital, con máxima de unos 19 °C y 5 % de probabilidad de lluvia, tras un amanecer de 0 a 3 °C en distintos puntos de la ciudad. Para Nochebuena se esperan heladas en al menos 25 municipios: la capital amanecerá el jueves a -1 °C, llegará a 16 °C y tendrá unos 3 °C por la noche. Este miércoles La Rosilla (Guanaceví) marcó -9.5 °C.",
+    "max": 16,
+    "min": -1,
+    "texto": "Nochebuena fría en la capital: mínima de -1 °C al amanecer, máxima de 16 °C y unos 3 °C por la noche, con rachas de hasta 20 km/h. Se prevén heladas en al menos 25 municipios y el SMN pronostica menos de -15 °C en las zonas serranas de Durango y Chihuahua por el frente frío 14. Para Navidad, la capital amanecerá de -2 a -1 °C.",
     "laguna_max": 23,
     "laguna_min": 2,
     "filas": [
       {
-        "nombre": "Capital, hoy",
-        "valor": "Máxima de 19 °C; 5 % de probabilidad de lluvia",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Viento, estado",
-        "valor": "Rachas de 50 a 70 km/h",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "La Rosilla (Guanaceví), hoy",
-        "valor": "-9.5 °C registrados",
+        "nombre": "Capital, hoy (Nochebuena)",
+        "valor": "Mínima de -1 °C, máxima de 16 °C y unos 3 °C por la noche; rachas de hasta 20 km/h",
         "nivel": "bad"
       },
       {
-        "nombre": "El Salto y San Bernardo, hoy",
-        "valor": "-5 y -4 °C registrados",
+        "nombre": "Sierra de Durango, hoy",
+        "valor": "Menos de -15 °C en zonas serranas (SMN, frente frío 14)",
         "nivel": "bad"
       },
       {
@@ -35,19 +25,14 @@
         "nivel": "bad"
       },
       {
-        "nombre": "Capital, Nochebuena (jueves 24)",
-        "valor": "Mínima de -1 °C, máxima de 16 °C y unos 3 °C por la noche; rachas de hasta 20 km/h",
-        "nivel": "bad"
-      },
-      {
         "nombre": "Capital, Navidad (viernes 25)",
         "valor": "Mínima de -2 a -1 °C; máxima de 22 a 23 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "La Laguna, hoy",
-        "valor": "Máxima de unos 23 °C y mínima cercana a 2 °C",
-        "nivel": "ok"
+        "nombre": "La Rosilla (Guanaceví), miércoles",
+        "valor": "-9.5 °C registrados",
+        "nivel": "bad"
       }
     ]
   },
@@ -55,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.88",
-      "nota": "Cierre del 23 dic (Infobae, con datos de Dow Jones); baja de 0.43 %"
+      "valor": "$19.97",
+      "nota": "Apertura del 24 dic (Infobae, con datos de Dow Jones); alza de 0.3 %"
     },
     {
       "nombre": "Gasolina Magna",
@@ -76,8 +61,16 @@
   ],
   "agenda": [
     {
-      "hora": "Mié 23–jue 24 dic",
-      "texto": "Heladas en Nochebuena en al menos 25 municipios; -1 °C al amanecer del jueves en la capital. En La Laguna, Magna difícil de conseguir en algunas gasolineras"
+      "hora": "Jue 24 dic",
+      "texto": "Nochebuena con heladas en al menos 25 municipios y -1 °C al amanecer en la capital; la Luna, casi llena, sale hacia las 19:13 h"
+    },
+    {
+      "hora": "24 y 25 dic",
+      "texto": "Pista de hielo y Villa La Esperanza de Gómez Palacio: jueves 24 de 13:30 a 17:00 h y viernes 25 de 16:00 a 20:00 h; luego de 13:30 a 22:30 h hasta el 12 de enero"
+    },
+    {
+      "hora": "25 dic y 1 ene, 12:00–18:00 h",
+      "texto": "Museo Acertijo de Gómez Palacio abierto (cerrado 24 y 31 dic); entrada 70 pesos"
     },
     {
       "hora": "Desde la semana pasada",
@@ -136,14 +129,6 @@
       "texto": "Regreso a clases previsto para unos 150 mil alumnos de Gómez Palacio, Lerdo, Tlahualilo y Mapimí"
     },
     {
-      "hora": "Hasta mié 23 dic",
-      "texto": "Pago de la Beca Rita Cetina (secundaria) del bimestre noviembre-diciembre en tarjetas del Banco del Bienestar, por letra del primer apellido; el 18 cobraron H a L"
-    },
-    {
-      "hora": "20–24 dic",
-      "texto": "Venta autorizada de temporada en las calles Pasteur y Patoni del Centro Histórico de Durango, sin toldos y con una mesa por puesto"
-    },
-    {
       "hora": "21–31 dic, 9:00–14:00 h",
       "texto": "Cajas de la Presidencia de Gómez Palacio, de lunes a viernes; hasta el 31, 50 % en predial 2022-2025, sin multas y 80 % menos en recargos. Pago en línea en gomezpalacio.gob.mx"
     },
@@ -174,18 +159,6 @@
     {
       "hora": "15 dic–28 feb",
       "texto": "Periodo de poda libre de árboles en Lerdo (sin talar ni derribar); los residuos van al relleno sanitario"
-    },
-    {
-      "hora": "16–23 dic, 18:00 h",
-      "texto": "Posadas de la Catedral de Durango, diarias, desde Las Alamedas y el Corredor Constitución por la calle Constitución"
-    },
-    {
-      "hora": "Hasta 23 dic",
-      "texto": "Último día de servicio del restaurante La Tostada en la capital, tras 24 años"
-    },
-    {
-      "hora": "Hasta 23 dic",
-      "texto": "Dispersión del bono navideño a trabajadores de la educación; aguinaldos estatales el 18"
     },
     {
       "hora": "Hasta 31 dic",
@@ -254,10 +227,6 @@
     {
       "hora": "Hasta 28 dic",
       "texto": "Renovación de abonos de Alacranes de Durango para el Clausura 2027: 1,800 pesos (2,100 para nuevos abonados) en taquillas del Estadio Francisco Zarco o Boletomóvil"
-    },
-    {
-      "hora": "23 dic, 19:28 h",
-      "texto": "Luna llena de diciembre, la «Luna Fría»; en la capital saldrá hacia las 18:01"
     },
     {
       "hora": "13 dic–13 ene, 13:00–22:30 h",
