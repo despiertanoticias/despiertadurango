@@ -1,37 +1,37 @@
 {
-  "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "18:59 h",
+  "fecha": "Viernes 25 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "clima": {
     "ahora": "",
-    "max": 15,
-    "min": -1,
-    "texto": "Nochebuena helada en la capital: el día amaneció en -1 °C con máxima de 15 °C, cielo mayormente despejado y sin lluvia; viento de 5 a 10 km/h con ráfagas de más de 15 km/h. La madrugada de Navidad bajará hasta -2 °C y en la sierra se prevén menos de -15 °C. En Gómez Palacio y Lerdo se esperan mínimas de 0 °C o menos.",
+    "max": 22,
+    "min": -2,
+    "texto": "Navidad helada en la capital: el día amanece en -2 °C y la tarde llegará a 22 °C, con cielo soleado, sin lluvia y viento de menos de 20 km/h. En la sierra se esperan entre -15 y -10 °C con heladas al amanecer por el frente frío 14; también habrá temperaturas bajo cero en Canatlán y otros municipios de transición.",
     "laguna_max": 23,
     "laguna_min": 0,
     "filas": [
       {
-        "nombre": "Capital, hoy (Nochebuena)",
-        "valor": "Mínima de -1 °C y máxima de 15 °C; despejado, sin lluvia",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Madrugada de Navidad",
-        "valor": "Hasta -2 °C en la capital",
+        "nombre": "Capital, hoy (Navidad)",
+        "valor": "Mínima de -2 °C y máxima de 22 °C; soleado, sin lluvia",
         "nivel": "bad"
       },
       {
         "nombre": "Sierra de Durango",
-        "valor": "Menos de -15 °C en zonas serranas (frente frío 14)",
+        "valor": "Entre -15 y -10 °C, heladas al amanecer (frente frío 14)",
         "nivel": "bad"
       },
       {
         "nombre": "Viento en la capital",
-        "valor": "5 a 10 km/h, ráfagas de más de 15 km/h",
+        "valor": "Menos de 20 km/h",
         "nivel": "ok"
       },
       {
-        "nombre": "Gómez Palacio y Lerdo, esta noche",
-        "valor": "Mínimas de 0 °C o menos; albergues abiertos",
+        "nombre": "Lluvia",
+        "valor": "No se espera lluvia en el estado",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Gómez Palacio y Lerdo",
+        "valor": "Madrugadas cercanas a 0 °C; albergues abiertos",
         "nivel": "warn"
       }
     ]
@@ -40,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.84",
-      "nota": "Cierre del 24 dic (Banxico); FIX 19.8510"
+      "valor": "$19.85",
+      "nota": "Apertura del 25 dic, sin cambio (Dow Jones vía Infobae); mercados cerrados por Navidad"
     },
     {
       "nombre": "Gasolina Magna",
@@ -61,16 +61,16 @@
   ],
   "agenda": [
     {
-      "hora": "Jue 24 dic",
-      "texto": "Nochebuena con -1 °C al amanecer y hasta -2 °C en la madrugada de Navidad en la capital; Protección Civil instaló unidades de emergencia junto al Mercado Gómez Palacio y el Excuartel Juárez"
+      "hora": "1 ene",
+      "texto": "Gómez Palacio suspenderá solo ese día la recolección de basura; el resto de los servicios públicos sigue normal en las fiestas"
     },
     {
       "hora": "Noches de frío",
       "texto": "Albergues abiertos en Gómez Palacio y Lerdo; en la capital, no usar braseros ni anafres dentro de casa por riesgo de intoxicación con monóxido"
     },
     {
-      "hora": "24 y 25 dic",
-      "texto": "Pista de hielo y Villa La Esperanza de Gómez Palacio: jueves 24 de 13:30 a 17:00 h y viernes 25 de 16:00 a 20:00 h; luego de 13:30 a 22:30 h hasta el 12 de enero"
+      "hora": "Hoy, 25 dic, 16:00–20:00 h",
+      "texto": "Pista de hielo y Villa La Esperanza de Gómez Palacio con horario reducido; luego de 13:30 a 22:30 h hasta el 12 de enero"
     },
     {
       "hora": "25 dic y 1 ene, 12:00–18:00 h",
@@ -85,7 +85,7 @@
       "texto": "Refrendo 2027 anticipado con 35 % de subsidio: 1,825 pesos autos y 758 motos; ese día también termina la campaña municipal de predial y 50 % en multas de Vialidad en la capital"
     },
     {
-      "hora": "24, 25, 31 dic y 1 ene",
+      "hora": "25, 31 dic y 1 ene",
       "texto": "Centros Multipago del Estado cerrados"
     },
     {

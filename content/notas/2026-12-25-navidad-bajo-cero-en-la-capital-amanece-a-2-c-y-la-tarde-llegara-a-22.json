@@ -1,0 +1,26 @@
+{
+  "titulo": "Navidad bajo cero en la capital: amanece a -2 °C y la tarde llegará a 22 °C con cielo despejado",
+  "seccion": "durango",
+  "fecha": "2026-12-25T06:30",
+  "resumen": "La ciudad de Durango tiene este viernes 25 de diciembre una mínima de -2 °C y una máxima de 22 °C, con cielo soleado y viento de menos de 20 km/h, según el pronóstico difundido por El Siglo de Durango. Se esperan temperaturas bajo cero en toda la franja serrana, salvo las quebradas, y en municipios de transición como Durango y Canatlán.",
+  "cuerpo": "De acuerdo con datos de Conagua y el SMN citados por Posta, en las zonas serranas del estado la mínima puede bajar a entre -15 y -10 °C, con heladas en las primeras horas del día, y no se espera lluvia en la entidad. El frío se debe al frente frío número 14 y su masa de aire polar; Protección Civil mantiene albergues temporales abiertos.",
+  "imagen_tema": "catedral",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Siglo de Durango",
+      "enlace": "https://www.elsiglodedurango.com.mx/noticia/2026/durango-tendra-una-navidad-con-temperaturas-bajo-cero-asi-estara-el-clima-este-25-de-diciembre.html"
+    },
+    {
+      "medio": "Posta",
+      "enlace": "https://www.posta.com.mx/durango/durango-tendra-una-navidad-fria-asi-estara-el-clima-este-25-de-diciembre/vl2295223"
+    },
+    {
+      "medio": "Excélsior",
+      "enlace": "https://www.excelsior.com.mx/nacional/navidad-frio-coahuila-durango"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
