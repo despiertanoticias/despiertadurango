@@ -1,38 +1,38 @@
 {
   "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:59 h",
   "clima": {
     "ahora": "",
-    "max": 16,
+    "max": 15,
     "min": -1,
-    "texto": "Nochebuena fría en la capital: mínima de -1 °C al amanecer, máxima de 16 °C y unos 3 °C por la noche, con rachas de hasta 20 km/h. Se prevén heladas en al menos 25 municipios y el SMN pronostica menos de -15 °C en las zonas serranas de Durango y Chihuahua por el frente frío 14. Para Navidad, la capital amanecerá de -2 a -1 °C.",
+    "texto": "Nochebuena helada en la capital: el día amaneció en -1 °C con máxima de 15 °C, cielo mayormente despejado y sin lluvia; viento de 5 a 10 km/h con ráfagas de más de 15 km/h. La madrugada de Navidad bajará hasta -2 °C y en la sierra se prevén menos de -15 °C. En Gómez Palacio y Lerdo se esperan mínimas de 0 °C o menos.",
     "laguna_max": 23,
-    "laguna_min": 2,
+    "laguna_min": 0,
     "filas": [
       {
         "nombre": "Capital, hoy (Nochebuena)",
-        "valor": "Mínima de -1 °C, máxima de 16 °C y unos 3 °C por la noche; rachas de hasta 20 km/h",
+        "valor": "Mínima de -1 °C y máxima de 15 °C; despejado, sin lluvia",
         "nivel": "bad"
       },
       {
-        "nombre": "Sierra de Durango, hoy",
-        "valor": "Menos de -15 °C en zonas serranas (SMN, frente frío 14)",
+        "nombre": "Madrugada de Navidad",
+        "valor": "Hasta -2 °C en la capital",
         "nivel": "bad"
       },
       {
-        "nombre": "Bajo cero en Nochebuena",
-        "valor": "Al menos 25 municipios, más del 70 % del estado",
+        "nombre": "Sierra de Durango",
+        "valor": "Menos de -15 °C en zonas serranas (frente frío 14)",
         "nivel": "bad"
       },
       {
-        "nombre": "Capital, Navidad (viernes 25)",
-        "valor": "Mínima de -2 a -1 °C; máxima de 22 a 23 °C",
-        "nivel": "bad"
+        "nombre": "Viento en la capital",
+        "valor": "5 a 10 km/h, ráfagas de más de 15 km/h",
+        "nivel": "ok"
       },
       {
-        "nombre": "La Rosilla (Guanaceví), miércoles",
-        "valor": "-9.5 °C registrados",
-        "nivel": "bad"
+        "nombre": "Gómez Palacio y Lerdo, esta noche",
+        "valor": "Mínimas de 0 °C o menos; albergues abiertos",
+        "nivel": "warn"
       }
     ]
   },
@@ -40,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.97",
-      "nota": "Apertura del 24 dic (Infobae, con datos de Dow Jones); alza de 0.3 %"
+      "valor": "$19.84",
+      "nota": "Cierre del 24 dic (Banxico); FIX 19.8510"
     },
     {
       "nombre": "Gasolina Magna",
@@ -62,7 +62,11 @@
   "agenda": [
     {
       "hora": "Jue 24 dic",
-      "texto": "Nochebuena con heladas en al menos 25 municipios y -1 °C al amanecer en la capital; la Luna, casi llena, sale hacia las 19:13 h"
+      "texto": "Nochebuena con -1 °C al amanecer y hasta -2 °C en la madrugada de Navidad en la capital; Protección Civil instaló unidades de emergencia junto al Mercado Gómez Palacio y el Excuartel Juárez"
+    },
+    {
+      "hora": "Noches de frío",
+      "texto": "Albergues abiertos en Gómez Palacio y Lerdo; en la capital, no usar braseros ni anafres dentro de casa por riesgo de intoxicación con monóxido"
     },
     {
       "hora": "24 y 25 dic",
