@@ -1,37 +1,42 @@
 {
   "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:30 h",
   "clima": {
     "ahora": "",
     "max": 22,
-    "min": -2,
-    "texto": "Navidad helada en la capital: el día amanece en -2 °C y la tarde llegará a 22 °C, con cielo soleado, sin lluvia y viento de menos de 20 km/h. En la sierra se esperan entre -15 y -10 °C con heladas al amanecer por el frente frío 14; también habrá temperaturas bajo cero en Canatlán y otros municipios de transición.",
+    "min": -3,
+    "texto": "Navidad helada en la capital: Conagua registró -3.3 °C en la mañana, la temperatura más baja de la temporada, y la tarde llegó a unos 22 °C con cielo despejado. En La Rosilla (Guanaceví) se marcaron -18 °C. Para el sábado 26 se espera un amanecer de 3 a 4 °C y una máxima de 20 a 21 °C, mayormente despejado; el frente frío 15 traería descenso de temperatura desde el domingo.",
     "laguna_max": 23,
     "laguna_min": 0,
     "filas": [
       {
         "nombre": "Capital, hoy (Navidad)",
-        "valor": "Mínima de -2 °C y máxima de 22 °C; soleado, sin lluvia",
+        "valor": "Mínima de -3.3 °C (la más baja de la temporada) y máxima cercana a 22 °C",
         "nivel": "bad"
+      },
+      {
+        "nombre": "Capital, sábado 26",
+        "valor": "Amanecer de 3 a 4 °C, máxima de 20 a 21 °C; hacia las 21:00 unos 10 °C",
+        "nivel": "warn"
       },
       {
         "nombre": "Sierra de Durango",
-        "valor": "Entre -15 y -10 °C, heladas al amanecer (frente frío 14)",
+        "valor": "Entre -10 y -15 °C con heladas al amanecer del sábado; La Rosilla marcó -18 °C",
         "nivel": "bad"
       },
       {
-        "nombre": "Viento en la capital",
-        "valor": "Menos de 20 km/h",
-        "nivel": "ok"
-      },
-      {
         "nombre": "Lluvia",
-        "valor": "No se espera lluvia en el estado",
+        "valor": "Pocas probabilidades; sin nieve ni aguanieve previstas",
         "nivel": "ok"
       },
       {
-        "nombre": "Gómez Palacio y Lerdo",
-        "valor": "Madrugadas cercanas a 0 °C; albergues abiertos",
+        "nombre": "Gómez Palacio, sábado",
+        "valor": "De 6 a 7 °C en la madrugada y unos 22 °C por la tarde, soleado",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Desde el domingo 27",
+        "valor": "El frente frío 15 traería nuevo descenso de temperatura",
         "nivel": "warn"
       }
     ]
@@ -40,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.85",
-      "nota": "Apertura del 25 dic, sin cambio (Dow Jones vía Infobae); mercados cerrados por Navidad"
+      "valor": "$19.84",
+      "nota": "Cierre del 25 dic, −0.02 % (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Gasolina Magna",
@@ -60,6 +65,10 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "Lun 28 dic",
+      "texto": "Regresan las conferencias matutinas de la presidenta, suspendidas el 24 y 25 por Navidad"
+    },
     {
       "hora": "1 ene",
       "texto": "Gómez Palacio suspenderá solo ese día la recolección de basura; el resto de los servicios públicos sigue normal en las fiestas"
