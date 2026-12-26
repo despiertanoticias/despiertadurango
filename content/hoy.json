@@ -1,42 +1,42 @@
 {
-  "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "18:30 h",
+  "fecha": "Sábado 26 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": "",
-    "max": 22,
-    "min": -3,
-    "texto": "Navidad helada en la capital: Conagua registró -3.3 °C en la mañana, la temperatura más baja de la temporada, y la tarde llegó a unos 22 °C con cielo despejado. En La Rosilla (Guanaceví) se marcaron -18 °C. Para el sábado 26 se espera un amanecer de 3 a 4 °C y una máxima de 20 a 21 °C, mayormente despejado; el frente frío 15 traería descenso de temperatura desde el domingo.",
-    "laguna_max": 23,
-    "laguna_min": 0,
+    "max": 21,
+    "min": 3,
+    "texto": "Tras la helada de Navidad (-3.3 °C, la mínima de la temporada según Conagua), la capital amanece este sábado con 3 a 4 °C y llegará a 20 o 21 °C por la tarde, con cielo despejado y poca probabilidad de lluvia. Hacia las 21:00 rondará los 10 °C. El frente frío 15 entraría por la frontera norte y bajaría de nuevo las temperaturas desde el domingo.",
+    "laguna_max": 22,
+    "laguna_min": 6,
     "filas": [
       {
-        "nombre": "Capital, hoy (Navidad)",
-        "valor": "Mínima de -3.3 °C (la más baja de la temporada) y máxima cercana a 22 °C",
-        "nivel": "bad"
+        "nombre": "Capital, hoy",
+        "valor": "Amanecer de 3 a 4 °C y máxima de 20 a 21 °C; lo más templado entre 13:00 y 16:00",
+        "nivel": "ok"
       },
       {
-        "nombre": "Capital, sábado 26",
-        "valor": "Amanecer de 3 a 4 °C, máxima de 20 a 21 °C; hacia las 21:00 unos 10 °C",
+        "nombre": "Capital, noche",
+        "valor": "Cerca de 10 °C hacia las 21:00",
         "nivel": "warn"
       },
       {
         "nombre": "Sierra de Durango",
-        "valor": "Entre -10 y -15 °C con heladas al amanecer del sábado; La Rosilla marcó -18 °C",
+        "valor": "De -10 a -15 °C con heladas al amanecer; La Rosilla (Guanaceví) marcó -18 °C el 24 y 25",
         "nivel": "bad"
       },
       {
-        "nombre": "Lluvia",
-        "valor": "Pocas probabilidades; sin nieve ni aguanieve previstas",
+        "nombre": "Lluvia y nieve",
+        "valor": "Poca probabilidad de lluvia; sin nieve ni aguanieve previstas",
         "nivel": "ok"
       },
       {
-        "nombre": "Gómez Palacio, sábado",
-        "valor": "De 6 a 7 °C en la madrugada y unos 22 °C por la tarde, soleado",
+        "nombre": "Gómez Palacio y Lerdo",
+        "valor": "Madrugada de 6 a 7 °C y unos 22 °C por la tarde; en Navidad Lerdo amaneció a -2 °C",
         "nivel": "ok"
       },
       {
         "nombre": "Desde el domingo 27",
-        "valor": "El frente frío 15 traería nuevo descenso de temperatura",
+        "valor": "Frente frío 15: nuevo descenso de temperatura y rachas de 40 a 60 km/h en Chihuahua y Coahuila",
         "nivel": "warn"
       }
     ]
@@ -46,7 +46,7 @@
     {
       "nombre": "Dólar",
       "valor": "$19.84",
-      "nota": "Cierre del 25 dic, −0.02 % (Dow Jones vía Infobae)"
+      "nota": "Último cierre, 25 dic, −0.02 % (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Gasolina Magna",
@@ -66,6 +66,30 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy, sáb 26",
+      "texto": "Arranca el 56.º Gran Torneo de Campeones de Año Nuevo del Deportivo Maderera: 58 equipos en siete canchas de la capital, entre ellas Picamoscos y Campestre"
+    },
+    {
+      "hora": "Sáb 26 y dom 27",
+      "texto": "Últimos dos días de Rolly Golf (Independencia 400, Centro Histórico) antes de su cierre definitivo"
+    },
+    {
+      "hora": "Dom 27 dic",
+      "texto": "Inicia el Torneo Nacional de Campeones (bolsa de 500 mil pesos): Mega Diamante abre ante Suplemundo; Trébol FC juega con Chofis López y Alan Pulido. Final el 1 de enero"
+    },
+    {
+      "hora": "31 dic y 1 ene",
+      "texto": "Centros Multipago del Estado cerrados; en Lerdo no habrá recolección de basura el 1 de enero"
+    },
+    {
+      "hora": "1 ene, 12:00–18:00 h",
+      "texto": "Museo Acertijo de Gómez Palacio abierto (cerrado el 31); entrada 70 pesos"
+    },
+    {
+      "hora": "Desde 1 ene 2027",
+      "texto": "Sube el IEPS: 26 centavos por litro de Magna, 22 de Premium y 28 de diésel"
+    },
+    {
       "hora": "Lun 28 dic",
       "texto": "Regresan las conferencias matutinas de la presidenta, suspendidas el 24 y 25 por Navidad"
     },
@@ -78,28 +102,12 @@
       "texto": "Albergues abiertos en Gómez Palacio y Lerdo; en la capital, no usar braseros ni anafres dentro de casa por riesgo de intoxicación con monóxido"
     },
     {
-      "hora": "Hoy, 25 dic, 16:00–20:00 h",
-      "texto": "Pista de hielo y Villa La Esperanza de Gómez Palacio con horario reducido; luego de 13:30 a 22:30 h hasta el 12 de enero"
-    },
-    {
-      "hora": "25 dic y 1 ene, 12:00–18:00 h",
-      "texto": "Museo Acertijo de Gómez Palacio abierto (cerrado 24 y 31 dic); entrada 70 pesos"
-    },
-    {
       "hora": "Desde la semana pasada",
       "texto": "Módulo de atención a visitantes en el kiosco del Centro Histórico de la capital, todos los días, con atención en inglés y español"
     },
     {
       "hora": "Hasta mar 29 dic",
       "texto": "Refrendo 2027 anticipado con 35 % de subsidio: 1,825 pesos autos y 758 motos; ese día también termina la campaña municipal de predial y 50 % en multas de Vialidad en la capital"
-    },
-    {
-      "hora": "25, 31 dic y 1 ene",
-      "texto": "Centros Multipago del Estado cerrados"
-    },
-    {
-      "hora": "25 dic y 1 ene",
-      "texto": "Recolección de basura normal en la capital; en Lerdo no habrá servicio esos días (sí el 24 y el 31)"
     },
     {
       "hora": "Vacaciones, 9:00–14:00 h",
@@ -194,10 +202,6 @@
       "texto": "Módulo «Bienvenido Paisano» en El Vergel, Gómez Palacio: información, números de emergencia y zona de descanso para viajeros"
     },
     {
-      "hora": "Desde 26 dic",
-      "texto": "56.º Gran Torneo de Campeones de Año Nuevo del Club Deportivo Maderera; inauguración en las canchas del Picamoscos, Campo Rodríguez, con cuadrangular para mayores de 60"
-    },
-    {
       "hora": "Hasta 29 y 31 dic, 8:00–15:00 h",
       "texto": "Módulos de Finanzas en Paseo Gómez Palacio (licencias al 50 % y regularización de refrendo) y en el museo Acertijo (refrendo 2027 con 35 %)"
     },
@@ -276,10 +280,6 @@
     {
       "hora": "Desde 15 nov",
       "texto": "Pasaporte del café de Canirac: 30 cafeterías con promociones hasta febrero; venta general a 100 pesos"
-    },
-    {
-      "hora": "27 dic–1 ene",
-      "texto": "Torneo Nacional de Campeones 2026/27 de futbol en la capital: ocho equipos, fase de grupos del 27 al 29 y final el 1 de enero; bolsa de 500 mil pesos"
     },
     {
       "hora": "Desde 25 ene 2027",
