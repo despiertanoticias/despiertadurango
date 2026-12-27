@@ -1,23 +1,28 @@
 {
   "fecha": "Sábado 26 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": "",
-    "max": 21,
+    "max": 20,
     "min": 3,
-    "texto": "Tras la helada de Navidad (-3.3 °C, la mínima de la temporada según Conagua), la capital amanece este sábado con 3 a 4 °C y llegará a 20 o 21 °C por la tarde, con cielo despejado y poca probabilidad de lluvia. Hacia las 21:00 rondará los 10 °C. El frente frío 15 entraría por la frontera norte y bajaría de nuevo las temperaturas desde el domingo.",
+    "texto": "El SMN prevé para la capital un sábado de cielo mayormente despejado, sin lluvia, con mínimas de 1 a 7 °C según la zona y máxima de 16 a 20 °C; viento de 5 a 10 km/h con rachas de hasta 15 km/h. La madrugada del domingo bajará a entre 1 y 5 °C, y el frente frío 15 traería un nuevo descenso de temperatura desde el domingo.",
     "laguna_max": 22,
     "laguna_min": 6,
     "filas": [
       {
         "nombre": "Capital, hoy",
-        "valor": "Amanecer de 3 a 4 °C y máxima de 20 a 21 °C; lo más templado entre 13:00 y 16:00",
+        "valor": "Mínima de 1 a 7 °C y máxima de 16 a 20 °C, cielo mayormente despejado",
         "nivel": "ok"
       },
       {
-        "nombre": "Capital, noche",
-        "valor": "Cerca de 10 °C hacia las 21:00",
+        "nombre": "Madrugada del domingo",
+        "valor": "Entre 1 y 5 °C en la capital",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Viento",
+        "valor": "De 5 a 10 km/h, rachas de hasta 15 km/h",
+        "nivel": "ok"
       },
       {
         "nombre": "Sierra de Durango",
@@ -65,6 +70,18 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "Lun 28 dic, 8:00–16:00 h",
+      "texto": "Corte de luz de la CFE por mantenimiento en localidades de Poanas, Vicente Guerrero y Súchil; dudas al 071"
+    },
+    {
+      "hora": "Lun 28 dic",
+      "texto": "Mesa de trabajo de caprinocultores laguneros con funcionarios federales y de Durango y Coahuila por la crisis de la leche de cabra"
+    },
+    {
+      "hora": "Dom 27 dic, 7:30 h (hora del este de EU)",
+      "texto": "Segunda caminata espacial en la EEI para reparar el sistema de refrigeración, pospuesta del sábado"
+    },
     {
       "hora": "Hoy, sáb 26",
       "texto": "Arranca el 56.º Gran Torneo de Campeones de Año Nuevo del Deportivo Maderera: 58 equipos en siete canchas de la capital, entre ellas Picamoscos y Campestre"
